@@ -1,0 +1,7 @@
+# External libraries required by the test smell detector.
+# Install everything in this file with:
+#   pip install -r requirements.txt
+ 
+# colorama: makes terminal output colored (e.g. red [HIGH] markers) and
+# ensures the colors work correctly on Windows PowerShell.
+colorama==0.4.6

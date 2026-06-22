@@ -1,0 +1,32 @@
+# ---- Python ----
+# Byte-compiled / cache files (auto-generated, platform-specific)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment (regenerate from requirements.txt; never commit)
+venv/
+.venv/
+env/
+ENV/
+
+# ---- Editor / OS ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ---- Validation work-in-progress (commit once real-corpus validation is done) ----
+# Remove these lines when you are ready to publish the validation pipeline.
+src/validate.py
+report.csv
+results.csv
+ground truth/
+ground_truth/
+groundTruth.csv
+groundTruth.xlsx
+ground_truth.csv
+
+# ---- Scratch / misc ----
+files.zip
+note/
