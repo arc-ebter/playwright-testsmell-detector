@@ -34,6 +34,15 @@ def normalize_path(file_path: str, root: Path) -> str:
         relative = resolved
     return relative.as_posix().lower()
 
+def normalize_key_path(file_path: str) -> str:
+    """Reduce any path to its bare filename, lowercased.
+
+    Corpus files are flat, so the filename alone identifies the file,
+    independent of absolute vs. relative form, slash direction, or the
+    working directory. This avoids filesystem resolution entirely.
+    """
+    return Path(file_path).name.lower()
+
 
 def load_ground_truth(csv_path: Path, root: Path) -> Set[Key]:
     """Read the labelled ground truth into a set of composite keys."""
@@ -57,7 +66,7 @@ def load_ground_truth(csv_path: Path, root: Path) -> Set[Key]:
                 sys.exit(f"Row {row_number}: line '{row.get('line')}' is not an integer.")
 
             key = (
-                normalize_path(row["file"].strip(), root),
+                normalize_key_path(row["file"].strip()),
                 line,
                 row["smell_type"].strip(),
             )
@@ -75,7 +84,7 @@ def collect_detections(root: Path) -> Set[Key]:
     report = scanner.scan_path(str(root))
 
     return {
-        (normalize_path(result.file, root), result.line, result.smell_type)
+        (normalize_key_path(result.file), result.line, result.smell_type)
         for result in report.results
     }
 

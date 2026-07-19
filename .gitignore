@@ -16,16 +16,9 @@ ENV/
 .DS_Store
 Thumbs.db
 
-# ---- Validation work-in-progress (commit once real-corpus validation is done) ----
-# Remove these lines when you are ready to publish the validation pipeline.
-src/validate.py
+# ---- Generated scan output ----
 report.csv
 results.csv
-ground truth/
-ground_truth/
-groundTruth.csv
-groundTruth.xlsx
-ground_truth.csv
 
 # ---- Scratch / misc ----
 files.zip
