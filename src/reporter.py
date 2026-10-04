@@ -29,7 +29,7 @@ def format_console(report: ScanReport) -> str:
             color = severity_colors.get(result.severity, "")
             lines.append(
                 f"  {color}[{result.severity.upper()}]{Style.RESET_ALL} "
-                f"{result.smell_type} (line {result.line}): {result.code_snippet}"
+                f"{result.smell_type}/{result.pattern_type} (line {result.line}): {result.code_snippet}"
             )
 
     lines.append(f"\nExecution time: {report.execution_time:.6f}s")

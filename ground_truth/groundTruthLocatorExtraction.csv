@@ -1,0 +1,1294 @@
+file,line,expression,category,secondary,fragile,mechanisms
+Wingspans.spec.js,68,"page.locator(""//button[normalize-space(text())='Sign In']"")",B1_TEXT,,No,B1
+Wingspans.spec.js,70,"page.locator(""xpath=//div[@class='prompt desktop-only']//a[1]"")",F1_XPATH_ABS,F7_STYLE_CLASS,Yes,F1;F7
+Wingspans.spec.js,72,"page.getByRole('button', { name: 'Sign in with email' })",R1_USER_FACING,,No,none
+Wingspans.spec.js,74,"page.locator(""//input[@id='ui-sign-in-email-input']"")",R3_STABLE_ATTR,,No,none
+Wingspans.spec.js,76,"page.locator(""xpath=//button[@type='submit']"")",R3_STABLE_ATTR,,No,none
+Wingspans.spec.js,78,"page.locator(""xpath=//input[@type='password']"")",R3_STABLE_ATTR,,No,none
+Wingspans.spec.js,80,"page.locator(""xpath=//button[@type='submit']"")",R3_STABLE_ATTR,,No,none
+Wingspans.spec.js,82,"page.locator(""[class='back-to-admin-text']"")",R3_STABLE_ATTR,,No,none
+Wingspans.spec.js,84,"page.locator('xpath=//li/a[@href=""/educator/analytics/""]')",R3_STABLE_ATTR,,No,none
+Wingspans.spec.js,86,"page.locator('xpath=//li/a[@href=""/educator/""]')",R3_STABLE_ATTR,,No,none
+Wingspans.spec.js,88,"page.locator('xpath=//li/a[@href=""/educator/faculty/""]')",R3_STABLE_ATTR,,No,none
+Wingspans.spec.js,91,"page.locator(""xpath=//input[@placeholder='First name, Last name, Email']"")",R3_STABLE_ATTR,,No,none
+Wingspans.spec.js,93,"page.locator('[data-icon=""search""][style=""color: rgb(54, 54, 54);""]')",F7_STYLE_CLASS,,Yes,F7
+Wingspans.spec.js,95,"page.locator('[data-icon=""times""][style=""color: rgb(54, 54, 54);""]')",F7_STYLE_CLASS,,Yes,F7
+Wingspans.spec.js,99,"page.locator(""//div[@class='rounded-dropdown rounded-dropdown-primary no-dropdown-arrow dropdown']//button[@id='dropdown-basic']"")",F7_STYLE_CLASS,,Yes,F7
+Wingspans.spec.js,101,"page.locator('(//a[@href=""#"" and @class=""dropdown-item""])[1]')",F1_XPATH_ABS,,Yes,F1
+Wingspans.spec.js,103,"page.locator(""//div[contains(@class,'modal-body')]/div[contains(@class,'page-row page-flex-wrap')]/div[1]/div[1]/input[1]"")",F1_XPATH_ABS,F2_CSS_XPATH_CHAIN,Yes,F1;F2
+Wingspans.spec.js,105,"page.locator(""//div[contains(@class,'modal-body')]//div[2]//div[1]//input[1]"")",F1_XPATH_ABS,F2_CSS_XPATH_CHAIN,Yes,F1;F2
+Wingspans.spec.js,107,"page.locator(""//div[contains(@class,'modal-body')]//div[3]//div[1]//input[1]"")",F1_XPATH_ABS,F2_CSS_XPATH_CHAIN,Yes,F1;F2
+Wingspans.spec.js,109,"page.locator(""//div[contains(@class,'modal-body')]/div[contains(@class,'page-row page-flex-wrap')]/div[4]/div[1]/div[1]"")",F1_XPATH_ABS,F2_CSS_XPATH_CHAIN,Yes,F1;F2
+Wingspans.spec.js,111,"page.locator(""//span[normalize-space()='Admin']"")",B1_TEXT,,No,B1
+Wingspans.spec.js,113,"page.locator(""//div[contains(@aria-multiselectable,'false')]"")",R3_STABLE_ATTR,,No,none
+Wingspans.spec.js,115,"page.locator(""//span[normalize-space()='Mendocino College']"")",B1_TEXT,,No,B1
+Wingspans.spec.js,117,"page.locator(""//div[contains(@class,'modal-body')]/div[contains(@class,'page-row page-flex-wrap')]/div[7]/div[1]/div[1]"")",F1_XPATH_ABS,F2_CSS_XPATH_CHAIN,Yes,F1;F2
+Wingspans.spec.js,119,"page.locator(""//span[normalize-space()='Testtett']"")",B1_TEXT,,No,B1
+Wingspans.spec.js,121,"page.locator(""//div[@class='ui fluid multiple search selection dropdown ais-MenuSelect']"")",F7_STYLE_CLASS,,Yes,F7
+Wingspans.spec.js,123,"page.locator(""//span[normalize-space()='New group added after update']"")",B1_TEXT,,No,B1
+Wingspans.spec.js,125,"page.locator(""//button[normalize-space()='Save']"")",B1_TEXT,,No,B1
+Wingspans.spec.js,128,"page.locator(""xpath=//input[@placeholder='First name, Last name, Email']"")",R3_STABLE_ATTR,,No,none
+Wingspans.spec.js,130,"page.locator(""//div[contains(@class,'page-flex page-flex-space-between page-align-items-end')]//div//div[contains(@class,'page-header-search')]//button"")",F2_CSS_XPATH_CHAIN,F7_STYLE_CLASS,Yes,F2;F7
+Wingspans.spec.js,132,"page.locator(""xpath=//div[@class='no-dropdown-arrow edit-delete-dropdown']//button[@id='dropdown-basic']//*[name()='svg']//*[name()='path' and contains(@fill,'currentCol')]"")",F2_CSS_XPATH_CHAIN,F7_STYLE_CLASS,Yes,F2;F7
+Wingspans.spec.js,134,"page.locator(""//a[normalize-space()='Delete']"")",B1_TEXT,,No,B1
+Wingspans.spec.js,136,"page.locator(""//button[normalize-space()='Confirm Deletion Action']"")",B1_TEXT,,No,B1
+Wingspans.spec.js,138,"page.locator(""//div[contains(@class,'page-flex page-flex-space-between page-align-items-end')]//div//div[contains(@class,'page-header-search')]//button//*[name()='svg']"")",F2_CSS_XPATH_CHAIN,F7_STYLE_CLASS,Yes,F2;F7
+Wingspans.spec.js,142,"page.locator(""//div[@class='rounded-dropdown rounded-dropdown-primary no-dropdown-arrow dropdown']//button[@id='dropdown-basic']"")",F7_STYLE_CLASS,,Yes,F7
+Wingspans.spec.js,144,"page.locator('(//a[@href=""#"" and @class=""dropdown-item""])[1]')",F1_XPATH_ABS,,Yes,F1
+Wingspans.spec.js,146,"page.locator("" //div[contains(@class,'modal-body')]/div[contains(@class,'page-row page-flex-wrap')]/div[1]/div[1]/input[1]"")",F1_XPATH_ABS,F2_CSS_XPATH_CHAIN,Yes,F1;F2
+Wingspans.spec.js,148,"page.locator(""//div[contains(@class,'modal-body')]//div[2]//div[1]//input[1]"")",F1_XPATH_ABS,F2_CSS_XPATH_CHAIN,Yes,F1;F2
+Wingspans.spec.js,150,"page.locator(""//div[contains(@class,'modal-body')]//div[3]//div[1]//input[1]"")",F1_XPATH_ABS,F2_CSS_XPATH_CHAIN,Yes,F1;F2
+Wingspans.spec.js,152,"page.locator(""//div[contains(@class,'modal-body')]/div[contains(@class,'page-row page-flex-wrap')]/div[4]/div[1]/div[1]"")",F1_XPATH_ABS,F2_CSS_XPATH_CHAIN,Yes,F1;F2
+Wingspans.spec.js,154,"page.locator(""//span[normalize-space()='Faculty']"")",B1_TEXT,,No,B1
+Wingspans.spec.js,155,"page.locator(""//div[contains(@aria-multiselectable,'false')]"")",R3_STABLE_ATTR,,No,none
+Wingspans.spec.js,157,"page.locator(""//span[normalize-space()='The MET High School']"")",B1_TEXT,,No,B1
+Wingspans.spec.js,158,"page.locator(""//div[contains(@class,'modal-body')]/div[contains(@class,'page-row page-flex-wrap')]/div[7]/div[1]/div[1]"")",F1_XPATH_ABS,F2_CSS_XPATH_CHAIN,Yes,F1;F2
+Wingspans.spec.js,160,"page.locator(""//span[normalize-space()='Dept-1']"")",B1_TEXT,,No,B1
+Wingspans.spec.js,161,"page.locator(""//div[@class='ui fluid multiple search selection dropdown ais-MenuSelect']"")",F7_STYLE_CLASS,,Yes,F7
+Wingspans.spec.js,163,"page.locator(""//span[normalize-space()='Test one all group in all']"")",B1_TEXT,,No,B1
+Wingspans.spec.js,164,"page.locator(""//div[@class='page-row page-flex-wrap']/div[9]/div[1]/div[1]"")",F1_XPATH_ABS,F2_CSS_XPATH_CHAIN,Yes,F1;F2
+Wingspans.spec.js,166,"page.locator(""//span[normalize-space()='Male']"")",B1_TEXT,,No,B1
+Wingspans.spec.js,168,"page.locator(""//button[normalize-space()='Save']"")",B1_TEXT,,No,B1
+Wingspans.spec.js,170,"page.locator(""xpath=//input[@placeholder='First name, Last name, Email']"")",R3_STABLE_ATTR,,No,none
+Wingspans.spec.js,172,"page.locator(""//div[contains(@class,'page-flex page-flex-space-between page-align-items-end')]//div//div[contains(@class,'page-header-search')]//button"")",F2_CSS_XPATH_CHAIN,F7_STYLE_CLASS,Yes,F2;F7
+Wingspans.spec.js,174,"page.locator('//table[@class=""page-mb-2""]/tbody/tr/td[1]/div[@class=""custom-check-group""]/label')",F1_XPATH_ABS,F2_CSS_XPATH_CHAIN,Yes,F1;F2
+Wingspans.spec.js,176,"page.locator(""//button[@class='component-button component-button-submit page-btn-sm page-btn-outline']"")",F7_STYLE_CLASS,,Yes,F7
+Wingspans.spec.js,178,"page.locator(""//button[@class='component-button component-button-submit page-btn-sm']"")",F7_STYLE_CLASS,,Yes,F7
+Wingspans.spec.js,180,"page.locator(""//div[@class='page-flex page-flex-space-between page-align-items-end']//div//div[@class='page-header-search']//button//*[name()='svg']"")",F2_CSS_XPATH_CHAIN,F7_STYLE_CLASS,Yes,F2;F7
+Wingspans.spec.js,186,"page.locator(""//div[@class='rounded-dropdown rounded-dropdown-outline-primary no-dropdown-arrow dropdown']//button[@id='dropdown-basic']"")",F7_STYLE_CLASS,,Yes,F7
+Wingspans.spec.js,188,"page.locator(""//a[normalize-space()='Create New']"")",B1_TEXT,,No,B1
+Wingspans.spec.js,190,"page.locator(""//div[@class='educator-form-group form-group']//input[@type='text']"").first()",F4_POSITIONAL_API,F7_STYLE_CLASS,Yes,F4;F7
+Wingspans.spec.js,192,"page.locator(""//div[@class='educator-form-group form-group']//input[@type='text']"")",F7_STYLE_CLASS,,Yes,F7
+Wingspans.spec.js,196,"page.locator(""//li[1]//a[1]//*[name()='svg']//*[name()='path' and contains(@fill,'currentCol')]"")",F1_XPATH_ABS,F2_CSS_XPATH_CHAIN,Yes,F1;F2
+Wingspans.spec.js,198,"page.locator(""//li[2]//a[1]//*[name()='svg']//*[name()='path' and contains(@fill,'currentCol')]"")",F1_XPATH_ABS,F2_CSS_XPATH_CHAIN,Yes,F1;F2
+Wingspans.spec.js,200,"page.locator(""//li[3]//a[1]//*[name()='svg']//*[name()='path' and contains(@fill,'currentCol')]"")",F1_XPATH_ABS,F2_CSS_XPATH_CHAIN,Yes,F1;F2
+Wingspans.spec.js,202,"page.locator('//button[@type=""submit"" and @class=""component-button component-button-submit page-btn-sm""]')",F7_STYLE_CLASS,,Yes,F7
+Wingspans.spec.js,204,"page.locator('//div[@class=""page-filter-button page-flex page-flex-wrap""]/div[4]')",F1_XPATH_ABS,,Yes,F1
+Wingspans.spec.js,206,"page.locator(""(//input[@role='searchbox'])[1]"")",F1_XPATH_ABS,,Yes,F1
+Wingspans.spec.js,209,"page.locator(`//span[normalize-space()=""${randomFirstNames[i]}""]`)",B1_TEXT,,No,B1
+Wingspans.spec.js,211,"page.locator(""//a[@class='page-links']"")",R3_STABLE_ATTR,,No,none
+UnicornTraineeWebsiteAzureDemo.test.js,7,"page.waitForSelector(""#inputUserName"")",R3_STABLE_ATTR,,No,none
+UnicornTraineeWebsiteAzureDemo.test.js,9,"page.click(""#inputUserName"")",R3_STABLE_ATTR,,No,none
+UnicornTraineeWebsiteAzureDemo.test.js,13,"page.type('input[id=""inputUserName""]', email)",R3_STABLE_ATTR,,No,none
+UnicornTraineeWebsiteAzureDemo.test.js,14,"page.waitForSelector('input[id=""inputPassword""]')",R3_STABLE_ATTR,,No,none
+UnicornTraineeWebsiteAzureDemo.test.js,15,"page.type('input[id=""inputPassword""]', password)",R3_STABLE_ATTR,,No,none
+UnicornTraineeWebsiteAzureDemo.test.js,16,"page.waitForSelector('button[class=""btn btn-lg btn-block text-white mt-5 primary-btn""]')",F7_STYLE_CLASS,,Yes,F7
+UnicornTraineeWebsiteAzureDemo.test.js,18,"page.click('button[class=""btn btn-lg btn-block text-white mt-5 primary-btn""]')",F7_STYLE_CLASS,,Yes,F7
+UnicornTraineeWebsiteAzureDemo.test.js,20,"page.waitForSelector('input[id=""address""]')",R3_STABLE_ATTR,,No,none
+UnicornTraineeWebsiteAzureDemo.test.js,21,"page.type('input[id=""address""]', ""23,South Avenue Street,NY,USA"")",R3_STABLE_ATTR,,No,none
+UnicornTraineeWebsiteAzureDemo.test.js,22,"page.waitForSelector('input[id=""fileNumber""]')",R3_STABLE_ATTR,,No,none
+UnicornTraineeWebsiteAzureDemo.test.js,23,"page.type('input[id=""fileNumber""]', ""762347624"")",R3_STABLE_ATTR,,No,none
+UnicornTraineeWebsiteAzureDemo.test.js,25,"page.waitForSelector(' button[class=""btn btn-primary ml-3 primary-btn""]')",F7_STYLE_CLASS,,Yes,F7
+UnicornTraineeWebsiteAzureDemo.test.js,26,"page.click(' button[class=""btn btn-primary ml-3 primary-btn""]')",F7_STYLE_CLASS,,Yes,F7
+UnicornTraineeWebsiteAzureDemo.test.js,28,"page.waitForSelector(""app-sidenav > div > div > a:nth-child(1)>.menu-item-text"")",F3_POSITIONAL_SEL,F2_CSS_XPATH_CHAIN,Yes,F3;F2
+UnicornTraineeWebsiteAzureDemo.test.js,29,"page.click(""app-sidenav > div > div > a:nth-child(1)>.menu-item-text"")",F3_POSITIONAL_SEL,F2_CSS_XPATH_CHAIN,Yes,F3;F2
+UnicornTraineeWebsiteAzureDemo.test.js,31,"page.waitForSelector(""app-file-card:nth-child(3) > div > div > a"")",F3_POSITIONAL_SEL,F2_CSS_XPATH_CHAIN,Yes,F3;F2
+UnicornTraineeWebsiteAzureDemo.test.js,32,"page.click(""app-file-card:nth-child(3) > div > div > a"")",F3_POSITIONAL_SEL,F2_CSS_XPATH_CHAIN,Yes,F3;F2
+UnicornTraineeWebsiteAzureDemo.test.js,33,"page.waitForSelector(""//*[@class='btn btn-primary primary-btn']"")",F7_STYLE_CLASS,,Yes,F7
+UnicornTraineeWebsiteAzureDemo.test.js,34,"page.click(""//*[@class='btn btn-primary primary-btn']"")",F7_STYLE_CLASS,,Yes,F7
+UnicornTraineeWebsiteAzureDemo.test.js,35,"page.waitForSelector('input[id=""address""]')",R3_STABLE_ATTR,,No,none
+UnicornTraineeWebsiteAzureDemo.test.js,36,"page.type('input[id=""address""]', ""2004,nyati elan phs1,Bk,wagholi"")",R3_STABLE_ATTR,,No,none
+UnicornTraineeWebsiteAzureDemo.test.js,37,"page.waitForSelector('(//*[@id=""fileNumber""])[2]')",F1_XPATH_ABS,,Yes,F1
+UnicornTraineeWebsiteAzureDemo.test.js,38,"page.type('(//*[@id=""fileNumber""])[2]', ""11223344"")",F1_XPATH_ABS,,Yes,F1
+UnicornTraineeWebsiteAzureDemo.test.js,40,"page.waitForSelector(' button[class=""btn btn-primary ml-3 primary-btn""]')",F7_STYLE_CLASS,,Yes,F7
+UnicornTraineeWebsiteAzureDemo.test.js,41,"page.click(' button[class=""btn btn-primary ml-3 primary-btn""]')",F7_STYLE_CLASS,,Yes,F7
+UnicornTraineeWebsiteAzureDemo.test.js,43,"page.waitForSelector(""app-sidenav > div > div > a:nth-child(1)>.menu-item-text"")",F3_POSITIONAL_SEL,F2_CSS_XPATH_CHAIN,Yes,F3;F2
+UnicornTraineeWebsiteAzureDemo.test.js,44,"page.click(""app-sidenav > div > div > a:nth-child(1)>.menu-item-text"")",F3_POSITIONAL_SEL,F2_CSS_XPATH_CHAIN,Yes,F3;F2
+UnicornTraineeWebsiteAzureDemo.test.js,17,"const alertnotify = ""div:nth-child(3) > div""",F3_POSITIONAL_SEL,,Yes,F3
+scoring.spec.js,6,page.waitForSelector('#game-canvas'),R3_STABLE_ATTR,,No,none
+scoring.spec.js,12,page.locator('#hud-score'),R3_STABLE_ATTR,,No,none
+scoring.spec.js,20,page.locator('#hud-score'),R3_STABLE_ATTR,,No,none
+scoring.spec.js,30,page.locator('#hud-score'),R3_STABLE_ATTR,,No,none
+scoring.spec.js,39,page.locator('#hud-score'),R3_STABLE_ATTR,,No,none
+scoring.spec.js,44,page.locator('#hud-score'),R3_STABLE_ATTR,,No,none
+scoring.spec.js,49,page.locator('#hud-lives'),R3_STABLE_ATTR,,No,none
+scoring.spec.js,58,page.locator('#hud-lives'),R3_STABLE_ATTR,,No,none
+scoring.spec.js,64,page.locator('#timer-bar'),R3_STABLE_ATTR,,No,none
+scoring.spec.js,72,page.locator('#hud-level'),R3_STABLE_ATTR,,No,none
+flowtest.test.js,10,"page.getByRole('button', { name: 'Get Started' }).first()",F4_POSITIONAL_API,,Yes,F4
+flowtest.test.js,16,"page.getByRole('button', { name: 'Sign in with Google Continue' })",R1_USER_FACING,,No,none
+flowtest.test.js,21,"page.getByRole('textbox', { name: 'Email or phone' })",R1_USER_FACING,,No,none
+flowtest.test.js,22,"page.getByRole('button', { name: 'Next' })",R1_USER_FACING,,No,none
+flowtest.test.js,24,"page.getByRole('textbox', { name: 'Enter your password' })",R1_USER_FACING,,No,none
+flowtest.test.js,27,"page.getByRole('button', { name: 'Next' })",R1_USER_FACING,,No,none
+flowtest.test.js,34,"page.getByRole('button', { name: 'Go To Dashboard' })",R1_USER_FACING,,No,none
+flowtest.test.js,42,"page.getByRole('link', { name: 'Budgets' })",R1_USER_FACING,,No,none
+flowtest.test.js,46,page.getByText('+Create New Budget'),B1_TEXT,,No,B1
+flowtest.test.js,47,"page.getByRole('textbox', { name: 'e.g. Food' })",R1_USER_FACING,,No,none
+flowtest.test.js,48,page.getByPlaceholder('e.g. Rs.5000'),R1_USER_FACING,,No,none
+flowtest.test.js,49,page.locator('div').filter({ hasText: /^Create Budget$/ }),B1_TEXT,,No,B1
+flowtest.test.js,52,"page.getByRole('link', { name: 'Dashboard' })",R1_USER_FACING,,No,none
+flowtest.test.js,57,"page.getByRole('link', { name: '😀 Playwright Test 0 Item Rs.' }).first()",F4_POSITIONAL_API,,Yes,F4
+flowtest.test.js,62,"page.getByRole('textbox', { name: 'e.g. Expense Name' })",R1_USER_FACING,,No,none
+flowtest.test.js,63,"page.getByRole('textbox', { name: 'e.g. 1000' })",R1_USER_FACING,,No,none
+flowtest.test.js,64,"page.getByRole('button', { name: 'Add New Expense' })",R1_USER_FACING,,No,none
+flowtest.test.js,67,"page.getByRole('link', { name: 'Dashboard' })",R1_USER_FACING,,No,none
+flowtest.test.js,72,page.getByText('ActivityPlaywright'),B1_TEXT,,No,B1
+flowtest.test.js,78,"page.getByRole('heading', { name: 'Delete' }).first()",F4_POSITIONAL_API,,Yes,F4
+flowtest.test.js,82,"page.getByRole('link', { name: 'Budgets' })",R1_USER_FACING,,No,none
+flowtest.test.js,84,"page.getByRole('link', { name: '😀 Playwright Test 0 Item Rs.' }).first()",F4_POSITIONAL_API,,Yes,F4
+flowtest.test.js,85,"page.getByRole('button', { name: 'Delete' })",R1_USER_FACING,,No,none
+flowtest.test.js,87,"page.getByRole('button', { name: 'Continue' })",R1_USER_FACING,,No,none
+checkout.spec.js,11,"page.getByRole('button', { name: /dodaj.*korpu/i })",R1_USER_FACING,,No,none
+checkout.spec.js,17,"page.locator('#cartCount, [data-cart-toggle]').first()",F4_POSITIONAL_API,,Yes,F4
+checkout.spec.js,20,"page.getByRole('button', { name: /poručite|checkout/i })",R1_USER_FACING,,No,none
+checkout.spec.js,21,"page.getByRole('link', { name: /poručite|checkout/i })",R1_USER_FACING,,No,none
+checkout.spec.js,38,page.textContent('body'),X_OTHER,,No,none
+checkout.spec.js,46,"page.locator('#orderViberBtn, button:has-text(""Viber"")').first()",F4_POSITIONAL_API,,Yes,F4
+checkout.spec.js,52,"page.locator('#firstName, input[name=""firstName""]')",R3_STABLE_ATTR,,No,none
+checkout.spec.js,63,"page.fill('#firstName, input[name=""firstName""]', 'Marko')",R3_STABLE_ATTR,,No,none
+checkout.spec.js,64,"page.fill('#lastName, input[name=""lastName""]', 'Marković')",R3_STABLE_ATTR,,No,none
+checkout.spec.js,65,"page.fill('#email, input[name=""email""]', 'marko@example.com')",R3_STABLE_ATTR,,No,none
+checkout.spec.js,66,"page.fill('#phone, input[name=""phone""]', '+381621234567')",R3_STABLE_ATTR,,No,none
+checkout.spec.js,69,"page.fill('#address, input[name=""address""]', 'Knez Mihailova 1')",R3_STABLE_ATTR,,No,none
+checkout.spec.js,70,"page.fill('#city, input[name=""city""]', 'Beograd')",R3_STABLE_ATTR,,No,none
+checkout.spec.js,71,"page.fill('#postalCode, input[name=""postalCode""]', '11000')",R3_STABLE_ATTR,,No,none
+checkout.spec.js,74,"page.locator('input[name=""shippingMethod""][value=""standard""]')",R3_STABLE_ATTR,,No,none
+checkout.spec.js,80,"page.locator('input[name=""paymentMethod""][value=""pouzecem""]')",R3_STABLE_ATTR,,No,none
+checkout.spec.js,86,"page.locator('#terms, input[type=""checkbox""]').last()",F4_POSITIONAL_API,,Yes,F4
+checkout.spec.js,97,"page.locator('#shippingAmount, [data-shipping-amount]')",R3_STABLE_ATTR,,No,none
+checkout.spec.js,101,"page.locator('input[name=""shippingMethod""][value=""standard""]')",R3_STABLE_ATTR,,No,none
+checkout.spec.js,115,"page.locator('input[name=""shippingMethod""][value=""pickup""]')",R3_STABLE_ATTR,,No,none
+checkout.spec.js,121,"page.locator('#shippingAmount, [data-shipping-amount]')",R3_STABLE_ATTR,,No,none
+checkout.spec.js,132,"page.locator('#totalAmount, [data-total-amount]')",R3_STABLE_ATTR,,No,none
+checkout.spec.js,148,"page.locator('button[id*=""order""], button:has-text(""Viber""), button:has-text(""WhatsApp"")')",B1_TEXT,,No,B1
+checkout.spec.js,155,"page.locator('#orderItemCount, [data-item-count]')",R3_STABLE_ATTR,,No,none
+checkout.spec.js,171,page.textContent('body'),X_OTHER,,No,none
+checkout.spec.js,183,"page.locator('a[href*=""/proizvod/""]').first()",F4_POSITIONAL_API,,Yes,F4
+checkout.spec.js,188,"page.getByRole('button', { name: /dodaj.*korpu/i })",R1_USER_FACING,,No,none
+checkout.spec.js,193,"page.locator('#cartCount, [data-cart-toggle]').first()",F4_POSITIONAL_API,,Yes,F4
+checkout.spec.js,202,"page.fill('#firstName, input[name=""firstName""]', 'Test')",R3_STABLE_ATTR,,No,none
+checkout.spec.js,203,"page.fill('#lastName, input[name=""lastName""]', 'User')",R3_STABLE_ATTR,,No,none
+checkout.spec.js,204,"page.fill('#email, input[name=""email""]', 'test@example.com')",R3_STABLE_ATTR,,No,none
+checkout.spec.js,205,"page.fill('#phone, input[name=""phone""]', '+381621234567')",R3_STABLE_ATTR,,No,none
+checkout.spec.js,206,"page.fill('#address, input[name=""address""]', 'Test Address 1')",R3_STABLE_ATTR,,No,none
+checkout.spec.js,207,"page.fill('#city, input[name=""city""]', 'Beograd')",R3_STABLE_ATTR,,No,none
+checkout.spec.js,208,"page.fill('#postalCode, input[name=""postalCode""]', '11000')",R3_STABLE_ATTR,,No,none
+checkout.spec.js,211,"page.locator('#terms, input[type=""checkbox""]').last()",F4_POSITIONAL_API,,Yes,F4
+checkout.spec.js,217,"page.locator('#checkoutForm, form').first()",F4_POSITIONAL_API,,Yes,F4
+MYQC.test.js,11,page.locator('#userName'),R3_STABLE_ATTR,,No,none
+MYQC.test.js,12,page.locator('#userPass'),R3_STABLE_ATTR,,No,none
+MYQC.test.js,13,page.locator('#loginBtn'),R3_STABLE_ATTR,,No,none
+MYQC.test.js,16,page.locator('#\\37 > td:nth-child(8) > span'),F3_POSITIONAL_SEL,F2_CSS_XPATH_CHAIN,Yes,F3;F2
+MYQC.test.js,21,page.locator('#greeting-message-edit'),R3_STABLE_ATTR,,No,none
+MYQC.test.js,52,page.locator('#logoutLink'),R3_STABLE_ATTR,,No,none
+MYQC.test.js,53,page.locator('#logoutMyQCLink'),R3_STABLE_ATTR,,No,none
+MYQC.test.js,63,page.locator('#loginName'),R3_STABLE_ATTR,,No,none
+MYQC.test.js,64,page.locator('#loginPassword'),R3_STABLE_ATTR,,No,none
+MYQC.test.js,65,page.locator('#loginButton'),R3_STABLE_ATTR,,No,none
+MYQC.test.js,73,"page.locator('//*[@id=""loginFormContainer""]/div[2]/label')",F1_XPATH_ABS,F2_CSS_XPATH_CHAIN,Yes,F1;F2
+MYQC.test.js,80,page.locator('button#store-18'),R3_STABLE_ATTR,,No,none
+MYQC.test.js,81,page.locator('button#store-18'),R3_STABLE_ATTR,,No,none
+MYQC.test.js,89,page.locator('#keypad-41 > ul > button:nth-child(2) > div.line-details.line-center_details > div.line_name'),F3_POSITIONAL_SEL,F2_CSS_XPATH_CHAIN,Yes,F3;F2;F7
+MYQC.test.js,90,page.locator('#keypad-41 > ul > button:nth-child(2) > div.line-details.line-center_details > div.line_description.line-center_description'),F3_POSITIONAL_SEL,F2_CSS_XPATH_CHAIN,Yes,F3;F2;F7
+MYQC.test.js,95,page.locator('#product-detail-page > div.product-detail_container.scrollElement > div.product-detail_bottom-container > div.product-detail_prep-option-menu-list > div > div.prep-option-menu_list > div:nth-child(3) > div.prep-option_select-container'),F3_POSITIONAL_SEL,F2_CSS_XPATH_CHAIN,Yes,F3;F2;F7
+MYQC.test.js,100,page.locator('#product-detail-page > div.product-detail_container.scrollElement > div.product-detail_bottom-container > div.product-detail_modifier-menu-list > div > div.modifier-menu_list > div:nth-child(4) > div.modifier_details.variable-height.align-mod > div.modifier_select-container'),F3_POSITIONAL_SEL,F2_CSS_XPATH_CHAIN,Yes,F3;F2;F7
+MYQC.test.js,105,page.locator('#product-detail-page > div.product-detail_button-container.hide-swap > button.product-detail_button.no-border > div.product-detail_button-label'),F2_CSS_XPATH_CHAIN,F7_STYLE_CLASS,Yes,F2;F7
+MYQC.test.js,110,page.locator('#suggestive-list-165 > li:nth-child(1) > div.suggestive-button-container > button > span'),F3_POSITIONAL_SEL,F2_CSS_XPATH_CHAIN,Yes,F3;F2
+MYQC.test.js,115,page.locator('#suggestive_button-next'),R3_STABLE_ATTR,,No,none
+MYQC.test.js,120,page.locator('#keypad-banner-cart'),R3_STABLE_ATTR,,No,none
+MYQC.test.js,127,page.locator('#cartList > div:nth-child(1) > div > div > div.slick-slide.slick-current.slick-active > div > button > div.cart-line_price-container > div.cart-line_total.accent-color-two'),F3_POSITIONAL_SEL,F2_CSS_XPATH_CHAIN,Yes,F3;F2;F7
+MYQC.test.js,128,page.locator('#cartList > div:nth-child(2) > div > div > div.slick-slide.slick-current.slick-active > div > button > div.cart-line_price-container > div.cart-line_total.accent-color-two'),F3_POSITIONAL_SEL,F2_CSS_XPATH_CHAIN,Yes,F3;F2;F7
+MYQC.test.js,129,page.locator('#cart-bottom-subtotal'),R3_STABLE_ATTR,,No,none
+MYQC.test.js,134,page.locator('#checkOutButton'),R3_STABLE_ATTR,,No,none
+MYQC.test.js,136,page.locator('#suggestive_button-next'),R3_STABLE_ATTR,,No,none
+MYQC.test.js,142,page.locator('#redeemContinue'),R3_STABLE_ATTR,,No,none
+MYQC.test.js,146,page.locator('#placeOrderBtn'),R3_STABLE_ATTR,,No,none
+MYQC.test.js,150,page.locator('#order-placed_view-receipt-btn'),R3_STABLE_ATTR,,No,none
+MYQC.test.js,155,page.locator('#receipt-view > header > a > i'),F2_CSS_XPATH_CHAIN,,Yes,F2
+MYQC.test.js,174,page.locator('#userName'),R3_STABLE_ATTR,,No,none
+MYQC.test.js,175,page.locator('#userPass'),R3_STABLE_ATTR,,No,none
+MYQC.test.js,176,page.locator('#loginBtn'),R3_STABLE_ATTR,,No,none
+MYQC.test.js,178,page.locator('#\\37 > td:nth-child(8) > span'),F3_POSITIONAL_SEL,F2_CSS_XPATH_CHAIN,Yes,F3;F2
+MYQC.test.js,181,page.locator('#nav-onlineordering'),R3_STABLE_ATTR,,No,none
+MYQC.test.js,185,page.locator('#orderType-delivery'),R3_STABLE_ATTR,,No,none
+MYQC.test.js,189,page.locator('#store-selector-location-delivery'),R3_STABLE_ATTR,,No,none
+MYQC.test.js,193,page.locator('#stores-available > div > div.template-gen.store-info-container > h2'),F2_CSS_XPATH_CHAIN,F7_STYLE_CLASS,Yes,F2;F7
+MYQC.test.js,197,page.locator('#keypad-94 > ul > button:nth-child(1) > div.line-details.line-center_details > div.line_name > span'),F3_POSITIONAL_SEL,F2_CSS_XPATH_CHAIN,Yes,F3;F2;F7
+MYQC.test.js,201,page.locator('#product-detail-page > div.product-detail_container.scrollElement > div.product-detail_bottom-container > div.product-detail_info-container > div.product-detail_name-container > button > img'),F2_CSS_XPATH_CHAIN,F7_STYLE_CLASS,Yes,F2;F7
+MYQC.test.js,205,page.locator('#product-detail-page > div.product-detail_container.scrollElement > div.product-detail_bottom-container > div.product-detail_prep-option-menu-list.add-prep-margin > div > div.prep-option-menu_list > div:nth-child(4) > div.prep-option_detail-container > div.prep-option_name'),F3_POSITIONAL_SEL,F2_CSS_XPATH_CHAIN,Yes,F3;F2;F7
+MYQC.test.js,209,page.locator('#product-detail-page > div.product-detail_button-container.hide-swap > button.product-detail_button.no-border > div.product-detail_button-label'),F2_CSS_XPATH_CHAIN,F7_STYLE_CLASS,Yes,F2;F7
+Sprint-2-Presentation.test.js,22,"page.getByRole('link', { name: 'Sign-In / Register' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,23,"page.getByRole('textbox', { name: 'Enter your email' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,24,"page.getByRole('textbox', { name: 'Enter your email' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,25,"page.getByRole('textbox', { name: 'Enter your password' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,26,"page.getByRole('textbox', { name: 'Enter your password' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,27,"page.getByRole('button', { name: 'Sign In' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,31,"page.getByRole('link', { name: 'user titan titan@gmail.com' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,35,"page.getByRole('link', { name: 'Membership' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,43,"page.getByRole('link', { name: 'Explore Stay' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,49,"page.getByRole('link', { name: 'Nova Terrace Nova Terrace' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,55,"page.getByRole('button', { name: 'Show Allowed Facilities Only' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,57,"page.getByRole('button', { name: 'Show All' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,61,"page.getByRole('link', { name: 'Booking' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,62,"page.getByRole('button', { name: 'Open' }).first()",F4_POSITIONAL_API,,Yes,F4
+Sprint-2-Presentation.test.js,63,"page.getByRole('combobox', { name: 'Select Your Hotel' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,64,"page.getByRole('option', { name: 'Nova Terrace' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,65,"page.getByRole('combobox', { name: 'Select Your Room' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,66,"page.getByRole('combobox', { name: 'Select Your Room' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,67,"page.getByRole('option', { name: 'Room 501 - suite - $' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,68,"page.getByRole('button', { name: 'Choose date' }).first()",F4_POSITIONAL_API,,Yes,F4
+Sprint-2-Presentation.test.js,69,"page.getByRole('button', { name: 'Next month' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,70,"page.getByRole('gridcell', { name: '20' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,71,"page.getByRole('button', { name: 'Choose date, selected date is May 21,' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,72,"page.getByRole('gridcell', { name: '23' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,73,"page.getByRole('button', { name: 'BOOK NOW' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,76,"page.getByRole('radio', { name: 'Bank' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,77,page.getByRole('combobox'),F8_UNDERSPECIFIED,,Yes,F8
+Sprint-2-Presentation.test.js,78,page.getByRole('spinbutton'),F8_UNDERSPECIFIED,,Yes,F8
+Sprint-2-Presentation.test.js,79,page.getByRole('spinbutton').first(),F4_POSITIONAL_API,F8_UNDERSPECIFIED,Yes,F4;F8
+Sprint-2-Presentation.test.js,83,"page.getByRole('checkbox', { name: 'Use Credit' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,87,"page.getByRole('button', { name: 'Pay USD' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,88,"page.getByRole('button', { name: 'See Your Booking' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,90,page.locator('.MuiButtonBase-root').first(),F4_POSITIONAL_API,F7_STYLE_CLASS,Yes,F4;F7;F8
+Sprint-2-Presentation.test.js,94,"page.getByRole('button', { name: 'User avatar' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,95,"page.getByRole('link', { name: 'Sign out' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,96,"page.getByRole('button', { name: 'Log Out' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,100,"page.getByRole('link', { name: 'Sign-In / Register' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,101,"page.getByRole('textbox', { name: 'Enter your email' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,102,"page.getByRole('textbox', { name: 'Enter your email' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,103,"page.getByRole('textbox', { name: 'Enter your password' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,104,"page.getByRole('textbox', { name: 'Enter your password' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,105,"page.getByRole('button', { name: 'Sign In' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,109,"page.getByRole('button', { name: 'User avatar' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,110,"page.getByRole('link', { name: 'All Bookings' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,112,page.locator('.MuiButtonBase-root').first(),F4_POSITIONAL_API,F7_STYLE_CLASS,Yes,F4;F7;F8
+Sprint-2-Presentation.test.js,116,"page.getByRole('button', { name: 'User avatar' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,117,"page.getByRole('link', { name: 'All Payments' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,124,"page.getByRole('button', { name: 'Update' }).first()",F4_POSITIONAL_API,,Yes,F4
+Sprint-2-Presentation.test.js,125,"page.getByRole('button', { name: 'Update' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,126,"page.getByRole('button', { name: 'OK' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,133,"page.getByRole('link', { name: 'user Nova Terrace NovaTerrace' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,139,"page.getByRole('cell', { name: '฿1,500' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,141,"page.getByRole('button', { name: 'Buy Package' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,142,"page.getByRole('button', { name: 'Yes, I want!' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,143,"page.getByRole('button', { name: 'OK' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,150,"page.getByRole('link', { name: 'HOTELIO' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,154,"page.getByRole('button', { name: 'User avatar' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,155,"page.getByRole('link', { name: 'Sign out' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,156,"page.getByRole('button', { name: 'Log Out' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,160,"page.getByRole('link', { name: 'Sign-In / Register' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,161,"page.getByRole('textbox', { name: 'Enter your email' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,162,"page.getByRole('textbox', { name: 'Enter your email' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,163,"page.getByRole('textbox', { name: 'Enter your password' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,164,"page.getByRole('textbox', { name: 'Enter your password' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,165,"page.getByRole('button', { name: 'Sign In' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,168,"page.getByRole('link', { name: 'user Main Admin admin@gmail.' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,175,page.locator('select'),F8_UNDERSPECIFIED,,Yes,F8
+Sprint-2-Presentation.test.js,177,page.locator('select'),F8_UNDERSPECIFIED,,Yes,F8
+Sprint-2-Presentation.test.js,179,page.locator('select'),F8_UNDERSPECIFIED,,Yes,F8
+Sprint-2-Presentation.test.js,181,page.locator('select'),F8_UNDERSPECIFIED,,Yes,F8
+Sprint-2-Presentation.test.js,183,"page.getByRole('combobox', { name: 'Select a User' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,184,"page.getByRole('combobox', { name: 'Select a User' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,185,"page.getByRole('option', { name: 'titan' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,188,"page.getByRole('cell', { name: 'user titan' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,189,"page.getByRole('button', { name: 'User avatar' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,193,"page.getByRole('button', { name: 'User avatar' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,194,"page.getByRole('link', { name: 'All Bookings' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,196,page.locator('.MuiButtonBase-root').first(),F4_POSITIONAL_API,F7_STYLE_CLASS,Yes,F4;F7;F8
+Sprint-2-Presentation.test.js,198,"page.getByRole('button', { name: 'Edit' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,200,page.getByRole('combobox'),F8_UNDERSPECIFIED,,Yes,F8
+Sprint-2-Presentation.test.js,202,"page.getByRole('button', { name: 'Save' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,203,"page.getByRole('button', { name: 'Yes, update!' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,204,"page.getByRole('button', { name: 'OK' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,207,page.locator('a').filter({ hasText: 'Main Adminadmin@gmail.com' }),B1_TEXT,,No,B1
+Sprint-2-Presentation.test.js,213,"page.getByRole('combobox', { name: 'Select a User' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,214,"page.getByRole('combobox', { name: 'Select a User' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,215,"page.getByRole('option', { name: 'titan' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,216,"page.getByRole('cell', { name: 'user titan' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,220,"page.getByRole('button', { name: 'User avatar' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,221,"page.getByRole('link', { name: 'Sign out' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,222,page.locator('div').filter({ hasText: /^Log Out$/ }),B1_TEXT,,No,B1
+Sprint-2-Presentation.test.js,226,"page.getByRole('link', { name: 'Sign-In / Register' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,227,"page.getByRole('textbox', { name: 'Enter your email' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,228,"page.getByRole('textbox', { name: 'Enter your email' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,229,"page.getByRole('textbox', { name: 'Enter your password' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,230,"page.getByRole('textbox', { name: 'Enter your password' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,231,"page.getByRole('textbox', { name: 'Enter your password' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,232,"page.getByRole('button', { name: 'Sign In' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,235,"page.getByRole('link', { name: 'user titan titan@gmail.com' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,236,"page.getByRole('link', { name: 'Membership' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,243,"page.getByRole('button', { name: 'User avatar' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,244,"page.getByRole('link', { name: 'Sign out' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,245,"page.getByRole('button', { name: 'Log Out' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,249,"page.getByRole('link', { name: 'Sign-In / Register' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,250,"page.getByRole('textbox', { name: 'Enter your email' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,251,"page.getByRole('textbox', { name: 'Enter your email' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,252,"page.getByRole('textbox', { name: 'Enter your password' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,253,"page.getByRole('textbox', { name: 'Enter your password' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,254,"page.getByRole('button', { name: 'Sign In' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,257,"page.getByRole('button', { name: 'User avatar' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,258,"page.getByRole('link', { name: 'All Bookings' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,259,page.locator('.MuiButtonBase-root').first(),F4_POSITIONAL_API,F7_STYLE_CLASS,Yes,F4;F7;F8
+Sprint-2-Presentation.test.js,261,"page.getByRole('button', { name: 'Delete' }).first()",F4_POSITIONAL_API,,Yes,F4
+Sprint-2-Presentation.test.js,262,"page.getByRole('button', { name: 'Yes, delete it!' })",R1_USER_FACING,,No,none
+Sprint-2-Presentation.test.js,263,"page.getByRole('button', { name: 'OK' })",R1_USER_FACING,,No,none
+ui-undo-mobile.spec.js,8,"page.waitForSelector('input, button')",F8_UNDERSPECIFIED,,Yes,F8
+ui-undo-mobile.spec.js,14,page.getByLabel(/Projeto/),R1_USER_FACING,,No,none
+ui-undo-mobile.spec.js,17,"page.locator('button:has-text(""Entrar como Convidado"")')",B1_TEXT,,No,B1
+ui-undo-mobile.spec.js,22,"page.getByRole('button', { name: /Confirmar/i }).first()",F4_POSITIONAL_API,,Yes,F4
+ui-undo-mobile.spec.js,26,"page.waitForSelector('[data-testid^=""action-bar-""]')",R2_TEST_ID,,No,none
+ui-undo-mobile.spec.js,40,page.getByTestId('action-bar-desktop'),R2_TEST_ID,,No,none
+ui-undo-mobile.spec.js,42,"actionBar.locator('button', { hasText: 'Confirmar' })",B1_TEXT,,No,B1
+ui-undo-mobile.spec.js,48,"page.getByTestId('action-bar-desktop').locator('button', { hasText: 'Confirmar' })",B1_TEXT,,No,B1
+ui-undo-mobile.spec.js,54,"page.getByTestId('action-bar-desktop').locator('button', { hasText: 'Confirmar' })",B1_TEXT,,No,B1
+ui-undo-mobile.spec.js,59,page.getByTestId('action-bar-desktop').locator('button').first(),F4_POSITIONAL_API,F8_UNDERSPECIFIED,Yes,F4;F8
+ui-undo-mobile.spec.js,73,page.getByTestId('action-bar-tablet'),R2_TEST_ID,,No,none
+ui-undo-mobile.spec.js,75,tabletBar.locator('button').first(),F4_POSITIONAL_API,F8_UNDERSPECIFIED,Yes,F4;F8
+ui-undo-mobile.spec.js,80,page.getByTestId('action-bar-tablet'),R2_TEST_ID,,No,none
+ui-undo-mobile.spec.js,81,tabletBar.locator('button'),R2_TEST_ID,,No,none
+ui-undo-mobile.spec.js,92,page.getByTestId('action-bar-tablet'),R2_TEST_ID,,No,none
+ui-undo-mobile.spec.js,105,page.getByTestId('action-bar-mobile'),R2_TEST_ID,,No,none
+ui-undo-mobile.spec.js,107,mobileBar.locator('button'),R2_TEST_ID,,No,none
+ui-undo-mobile.spec.js,112,page.getByTestId('action-bar-mobile'),R2_TEST_ID,,No,none
+ui-undo-mobile.spec.js,113,mobileBar.locator('button'),R2_TEST_ID,,No,none
+ui-undo-mobile.spec.js,122,page.getByTestId('action-bar-mobile'),R2_TEST_ID,,No,none
+ui-undo-mobile.spec.js,123,mobileBar.locator('button').first(),F4_POSITIONAL_API,F8_UNDERSPECIFIED,Yes,F4;F8
+ui-undo-mobile.spec.js,129,page.getByTestId('action-bar-mobile'),R2_TEST_ID,,No,none
+ui-undo-mobile.spec.js,130,mobileBar.locator('button').first(),F4_POSITIONAL_API,F8_UNDERSPECIFIED,Yes,F4;F8
+ui-undo-mobile.spec.js,136,page.getByTestId('action-bar-mobile'),R2_TEST_ID,,No,none
+ui-undo-mobile.spec.js,137,mobileBar.locator('button').first(),F4_POSITIONAL_API,F8_UNDERSPECIFIED,Yes,F4;F8
+ui-undo-mobile.spec.js,143,page.getByTestId('action-bar-mobile'),R2_TEST_ID,,No,none
+ui-undo-mobile.spec.js,152,page.locator('button[aria-label]'),R3_STABLE_ATTR,,No,none
+ui-undo-mobile.spec.js,164,"page.locator('button:has-text(""Confirmar"")').first()",F4_POSITIONAL_API,B1_TEXT,Yes,F4;B1
+ui-undo-mobile.spec.js,171,page.locator('button[disabled]'),R3_STABLE_ATTR,,No,none
+ui-undo-mobile.spec.js,173,buttons.first(),F4_POSITIONAL_API,,Yes,F4
+ui-undo-mobile.spec.js,182,page.getByTestId('action-bar-desktop'),R2_TEST_ID,,No,none
+ui-undo-mobile.spec.js,189,page.getByTestId('action-bar-tablet'),R2_TEST_ID,,No,none
+ui-undo-mobile.spec.js,196,page.getByTestId('action-bar-mobile'),R2_TEST_ID,,No,none
+ui-undo-mobile.spec.js,199,page.getByTestId('action-bar-tablet'),R2_TEST_ID,,No,none
+ui-undo-mobile.spec.js,207,"page.getByTestId('action-bar-desktop').locator('button', { hasText: 'Confirmar' }).first()",F4_POSITIONAL_API,B1_TEXT,Yes,F4;B1
+ui-undo-mobile.spec.js,215,"page.getByTestId('action-bar-desktop').locator('button', { hasText: 'Confirmar' }).first()",F4_POSITIONAL_API,B1_TEXT,Yes,F4;B1
+ui-undo-mobile.spec.js,226,page.locator('table').first(),F4_POSITIONAL_API,F8_UNDERSPECIFIED,Yes,F4;F8
+ui-undo-mobile.spec.js,240,page.locator('table').first(),F4_POSITIONAL_API,F8_UNDERSPECIFIED,Yes,F4;F8
+ui-undo-mobile.spec.js,253,page.locator('table').first(),F4_POSITIONAL_API,F8_UNDERSPECIFIED,Yes,F4;F8
+ui-undo-mobile.spec.js,227,table.locator('xpath=..').first(),F2_CSS_XPATH_CHAIN,,Yes,F2
+ui-undo-mobile.spec.js,241,table.locator('xpath=..').first(),F2_CSS_XPATH_CHAIN,,Yes,F2
+ui-undo-mobile.spec.js,254,table.locator('xpath=..').first(),F2_CSS_XPATH_CHAIN,,Yes,F2
+ui-undo-mobile.spec.js,267,page.getByLabel(/Ponto/),R1_USER_FACING,,No,none
+ui-undo-mobile.spec.js,268,page.getByLabel(/Ponto/),R1_USER_FACING,,No,none
+ui-undo-mobile.spec.js,269,page.getByLabel(/Ponto/),R1_USER_FACING,,No,none
+ui-undo-mobile.spec.js,270,page.getByLabel(/Ponto/),R1_USER_FACING,,No,none
+ui-undo-mobile.spec.js,279,page.getByLabel(/Numero Vao/),R1_USER_FACING,,No,none
+ui-undo-mobile.spec.js,285,page.getByLabel(/Ponto/),R1_USER_FACING,,No,none
+ui-undo-mobile.spec.js,286,page.getByLabel(/Ponto/),R1_USER_FACING,,No,none
+ui-undo-mobile.spec.js,287,page.getByLabel(/Ponto/),R1_USER_FACING,,No,none
+ui-undo-mobile.spec.js,294,"page.locator('[role=""menuitem""], .stepper-dot')",R3_STABLE_ATTR,,No,none
+ui-undo-mobile.spec.js,296,stepperDots.first(),F4_POSITIONAL_API,,Yes,F4
+ui-undo-mobile.spec.js,303,page.getByLabel(/Projeto/),R1_USER_FACING,,No,none
+ui-undo-mobile.spec.js,306,page.getByLabel(/Ponto/),R1_USER_FACING,,No,none
+ui-undo-mobile.spec.js,307,page.getByLabel(/Tipo de Poste/),R1_USER_FACING,,No,none
+ui-undo-mobile.spec.js,308,page.getByLabel(/Modelo de Poste/),R1_USER_FACING,,No,none
+ui-undo-mobile.spec.js,309,"page.getByRole('button', { name: /Confirmar/ }).first()",F4_POSITIONAL_API,,Yes,F4
+ui-undo-mobile.spec.js,312,"page.locator('table, svg, [class*=""relogio""]')",F8_UNDERSPECIFIED,,Yes,F8
+ui-undo-mobile.spec.js,318,page.getByLabel(/Projeto/),R1_USER_FACING,,No,none
+ui-undo-mobile.spec.js,319,page.getByLabel(/Ponto/),R1_USER_FACING,,No,none
+ui-undo-mobile.spec.js,320,page.getByLabel(/Tipo de Poste/),R1_USER_FACING,,No,none
+ui-undo-mobile.spec.js,321,page.getByLabel(/Modelo de Poste/),R1_USER_FACING,,No,none
+ui-undo-mobile.spec.js,322,"page.getByRole('button', { name: /Confirmar/ }).first()",F4_POSITIONAL_API,,Yes,F4
+ui-undo-mobile.spec.js,324,"page.locator('[role=""status""]')",R3_STABLE_ATTR,,No,none
+ui-undo-mobile.spec.js,326,statusChips.first(),F4_POSITIONAL_API,,Yes,F4
+ui-undo-mobile.spec.js,332,page.getByLabel(/Projeto/),R1_USER_FACING,,No,none
+ui-undo-mobile.spec.js,333,page.getByLabel(/Ponto/),R1_USER_FACING,,No,none
+ui-undo-mobile.spec.js,334,page.getByLabel(/Tipo de Poste/),R1_USER_FACING,,No,none
+ui-undo-mobile.spec.js,335,page.getByLabel(/Modelo de Poste/),R1_USER_FACING,,No,none
+ui-undo-mobile.spec.js,336,"page.getByRole('button', { name: /Confirmar/ }).first()",F4_POSITIONAL_API,,Yes,F4
+ui-undo-mobile.spec.js,338,"page.locator('[role=""menuitem""], .stepper-dot')",R3_STABLE_ATTR,,No,none
+main.spec.js,8,page.getByLabel('Full Name'),R1_USER_FACING,,No,none
+main.spec.js,9,page.getByLabel('Email'),R1_USER_FACING,,No,none
+main.spec.js,10,"page.getByLabel('Password', { exact: true })",R1_USER_FACING,,No,none
+main.spec.js,11,page.getByLabel('Confirm Password'),R1_USER_FACING,,No,none
+main.spec.js,12,"page.getByRole('button', { name: /register/i })",R1_USER_FACING,,No,none
+main.spec.js,14,"page.getByRole('heading', { name: /no workspace|dashboard/i })",R1_USER_FACING,,No,none
+main.spec.js,19,page.getByLabel('Email'),R1_USER_FACING,,No,none
+main.spec.js,20,page.getByLabel('Password'),R1_USER_FACING,,No,none
+main.spec.js,21,"page.getByRole('button', { name: /login/i })",R1_USER_FACING,,No,none
+main.spec.js,23,page.getByText(/welcome back/i),B1_TEXT,,No,B1
+main.spec.js,28,page.getByLabel('Email'),R1_USER_FACING,,No,none
+main.spec.js,29,page.getByLabel('Password'),R1_USER_FACING,,No,none
+main.spec.js,30,"page.getByRole('button', { name: /login/i })",R1_USER_FACING,,No,none
+main.spec.js,32,page.getByText(/total goals/i),B1_TEXT,,No,B1
+main.spec.js,33,page.getByText(/completed this week/i),B1_TEXT,,No,B1
+main.spec.js,34,page.getByText(/overdue/i),B1_TEXT,,No,B1
+main.spec.js,39,page.getByLabel('Email'),R1_USER_FACING,,No,none
+main.spec.js,40,page.getByLabel('Password'),R1_USER_FACING,,No,none
+main.spec.js,41,"page.getByRole('button', { name: /login/i })",R1_USER_FACING,,No,none
+main.spec.js,44,"page.getByRole('button', { name: 'Switch workspace' })",R1_USER_FACING,,No,none
+main.spec.js,45,page.getByRole('listbox'),F8_UNDERSPECIFIED,,Yes,F8
+main.spec.js,46,page.getByRole('option'),R1_USER_FACING,,No,none
+main.spec.js,49,options.last(),F4_POSITIONAL_API,F8_UNDERSPECIFIED,Yes,F4;F8
+main.spec.js,51,"page.getByRole('button', { name: 'Switch workspace' })",R1_USER_FACING,,No,none
+main.spec.js,57,page.getByLabel('Email'),R1_USER_FACING,,No,none
+main.spec.js,58,page.getByLabel('Password'),R1_USER_FACING,,No,none
+main.spec.js,59,"page.getByRole('button', { name: /login/i })",R1_USER_FACING,,No,none
+main.spec.js,62,"page.getByRole('button', { name: 'Switch workspace' })",R1_USER_FACING,,No,none
+main.spec.js,63,page.getByRole('option').first(),F4_POSITIONAL_API,F8_UNDERSPECIFIED,Yes,F4;F8
+main.spec.js,64,"page.getByRole('link', { name: 'Goals' })",R1_USER_FACING,,No,none
+main.spec.js,67,"page.getByRole('button', { name: /add goal/i })",R1_USER_FACING,,No,none
+main.spec.js,69,page.getByPlaceholder('Goal title'),R1_USER_FACING,,No,none
+main.spec.js,70,"page.getByRole('button', { name: /create goal/i })",R1_USER_FACING,,No,none
+main.spec.js,71,page.getByText(goalTitle),B1_TEXT,,No,B1
+main.spec.js,76,page.getByLabel('Email'),R1_USER_FACING,,No,none
+main.spec.js,77,page.getByLabel('Password'),R1_USER_FACING,,No,none
+main.spec.js,78,"page.getByRole('button', { name: /login/i })",R1_USER_FACING,,No,none
+main.spec.js,81,"page.getByRole('button', { name: 'Switch workspace' })",R1_USER_FACING,,No,none
+main.spec.js,82,page.getByRole('option').first(),F4_POSITIONAL_API,F8_UNDERSPECIFIED,Yes,F4;F8
+main.spec.js,83,"page.getByRole('link', { name: 'Goals' })",R1_USER_FACING,,No,none
+main.spec.js,86,"page.getByRole('button', { name: /add goal/i })",R1_USER_FACING,,No,none
+main.spec.js,88,page.getByPlaceholder('Goal title'),R1_USER_FACING,,No,none
+main.spec.js,89,"page.getByRole('button', { name: /create goal/i })",R1_USER_FACING,,No,none
+main.spec.js,90,page.getByText(goalTitle),B1_TEXT,,No,B1
+main.spec.js,92,page.getByText(goalTitle),B1_TEXT,,No,B1
+main.spec.js,93,"page.getByRole('button', { name: /add milestone/i })",R1_USER_FACING,,No,none
+main.spec.js,95,page.getByPlaceholder('Milestone title'),R1_USER_FACING,,No,none
+main.spec.js,96,"page.getByRole('button', { name: /save milestone/i })",R1_USER_FACING,,No,none
+main.spec.js,97,page.getByText(milestoneTitle),B1_TEXT,,No,B1
+main.spec.js,102,page.getByLabel('Email'),R1_USER_FACING,,No,none
+main.spec.js,103,page.getByLabel('Password'),R1_USER_FACING,,No,none
+main.spec.js,104,"page.getByRole('button', { name: /login/i })",R1_USER_FACING,,No,none
+main.spec.js,107,"page.getByRole('button', { name: 'Switch workspace' })",R1_USER_FACING,,No,none
+main.spec.js,108,page.getByRole('option').first(),F4_POSITIONAL_API,F8_UNDERSPECIFIED,Yes,F4;F8
+main.spec.js,109,"page.getByRole('link', { name: 'Goals' })",R1_USER_FACING,,No,none
+main.spec.js,112,page.getByRole('article'),F8_UNDERSPECIFIED,,Yes,F8
+main.spec.js,115,goalCards.first().getByText(/expand|details/i),F4_POSITIONAL_API,B1_TEXT,Yes,F4;B1;F8
+main.spec.js,116,page.getByRole('checkbox').first(),F4_POSITIONAL_API,F8_UNDERSPECIFIED,Yes,F4;F8
+main.spec.js,124,page.getByLabel('Email'),R1_USER_FACING,,No,none
+main.spec.js,125,page.getByLabel('Password'),R1_USER_FACING,,No,none
+main.spec.js,126,"page.getByRole('button', { name: /login/i })",R1_USER_FACING,,No,none
+main.spec.js,129,"page.getByRole('button', { name: 'Switch workspace' })",R1_USER_FACING,,No,none
+main.spec.js,130,page.getByRole('option').first(),F4_POSITIONAL_API,F8_UNDERSPECIFIED,Yes,F4;F8
+main.spec.js,131,"page.getByRole('link', { name: 'Action Items' })",R1_USER_FACING,,No,none
+main.spec.js,134,"page.getByRole('button', { name: /new item/i })",R1_USER_FACING,,No,none
+main.spec.js,135,"page.getByRole('heading', { name: /create action item/i })",R1_USER_FACING,,No,none
+main.spec.js,138,page.getByPlaceholder('What needs to be done?'),R1_USER_FACING,,No,none
+main.spec.js,139,"page.getByRole('button', { name: /create/i })",R1_USER_FACING,,No,none
+main.spec.js,142,"page.getByRole('heading', { name: /create action item/i })",R1_USER_FACING,,No,none
+main.spec.js,145,page.getByText(itemTitle),B1_TEXT,,No,B1
+main.spec.js,150,page.getByLabel('Email'),R1_USER_FACING,,No,none
+main.spec.js,151,page.getByLabel('Password'),R1_USER_FACING,,No,none
+main.spec.js,152,"page.getByRole('button', { name: /login/i })",R1_USER_FACING,,No,none
+main.spec.js,155,"page.getByRole('button', { name: 'Switch workspace' })",R1_USER_FACING,,No,none
+main.spec.js,156,page.getByRole('option').first(),F4_POSITIONAL_API,F8_UNDERSPECIFIED,Yes,F4;F8
+main.spec.js,157,"page.getByRole('link', { name: 'Action Items' })",R1_USER_FACING,,No,none
+main.spec.js,161,"page.getByRole('region', { name: /to do/i })",R1_USER_FACING,,No,none
+main.spec.js,162,"page.getByRole('region', { name: /in progress/i })",R1_USER_FACING,,No,none
+main.spec.js,164,todoColumn.getByRole('article').first(),F4_POSITIONAL_API,F8_UNDERSPECIFIED,Yes,F4;F8
+main.spec.js,173,page.getByLabel('Email'),R1_USER_FACING,,No,none
+main.spec.js,174,page.getByLabel('Password'),R1_USER_FACING,,No,none
+main.spec.js,175,"page.getByRole('button', { name: /login/i })",R1_USER_FACING,,No,none
+main.spec.js,178,"page.getByRole('button', { name: 'Switch workspace' })",R1_USER_FACING,,No,none
+main.spec.js,179,page.getByRole('option').first(),F4_POSITIONAL_API,F8_UNDERSPECIFIED,Yes,F4;F8
+main.spec.js,180,"page.getByRole('link', { name: 'Announcements' })",R1_USER_FACING,,No,none
+main.spec.js,184,page.locator('#announcement-content'),R3_STABLE_ATTR,,No,none
+main.spec.js,185,"page.getByRole('button', { name: /post announcement/i })",R1_USER_FACING,,No,none
+main.spec.js,186,page.getByText(announcementContent),B1_TEXT,,No,B1
+main.spec.js,191,page.getByLabel('Email'),R1_USER_FACING,,No,none
+main.spec.js,192,page.getByLabel('Password'),R1_USER_FACING,,No,none
+main.spec.js,193,"page.getByRole('button', { name: /login/i })",R1_USER_FACING,,No,none
+main.spec.js,196,"page.getByRole('button', { name: 'Switch workspace' })",R1_USER_FACING,,No,none
+main.spec.js,197,page.getByRole('option').first(),F4_POSITIONAL_API,F8_UNDERSPECIFIED,Yes,F4;F8
+main.spec.js,198,"page.getByRole('link', { name: 'Announcements' })",R1_USER_FACING,,No,none
+main.spec.js,202,page.getByRole('article').first(),F4_POSITIONAL_API,F8_UNDERSPECIFIED,Yes,F4;F8
+main.spec.js,204,firstAnnouncement.getByText(/comments/i),B1_TEXT,,No,B1
+main.spec.js,206,"page.getByRole('textbox', { name: /write a comment/i })",R1_USER_FACING,,No,none
+main.spec.js,207,"page.getByRole('button', { name: /send/i })",R1_USER_FACING,,No,none
+main.spec.js,208,page.getByText(commentText),B1_TEXT,,No,B1
+main.spec.js,214,page.getByLabel('Email'),R1_USER_FACING,,No,none
+main.spec.js,215,page.getByLabel('Password'),R1_USER_FACING,,No,none
+main.spec.js,216,"page.getByRole('button', { name: /login/i })",R1_USER_FACING,,No,none
+main.spec.js,219,"page.getByRole('button', { name: 'Switch workspace' })",R1_USER_FACING,,No,none
+main.spec.js,220,page.getByRole('option').first(),F4_POSITIONAL_API,F8_UNDERSPECIFIED,Yes,F4;F8
+main.spec.js,221,"page.getByRole('link', { name: 'Announcements' })",R1_USER_FACING,,No,none
+main.spec.js,225,page.getByRole('article').first(),F4_POSITIONAL_API,F8_UNDERSPECIFIED,Yes,F4;F8
+main.spec.js,227,"firstAnnouncement.getByRole('button', { name: /🚀|🙌|👀|🔥|❤️/i }).first()",F4_POSITIONAL_API,,Yes,F4
+main.spec.js,234,page.getByLabel('Email'),R1_USER_FACING,,No,none
+main.spec.js,235,page.getByLabel('Password'),R1_USER_FACING,,No,none
+main.spec.js,236,"page.getByRole('button', { name: /login/i })",R1_USER_FACING,,No,none
+main.spec.js,239,"page.getByRole('button', { name: 'Switch workspace' })",R1_USER_FACING,,No,none
+main.spec.js,240,page.getByRole('option').first(),F4_POSITIONAL_API,F8_UNDERSPECIFIED,Yes,F4;F8
+main.spec.js,241,"page.getByRole('link', { name: 'Members' })",R1_USER_FACING,,No,none
+main.spec.js,245,page.getByPlaceholder('teammate@company.com'),R1_USER_FACING,,No,none
+main.spec.js,246,"page.getByRole('button', { name: /send invitation/i })",R1_USER_FACING,,No,none
+main.spec.js,247,page.getByText(demoAccount.email),B1_TEXT,,No,B1
+main.spec.js,252,page.getByLabel('Email'),R1_USER_FACING,,No,none
+main.spec.js,253,page.getByLabel('Password'),R1_USER_FACING,,No,none
+main.spec.js,254,"page.getByRole('button', { name: /login/i })",R1_USER_FACING,,No,none
+main.spec.js,257,"page.getByRole('button', { name: 'Switch workspace' })",R1_USER_FACING,,No,none
+main.spec.js,258,page.getByRole('option').first(),F4_POSITIONAL_API,F8_UNDERSPECIFIED,Yes,F4;F8
+main.spec.js,259,"page.getByRole('link', { name: 'Members' })",R1_USER_FACING,,No,none
+main.spec.js,264,"page.getByRole('button', { name: /options for/i })",R1_USER_FACING,,No,none
+main.spec.js,267,menuButtons.last(),F4_POSITIONAL_API,,Yes,F4
+main.spec.js,268,page.getByText(/remove member/i),B1_TEXT,,No,B1
+main.spec.js,269,"page.getByRole('button', { name: /remove/i })",R1_USER_FACING,,No,none
+main.spec.js,276,page.getByLabel('Email'),R1_USER_FACING,,No,none
+main.spec.js,277,page.getByLabel('Password'),R1_USER_FACING,,No,none
+main.spec.js,278,"page.getByRole('button', { name: /login/i })",R1_USER_FACING,,No,none
+main.spec.js,281,"page.getByRole('button', { name: 'Switch workspace' })",R1_USER_FACING,,No,none
+main.spec.js,282,page.getByRole('option').first(),F4_POSITIONAL_API,F8_UNDERSPECIFIED,Yes,F4;F8
+main.spec.js,283,"page.getByRole('link', { name: 'Analytics' })",R1_USER_FACING,,No,none
+main.spec.js,286,"page.getByRole('heading', { name: /analytics/i })",R1_USER_FACING,,No,none
+main.spec.js,287,page.getByText(/total goals/i),B1_TEXT,,No,B1
+main.spec.js,292,page.getByLabel('Email'),R1_USER_FACING,,No,none
+main.spec.js,293,page.getByLabel('Password'),R1_USER_FACING,,No,none
+main.spec.js,294,"page.getByRole('button', { name: /login/i })",R1_USER_FACING,,No,none
+main.spec.js,297,"page.getByRole('button', { name: 'Switch workspace' })",R1_USER_FACING,,No,none
+main.spec.js,298,page.getByRole('option').first(),F4_POSITIONAL_API,F8_UNDERSPECIFIED,Yes,F4;F8
+main.spec.js,299,"page.getByRole('link', { name: 'Analytics' })",R1_USER_FACING,,No,none
+main.spec.js,303,"page.getByRole('button', { name: /export csv/i })",R1_USER_FACING,,No,none
+main.spec.js,310,page.getByLabel('Email'),R1_USER_FACING,,No,none
+main.spec.js,311,page.getByLabel('Password'),R1_USER_FACING,,No,none
+main.spec.js,312,"page.getByRole('button', { name: /login/i })",R1_USER_FACING,,No,none
+main.spec.js,315,"page.getByRole('button', { name: /switch to .* mode/i })",R1_USER_FACING,,No,none
+main.spec.js,325,page.getByLabel('Email'),R1_USER_FACING,,No,none
+main.spec.js,326,page.getByLabel('Password'),R1_USER_FACING,,No,none
+main.spec.js,327,"page.getByRole('button', { name: /login/i })",R1_USER_FACING,,No,none
+main.spec.js,331,"page.getByRole('dialog', { name: /search commands/i })",R1_USER_FACING,,No,none
+main.spec.js,333,"page.getByRole('textbox', { name: /search commands/i })",R1_USER_FACING,,No,none
+main.spec.js,334,"page.getByRole('option', { name: 'Goals' })",R1_USER_FACING,,No,none
+main.spec.js,340,page.getByLabel('Email'),R1_USER_FACING,,No,none
+main.spec.js,341,page.getByLabel('Password'),R1_USER_FACING,,No,none
+main.spec.js,342,"page.getByRole('button', { name: /login/i })",R1_USER_FACING,,No,none
+main.spec.js,345,"page.getByRole('button', { name: /notifications/i })",R1_USER_FACING,,No,none
+main.spec.js,346,page.getByText('No notifications'),B1_TEXT,,No,B1
+main.spec.js,351,page.getByLabel('Email'),R1_USER_FACING,,No,none
+main.spec.js,352,page.getByLabel('Password'),R1_USER_FACING,,No,none
+main.spec.js,353,"page.getByRole('button', { name: /login/i })",R1_USER_FACING,,No,none
+main.spec.js,356,"page.getByRole('link', { name: demoAccount.email })",R1_USER_FACING,,No,none
+main.spec.js,358,"page.getByRole('heading', { name: /profile settings/i, level: 1 })",R1_USER_FACING,,No,none
+main.spec.js,363,page.getByLabel('Email'),R1_USER_FACING,,No,none
+main.spec.js,364,page.getByLabel('Password'),R1_USER_FACING,,No,none
+main.spec.js,365,"page.getByRole('button', { name: /login/i })",R1_USER_FACING,,No,none
+main.spec.js,368,"page.getByRole('button', { name: /log out/i })",R1_USER_FACING,,No,none
+main.spec.js,377,page.getByLabel('Email'),R1_USER_FACING,,No,none
+main.spec.js,378,page.getByLabel('Password'),R1_USER_FACING,,No,none
+main.spec.js,379,"page.getByRole('button', { name: /login/i })",R1_USER_FACING,,No,none
+main.spec.js,382,"page.getByRole('button', { name: 'Switch workspace' })",R1_USER_FACING,,No,none
+main.spec.js,383,page.getByRole('option').first(),F4_POSITIONAL_API,F8_UNDERSPECIFIED,Yes,F4;F8
+main.spec.js,384,"page.getByRole('link', { name: 'Action Items' })",R1_USER_FACING,,No,none
+main.spec.js,387,"page.getByRole('button', { name: /list/i })",R1_USER_FACING,,No,none
+main.spec.js,389,page.getByRole('table'),F8_UNDERSPECIFIED,,Yes,F8
+main.spec.js,394,page.getByText(/TeamHub/),B1_TEXT,,No,B1
+carousel.spec.js,137,"page.locator('button[aria-label=""Enter the app""]')",R3_STABLE_ATTR,,No,none
+carousel.spec.js,143,"page.locator('[dir=""rtl""]').first()",F4_POSITIONAL_API,F8_UNDERSPECIFIED,Yes,F4;F8
+carousel.spec.js,148,"page.locator('button[aria-label=""Open discover""]')",R3_STABLE_ATTR,,No,none
+carousel.spec.js,152,"page.locator('button[aria-label=""Discover new poem""]')",R3_STABLE_ATTR,,No,none
+carousel.spec.js,160,"page.locator('button[aria-label^=""Go to poem""]')",R3_STABLE_ATTR,,No,none
+carousel.spec.js,161,dots.first(),F4_POSITIONAL_API,,Yes,F4
+carousel.spec.js,190,"page.locator('p[dir=""rtl""]')",F8_UNDERSPECIFIED,,Yes,F8
+carousel.spec.js,195,arLines.first(),F4_POSITIONAL_API,F8_UNDERSPECIFIED,Yes,F4;F8
+carousel.spec.js,206,"page.locator('p[dir=""ltr""].font-brand-en.opacity-60')",F7_STYLE_CLASS,,Yes,F7
+carousel.spec.js,207,enLines.first(),F4_POSITIONAL_API,F7_STYLE_CLASS,Yes,F4;F7
+carousel.spec.js,211,"page.locator('p[dir=""rtl""]')",F8_UNDERSPECIFIED,,Yes,F8
+carousel.spec.js,212,arLines.first(),F4_POSITIONAL_API,F8_UNDERSPECIFIED,Yes,F4;F8
+carousel.spec.js,225,"page.locator('p[dir=""rtl""]').first()",F4_POSITIONAL_API,F8_UNDERSPECIFIED,Yes,F4;F8
+carousel.spec.js,229,dots.nth(1),F4_POSITIONAL_API,,Yes,F4
+carousel.spec.js,240,dots.nth(1),F4_POSITIONAL_API,,Yes,F4
+carousel.spec.js,261,dots.nth(1),F4_POSITIONAL_API,,Yes,F4
+carousel.spec.js,284,dots.nth(1),F4_POSITIONAL_API,,Yes,F4
+carousel.spec.js,268,"page.locator('p[dir=""rtl""]')",F8_UNDERSPECIFIED,,Yes,F8
+carousel.spec.js,269,arLines.first(),F4_POSITIONAL_API,F8_UNDERSPECIFIED,Yes,F4;F8
+carousel.spec.js,298,"page.locator('button[aria-label^=""Go to poem""]')",R3_STABLE_ATTR,,No,none
+carousel.spec.js,311,"page.locator('button[aria-label=""Previous poem""]')",R3_STABLE_ATTR,,No,none
+carousel.spec.js,312,"page.locator('button[aria-label=""Next poem""]')",R3_STABLE_ATTR,,No,none
+carousel.spec.js,326,"page.locator('p[dir=""rtl""]')",F8_UNDERSPECIFIED,,Yes,F8
+carousel.spec.js,331,dots.nth(1),F4_POSITIONAL_API,,Yes,F4
+carousel.spec.js,370,"page.locator('button[aria-label^=""Go to poem""]')",R3_STABLE_ATTR,,No,none
+carousel.spec.js,372,dots.nth(1),F4_POSITIONAL_API,,Yes,F4
+carousel.spec.js,377,"page.locator('button[aria-label=""Open discover""]')",R3_STABLE_ATTR,,No,none
+carousel.spec.js,379,"page.locator('button[aria-label=""Discover new poem""]')",R3_STABLE_ATTR,,No,none
+carousel.spec.js,385,"page.locator('button[aria-label^=""Go to poem""]')",R3_STABLE_ATTR,,No,none
+carousel.spec.js,386,newDots.first(),F4_POSITIONAL_API,,Yes,F4
+carousel.spec.js,395,newDots.nth(1),F4_POSITIONAL_API,,Yes,F4
+carousel.spec.js,400,"page.locator('p[dir=""rtl""]')",F8_UNDERSPECIFIED,,Yes,F8
+carousel.spec.js,401,arLines.first(),F4_POSITIONAL_API,F8_UNDERSPECIFIED,Yes,F4;F8
+carousel.spec.js,412,"page.locator('button[aria-label^=""Go to poem""]')",R3_STABLE_ATTR,,No,none
+carousel.spec.js,417,"page.locator('p[dir=""rtl""]')",F8_UNDERSPECIFIED,,Yes,F8
+carousel.spec.js,418,arLines.first(),F4_POSITIONAL_API,F8_UNDERSPECIFIED,Yes,F4;F8
+carousel.spec.js,426,dots.nth(1),F4_POSITIONAL_API,,Yes,F4
+carousel.spec.js,449,dots.nth(1),F4_POSITIONAL_API,,Yes,F4
+carousel.spec.js,465,dots.nth(1),F4_POSITIONAL_API,,Yes,F4
+carousel.spec.js,482,dots.nth(1),F4_POSITIONAL_API,,Yes,F4
+carousel.spec.js,427,"page.locator('p[dir=""rtl""]').filter({ hasText: 'سجِّل' }).first()",F4_POSITIONAL_API,B1_TEXT,Yes,F4;B1
+carousel.spec.js,430,"page.locator('button[aria-label*=""Copy""], button:has-text(""Copy"")').first()",F4_POSITIONAL_API,B1_TEXT,Yes,F4;B1
+carousel.spec.js,453,"page.locator('button[aria-label*=""Share""], button:has-text(""Share"")').first()",F4_POSITIONAL_API,B1_TEXT,Yes,F4;B1
+carousel.spec.js,458,"page.locator('p[dir=""rtl""]').first()",F4_POSITIONAL_API,F8_UNDERSPECIFIED,Yes,F4;F8
+carousel.spec.js,469,"page.locator('button[aria-label*=""Save""], button[aria-label*=""heart""], svg.lucide-heart').first()",F4_POSITIONAL_API,,Yes,F4
+carousel.spec.js,475,"page.locator('p[dir=""rtl""]').first()",F4_POSITIONAL_API,F8_UNDERSPECIFIED,Yes,F4;F8
+carousel.spec.js,497,"page.locator('button[aria-label=""Play recitation""]')",R3_STABLE_ATTR,,No,none
+carousel.spec.js,502,"page.locator('p[dir=""rtl""]').first()",F4_POSITIONAL_API,F8_UNDERSPECIFIED,Yes,F4;F8
+carousel.spec.js,510,"page.locator('button[aria-label^=""Go to poem""]')",R3_STABLE_ATTR,,No,none
+carousel.spec.js,514,"page.locator('button[aria-label=""Open discover""]')",R3_STABLE_ATTR,,No,none
+carousel.spec.js,518,"page.locator('button[aria-label=""Discover new poem""]')",R3_STABLE_ATTR,,No,none
+carousel.spec.js,524,"page.locator('button[aria-label^=""Go to poem""]')",R3_STABLE_ATTR,,No,none
+carousel.spec.js,525,dots.first(),F4_POSITIONAL_API,,Yes,F4
+responsive.spec.js,9,page.getByPlaceholder('john@example.com'),R1_USER_FACING,,No,none
+responsive.spec.js,10,page.getByPlaceholder('john@example.com'),R1_USER_FACING,,No,none
+responsive.spec.js,11,page.getByLabel('Password'),R1_USER_FACING,,No,none
+responsive.spec.js,12,page.getByLabel('Password'),R1_USER_FACING,,No,none
+responsive.spec.js,13,page.getByLabel('Password'),R1_USER_FACING,,No,none
+responsive.spec.js,16,page.getByRole('navigation').getByRole('img').first(),F4_POSITIONAL_API,F8_UNDERSPECIFIED,Yes,F4;F8
+responsive.spec.js,17,"page.getByRole('link', { name: 'Packages' })",R1_USER_FACING,,No,none
+responsive.spec.js,18,page.getByText('x'),B1_TEXT,,No,B1
+responsive.spec.js,19,"page.getByRole('button', { name: 'Add Space Package' })",R1_USER_FACING,,No,none
+responsive.spec.js,20,"page.getByRole('button', { name: 'Upload' })",R1_USER_FACING,,No,none
+responsive.spec.js,21,"page.getByRole('button', { name: 'Upload' })",R1_USER_FACING,,No,none
+responsive.spec.js,22,page.getByPlaceholder('Enter Package Name'),R1_USER_FACING,,No,none
+responsive.spec.js,23,page.getByPlaceholder('Enter Package Name'),R1_USER_FACING,,No,none
+responsive.spec.js,24,page.getByPlaceholder('Enter Price'),R1_USER_FACING,,No,none
+responsive.spec.js,25,page.getByPlaceholder('Enter Price'),R1_USER_FACING,,No,none
+responsive.spec.js,26,page.getByPlaceholder('Enter Persons'),R1_USER_FACING,,No,none
+responsive.spec.js,27,page.getByPlaceholder('Enter Persons'),R1_USER_FACING,,No,none
+responsive.spec.js,28,page.locator('select'),F8_UNDERSPECIFIED,,Yes,F8
+responsive.spec.js,29,page.locator('.css-ackcql').first(),F4_POSITIONAL_API,F5_GENERATED_CLASS,Yes,F4;F5
+responsive.spec.js,30,"page.getByText('Meeting Room 1', { exact: true })",B1_TEXT,,No,B1
+responsive.spec.js,31,page.getByPlaceholder('1'),R1_USER_FACING,,No,none
+responsive.spec.js,32,page.getByPlaceholder('1'),R1_USER_FACING,,No,none
+responsive.spec.js,33,page.locator('.css-1d8n9bt > .css-ackcql').first(),F4_POSITIONAL_API,F5_GENERATED_CLASS,Yes,F4;F5;F2
+responsive.spec.js,34,page.locator('#react-select-3-option-0'),F6_DYNAMIC_ID,,Yes,F6
+responsive.spec.js,35,page.locator('div:nth-child(7) > .css-b62m3t-container > .css-1vbtk0w-control > .css-1d8n9bt > .css-ackcql'),F3_POSITIONAL_SEL,F5_GENERATED_CLASS,Yes,F3;F5;F2
+responsive.spec.js,36,page.locator('#react-select-4-option-0'),F6_DYNAMIC_ID,,Yes,F6
+responsive.spec.js,37,page.locator('#package-facilities > .css-1vbtk0w-control > .css-1d8n9bt > .css-ackcql'),F2_CSS_XPATH_CHAIN,F5_GENERATED_CLASS,Yes,F2;F5
+responsive.spec.js,38,"page.getByText('All', { exact: true })",B1_TEXT,,No,B1
+responsive.spec.js,39,"page.getByRole('button', { name: 'Add Package' })",R1_USER_FACING,,No,none
+responsive.spec.js,40,"page.getByRole('button', { name: 'Add Meeting Package' })",R1_USER_FACING,,No,none
+responsive.spec.js,41,page.getByPlaceholder('Enter Meeting Package Name'),R1_USER_FACING,,No,none
+responsive.spec.js,42,page.locator('.css-ackcql').first(),F4_POSITIONAL_API,F5_GENERATED_CLASS,Yes,F4;F5
+responsive.spec.js,43,page.getByText('Enter Name(Max 50 Characters)'),B1_TEXT,,No,B1
+responsive.spec.js,44,page.getByPlaceholder('Enter Meeting Package Name'),R1_USER_FACING,,No,none
+responsive.spec.js,45,page.getByLabel('Close'),R1_USER_FACING,,No,none
+stats-by-turn.spec.js,42,"page.getByRole('button', { name: 'Stats' })",R1_USER_FACING,,No,none
+stats-by-turn.spec.js,45,page.locator('#sf-period option'),R3_STABLE_ATTR,,No,none
+stats-by-turn.spec.js,48,"page.locator('#sf-measures-menu input[value=""sessions""]')",R3_STABLE_ATTR,,No,none
+stats-by-turn.spec.js,49,"page.locator('#sf-measures-menu input[value=""turns""]')",R3_STABLE_ATTR,,No,none
+stats-by-turn.spec.js,51,page.locator('#sf-period'),R3_STABLE_ATTR,,No,none
+stats-by-turn.spec.js,59,page.locator('#sf-breakdown'),R3_STABLE_ATTR,,No,none
+stats-by-turn.spec.js,62,"page.locator('#sf-measures-menu input[value=""sessions""]')",R3_STABLE_ATTR,,No,none
+stats-by-turn.spec.js,63,"page.locator('#sf-measures-menu input[value=""turns""]')",R3_STABLE_ATTR,,No,none
+stats-by-turn.spec.js,67,page.locator('.sc-series-pill').first(),F4_POSITIONAL_API,,Yes,F4
+stats-by-turn.spec.js,73,page.locator('.sc-series-pill').first(),F4_POSITIONAL_API,,Yes,F4
+stats-by-turn.spec.js,74,page.locator('.sc-extra-row .sc-extra-agg option'),R3_STABLE_ATTR,,No,none
+stats-by-turn.spec.js,80,page.locator('#stats-content tbody tr'),R3_STABLE_ATTR,,No,none
+stats-by-turn.spec.js,82,rows.nth(0).locator('.stats-turn-link'),F4_POSITIONAL_API,,Yes,F4
+stats-by-turn.spec.js,83,rows.nth(0).locator('.stats-turn-link'),F4_POSITIONAL_API,,Yes,F4
+stats-by-turn.spec.js,85,rows.nth(0),F4_POSITIONAL_API,,Yes,F4
+stats-by-turn.spec.js,86,rows.nth(1),F4_POSITIONAL_API,,Yes,F4
+stats-by-turn.spec.js,91,rows.nth(0),F4_POSITIONAL_API,,Yes,F4
+stats-by-turn.spec.js,92,rows.nth(0),F4_POSITIONAL_API,,Yes,F4
+stats-by-turn.spec.js,93,rows.nth(1),F4_POSITIONAL_API,,Yes,F4
+stats-by-turn.spec.js,90,page.locator('#stats-content thead th').nth(1),F4_POSITIONAL_API,,Yes,F4
+stats-by-turn.spec.js,97,rows.nth(0).locator('td').nth(0),F4_POSITIONAL_API,,Yes,F4
+stats-by-turn.spec.js,98,rows.nth(0).locator('td').nth(1),F4_POSITIONAL_API,,Yes,F4
+stats-by-turn.spec.js,107,page.locator('#sf-agent-toggle'),R3_STABLE_ATTR,,No,none
+stats-by-turn.spec.js,108,"page.locator('#sf-agent-menu input[value=""codex""]')",R3_STABLE_ATTR,,No,none
+stats-by-turn.spec.js,113,page.locator('#sf-period'),R3_STABLE_ATTR,,No,none
+stats-by-turn.spec.js,114,"page.locator('#sf-measures-menu input[value=""sessions""]')",R3_STABLE_ATTR,,No,none
+stats-by-turn.spec.js,115,"page.locator('#sf-measures-menu input[value=""turns""]')",R3_STABLE_ATTR,,No,none
+stats-by-turn.spec.js,131,"page.getByRole('button', { name: 'Stats' })",R1_USER_FACING,,No,none
+stats-by-turn.spec.js,132,page.locator('#sf-period'),R3_STABLE_ATTR,,No,none
+stats-by-turn.spec.js,134,page.locator('#sf-days option'),R3_STABLE_ATTR,,No,none
+stats-by-turn.spec.js,138,page.locator('#sf-days'),R3_STABLE_ATTR,,No,none
+stats-by-turn.spec.js,140,page.locator('#sf-period'),R3_STABLE_ATTR,,No,none
+stats-by-turn.spec.js,141,page.locator('#sf-days option'),R3_STABLE_ATTR,,No,none
+stats-by-turn.spec.js,144,page.locator('#sf-days'),R3_STABLE_ATTR,,No,none
+stats-by-turn.spec.js,146,page.locator('#sf-days'),R3_STABLE_ATTR,,No,none
+stats-by-turn.spec.js,152,page.locator('#sf-period'),R3_STABLE_ATTR,,No,none
+stats-by-turn.spec.js,153,page.locator('#sf-days option'),R3_STABLE_ATTR,,No,none
+stats-by-turn.spec.js,154,page.locator('#sf-days'),R3_STABLE_ATTR,,No,none
+stats-by-turn.spec.js,175,page.locator('#sf-period'),R3_STABLE_ATTR,,No,none
+stats-by-turn.spec.js,176,page.waitForSelector('.stats-turn-link'),R3_STABLE_ATTR,,No,none
+stats-by-turn.spec.js,180,page.locator('#sf-measures-toggle'),R3_STABLE_ATTR,,No,none
+stats-by-turn.spec.js,182,"page.locator(`#sf-measures-menu input[value=""${v}""]`)",R3_STABLE_ATTR,,No,none
+stats-by-turn.spec.js,184,page.locator('#sf-measures-toggle'),R3_STABLE_ATTR,,No,none
+stats-by-turn.spec.js,186,page.locator('.stats-table-scroll'),R3_STABLE_ATTR,,No,none
+stats-by-turn.spec.js,212,page.locator('#sf-period'),R3_STABLE_ATTR,,No,none
+stats-by-turn.spec.js,213,page.waitForSelector('.stats-turn-link'),R3_STABLE_ATTR,,No,none
+stats-by-turn.spec.js,216,page.locator('#sf-measures-toggle'),R3_STABLE_ATTR,,No,none
+stats-by-turn.spec.js,218,"page.locator(`#sf-measures-menu input[value=""${v}""]`)",R3_STABLE_ATTR,,No,none
+stats-by-turn.spec.js,220,page.locator('#sf-measures-toggle'),R3_STABLE_ATTR,,No,none
+stats-by-turn.spec.js,222,page.locator('.stats-table-scroll'),R3_STABLE_ATTR,,No,none
+stats-by-turn.spec.js,227,page.locator('.stats-turn-table thead th'),R3_STABLE_ATTR,,No,none
+stats-by-turn.spec.js,257,page.locator('#sf-period'),R3_STABLE_ATTR,,No,none
+stats-by-turn.spec.js,258,page.waitForSelector('.stats-turn-link'),R3_STABLE_ATTR,,No,none
+stats-by-turn.spec.js,260,page.locator('.stats-turn-table tbody tr').first().locator('td'),F4_POSITIONAL_API,,Yes,F4
+stats-by-turn.spec.js,261,page.locator('.stats-turn-table tfoot tr').locator('td'),R3_STABLE_ATTR,,No,none
+stats-by-turn.spec.js,264,page.locator('.stats-turn-table thead th').nth(2),F4_POSITIONAL_API,,Yes,F4
+stats-by-turn.spec.js,265,page.locator('.stats-turn-table tfoot td').nth(2),F4_POSITIONAL_API,,Yes,F4
+TC01-block-modal-open-cancel.spec.js,16,page.locator('.sc-user-card__more-btn'),R3_STABLE_ATTR,,No,none
+TC01-block-modal-open-cancel.spec.js,22,moreButtons.first(),F4_POSITIONAL_API,,Yes,F4
+TC01-block-modal-open-cancel.spec.js,24,page.locator('.sc-block-modal'),R3_STABLE_ATTR,,No,none
+TC01-block-modal-open-cancel.spec.js,26,modal.locator('.sc-block-modal__title'),R3_STABLE_ATTR,,No,none
+TC01-block-modal-open-cancel.spec.js,28,modal.locator('.sc-cancel-btn'),R3_STABLE_ATTR,,No,none
+search.spec.js,6,page.getByPlaceholder('Search'),R1_USER_FACING,,No,none
+search.spec.js,13,page.getByPlaceholder('Search'),R1_USER_FACING,,No,none
+search.spec.js,25,page.getByPlaceholder('Search'),R1_USER_FACING,,No,none
+search.spec.js,26,page.locator('.sc-jCWzJg.fJVMnc'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,49,page.getByPlaceholder('Search'),R1_USER_FACING,,No,none
+search.spec.js,55,page.getByText(/No rooming lists found/i),B1_TEXT,,No,B1
+search.spec.js,64,page.locator('.sc-fOOuSg.jqgEdW'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,73,page.locator('.sc-fOOuSg.jqgEdW'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,79,page.locator('.sc-lcItFd.dUihCv'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,87,page.locator('.sc-fOOuSg.jqgEdW'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,91,page.locator('.sc-lcItFd.dUihCv'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,92,filtersDropdown.locator('div:nth-child(1) > div.sc-eQaGpr.eUTzEW'),F3_POSITIONAL_SEL,F2_CSS_XPATH_CHAIN,Yes,F3;F2;F5
+search.spec.js,93,filtersDropdown.locator('div:nth-child(2) > div.sc-eQaGpr.eUTzEW'),F3_POSITIONAL_SEL,F2_CSS_XPATH_CHAIN,Yes,F3;F2;F5
+search.spec.js,94,filtersDropdown.locator('div:nth-child(3) > div.sc-eQaGpr.eUTzEW'),F3_POSITIONAL_SEL,F2_CSS_XPATH_CHAIN,Yes,F3;F2;F5
+search.spec.js,110,page.locator('.sc-fOOuSg.jqgEdW'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,113,page.locator('.sc-lcItFd.dUihCv'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,114,filtersDropdown.locator('div:nth-child(1) > div.sc-eQaGpr.eUTzEW'),F3_POSITIONAL_SEL,F2_CSS_XPATH_CHAIN,Yes,F3;F2;F5
+search.spec.js,115,filtersDropdown.locator('div:nth-child(2) > div.sc-eQaGpr.eUTzEW'),F3_POSITIONAL_SEL,F2_CSS_XPATH_CHAIN,Yes,F3;F2;F5
+search.spec.js,119,page.locator('.sc-VLMBG.dtMrBA'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,122,page.locator('.sc-fYmhhH.ewiABP'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,135,page.locator('.sc-fOOuSg.jqgEdW'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,138,page.locator('.sc-lcItFd.dUihCv'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,139,filtersDropdown.locator('div:nth-child(3) > div.sc-eQaGpr.eUTzEW'),F3_POSITIONAL_SEL,F2_CSS_XPATH_CHAIN,Yes,F3;F2;F5
+search.spec.js,140,filtersDropdown.locator('div:nth-child(2) > div.sc-eQaGpr.eUTzEW'),F3_POSITIONAL_SEL,F2_CSS_XPATH_CHAIN,Yes,F3;F2;F5
+search.spec.js,144,page.locator('.sc-VLMBG.dtMrBA'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,147,page.locator('.sc-fYmhhH.ewiABP'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,160,page.locator('.sc-fOOuSg.jqgEdW'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,163,page.locator('.sc-lcItFd.dUihCv'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,164,filtersDropdown.locator('div:nth-child(3) > div.sc-eQaGpr.eUTzEW'),F3_POSITIONAL_SEL,F2_CSS_XPATH_CHAIN,Yes,F3;F2;F5
+search.spec.js,165,filtersDropdown.locator('div:nth-child(1) > div.sc-eQaGpr.eUTzEW'),F3_POSITIONAL_SEL,F2_CSS_XPATH_CHAIN,Yes,F3;F2;F5
+search.spec.js,166,filtersDropdown.locator('div:nth-child(2) > div.sc-eQaGpr.eUTzEW'),F3_POSITIONAL_SEL,F2_CSS_XPATH_CHAIN,Yes,F3;F2;F5
+search.spec.js,174,page.locator('text=Active').locator('..').locator('.sc-ixcdjX.dOlUQH svg.sc-dcMTLQ.gNPTOM'),F2_CSS_XPATH_CHAIN,F5_GENERATED_CLASS,Yes,F2;F5;B1
+search.spec.js,175,page.locator('div:nth-child(3) > div.sc-ixcdjX.dOlUQH > svg.sc-dcMTLQ.gNPTOM'),F3_POSITIONAL_SEL,F2_CSS_XPATH_CHAIN,Yes,F3;F2;F5
+search.spec.js,176,page.locator('text=Closed').locator('..').locator('.sc-ixcdjX.dOlUQH svg.sc-dcMTLQ.gNPTOM'),F2_CSS_XPATH_CHAIN,F5_GENERATED_CLASS,Yes,F2;F5;B1
+search.spec.js,187,page.locator('.sc-fOOuSg.jqgEdW'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,190,page.locator('.sc-lcItFd.dUihCv'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,191,filtersDropdown.locator('div:nth-child(3) > div.sc-eQaGpr.eUTzEW'),F3_POSITIONAL_SEL,F2_CSS_XPATH_CHAIN,Yes,F3;F2;F5
+search.spec.js,192,filtersDropdown.locator('div:nth-child(1) > div.sc-eQaGpr.eUTzEW'),F3_POSITIONAL_SEL,F2_CSS_XPATH_CHAIN,Yes,F3;F2;F5
+search.spec.js,196,page.locator('.sc-VLMBG.dtMrBA'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,199,page.locator('.sc-fYmhhH.ewiABP'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,211,page.locator('.sc-erPUmh.bWsJGH'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,216,group.locator('.sc-iRTMaw.sWAKf'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,217,groupNameElements.nth(0),F4_POSITIONAL_API,F5_GENERATED_CLASS,Yes,F4;F5
+search.spec.js,219,page.locator('.sc-bSFBcf.ckYgto'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,224,eventCards.nth(j).locator('.sc-bbbBoY.iPAQMW'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,234,page.locator('.sc-bSFBcf.ckYgto'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,241,card.locator('.sc-jytpVa.jCaVtv'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,244,card.locator('.sc-cdmAjP.gZNFBB'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,247,card.locator('.sc-dNFkOE.cxrKov'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,256,page.locator('.sc-bSFBcf.ckYgto'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,262,"card.locator('.sc-DZJJV.tmHpn', { hasText: 'View Bookings' })",F5_GENERATED_CLASS,B1_TEXT,Yes,F5;B1
+search.spec.js,271,page.locator('.sc-bSFBcf.ckYgto'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,278,"card.locator('.sc-DZJJV.tmHpn', { hasText: 'View Bookings' })",F5_GENERATED_CLASS,B1_TEXT,Yes,F5;B1
+search.spec.js,285,page.locator('.sc-hwddKA.kvCliO'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,293,page.locator('.sc-jaXbil.WTCFV'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,294,bookingsContainer.locator('.sc-eqNDNG.eHEBjZ'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,308,page.locator('.sc-bSFBcf.ckYgto'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,312,eventCards.first(),F4_POSITIONAL_API,F5_GENERATED_CLASS,Yes,F4;F5
+search.spec.js,314,"firstCard.locator('.sc-DZJJV.tmHpn', { hasText: 'View Bookings' })",F5_GENERATED_CLASS,B1_TEXT,Yes,F5;B1
+search.spec.js,320,page.locator('.sc-jaXbil.WTCFV'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,321,bookingsContainer.locator('.sc-eqNDNG.eHEBjZ'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,326,booking.locator('div.sc-fpEFIB.gzoLBd').first(),F4_POSITIONAL_API,F5_GENERATED_CLASS,Yes,F4;F5
+search.spec.js,327,booking.locator('div.sc-fpEFIB.gzoLBd > div:nth-child(2)').first(),F3_POSITIONAL_SEL,F4_POSITIONAL_API,Yes,F3;F4;F5;F2
+search.spec.js,328,booking.locator('div.sc-ifkGpL.klVuSW').first(),F4_POSITIONAL_API,F5_GENERATED_CLASS,Yes,F4;F5
+search.spec.js,340,page.locator('.sc-eqYatC.gLLZmF').first(),F4_POSITIONAL_API,F5_GENERATED_CLASS,Yes,F4;F5
+search.spec.js,341,page.locator('.sc-ibashp.bllble').nth(1),F4_POSITIONAL_API,F5_GENERATED_CLASS,Yes,F4;F5
+search.spec.js,360,"page.getByText('Rooming List Management: Events', { exact: true })",B1_TEXT,,No,B1
+search.spec.js,368,page.locator('.sc-fOOuSg.jqgEdW'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,371,page.locator('.sc-lcItFd.dUihCv'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,385,page.locator('.sc-fcSHUR.cvrEFO'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,388,eventContainer.locator('.sc-jCWzJg.fJVMnc'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,394,item.locator('.sc-fvubMj.dRYpac'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,404,page.getByPlaceholder('Search'),R1_USER_FACING,,No,none
+search.spec.js,411,"page.locator('h3', { hasText: 'No rooming lists found' })",B1_TEXT,,No,B1
+search.spec.js,414,"page.locator('p', { hasText: 'Import data to see rooming lists for your events.' })",B1_TEXT,,No,B1
+search.spec.js,417,"page.locator('button', { hasText: 'Import data' })",B1_TEXT,,No,B1
+search.spec.js,425,page.getByPlaceholder('Search'),R1_USER_FACING,,No,none
+search.spec.js,430,page.locator('.sc-fOOuSg.jqgEdW'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,433,page.locator('.sc-lcItFd.dUihCv'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,434,filtersDropdown.locator('div:nth-child(1) > div.sc-eQaGpr.eUTzEW'),F3_POSITIONAL_SEL,F2_CSS_XPATH_CHAIN,Yes,F3;F2;F5
+search.spec.js,435,filtersDropdown.locator('div:nth-child(2) > div.sc-eQaGpr.eUTzEW'),F3_POSITIONAL_SEL,F2_CSS_XPATH_CHAIN,Yes,F3;F2;F5
+search.spec.js,439,page.locator('.sc-VLMBG.dtMrBA'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,444,page.locator('.sc-bSFBcf.ckYgto'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,451,card.locator('.sc-bbbBoY.iPAQMW'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,454,page.locator('.sc-fYmhhH.ewiABP'),F5_GENERATED_CLASS,,Yes,F5
+search.spec.js,467,page.locator('main'),R3_STABLE_ATTR,,No,none
+search.spec.js,470,page.locator('main'),R3_STABLE_ATTR,,No,none
+search.spec.js,473,page.locator('main'),R3_STABLE_ATTR,,No,none
+kaggleLogInTest.spec.js,10,"page.locator(""[title='Search']"")",R3_STABLE_ATTR,,No,none
+kaggleLogInTest.spec.js,12,page.locator('div.BYM4Nd'),F5_GENERATED_CLASS,,Yes,F5
+kaggleLogInTest.spec.js,13,"page.locator(""a:has-text('https://www.kaggle.com')"")",B1_TEXT,,No,B1
+kaggleLogInTest.spec.js,15,page.locator('.sc-fyXIqh'),F5_GENERATED_CLASS,,Yes,F5
+kaggleLogInTest.spec.js,16,page.locator('div.sc-beXjKf.iHDtxI > div:nth-child(1)>a'),F3_POSITIONAL_SEL,F2_CSS_XPATH_CHAIN,Yes,F3;F2;F5
+kaggleLogInTest.spec.js,17,page.locator('.sc-jCbFiK'),F5_GENERATED_CLASS,,Yes,F5
+kaggleLogInTest.spec.js,18,page.locator('div.sc-hDyOxz.mPkQV > button:nth-child(2) > span'),F3_POSITIONAL_SEL,F2_CSS_XPATH_CHAIN,Yes,F3;F2;F5
+kaggleLogInTest.spec.js,19,"page.locator('[name=""email""]')",R3_STABLE_ATTR,,No,none
+kaggleLogInTest.spec.js,20,"page.locator('[name=""password""]')",R3_STABLE_ATTR,,No,none
+kaggleLogInTest.spec.js,21,page.locator('button.sc-ZubPq.ccBuHk > span'),F5_GENERATED_CLASS,,Yes,F5;F2
+kaggleLogInTest.spec.js,23,page.locator('p.sc-dENhDJ.fTZFV'),F5_GENERATED_CLASS,,Yes,F5
+kaggleLogInTest.spec.js,33,"page.getByRole('link', { name: 'Get started' })",R1_USER_FACING,,No,none
+kaggleLogInTest.spec.js,36,"page.getByRole('heading', { name: 'Installation' })",R1_USER_FACING,,No,none
+EC29SettingsNavigationHome.test.js,8,page.getByPlaceholder('jamie@example.com'),R1_USER_FACING,,No,none
+EC29SettingsNavigationHome.test.js,9,page.getByPlaceholder('jamie@example.com'),R1_USER_FACING,,No,none
+EC29SettingsNavigationHome.test.js,10,page.getByPlaceholder('jamie@example.com'),R1_USER_FACING,,No,none
+EC29SettingsNavigationHome.test.js,11,page.getByPlaceholder('•••••••••••••••'),R1_USER_FACING,,No,none
+EC29SettingsNavigationHome.test.js,12,"page.getByRole('button', { name: 'Sign in →' })",R1_USER_FACING,,No,none
+EC29SettingsNavigationHome.test.js,14,"page.getByRole('link', { name: '.settings_svg__a{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.5px}' })",F7_STYLE_CLASS,,Yes,F7
+EC29SettingsNavigationHome.test.js,16,"page.getByRole('link', { name: '.compass_svg__a{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.5px} Navigation Set up primary and secondary menus' })",F7_STYLE_CLASS,,Yes,F7
+EC29SettingsNavigationHome.test.js,18,page.locator('#ember102'),F6_DYNAMIC_ID,,Yes,F6
+EC29SettingsNavigationHome.test.js,19,page.locator('#ember102'),F6_DYNAMIC_ID,,Yes,F6
+EC29SettingsNavigationHome.test.js,20,page.locator('#ember102'),F6_DYNAMIC_ID,,Yes,F6
+EC29SettingsNavigationHome.test.js,22,page.locator('#ember109'),F6_DYNAMIC_ID,,Yes,F6
+app.spec.js,72,page.getByTestId(`tool-${toolName}`),R2_TEST_ID,,No,none
+app.spec.js,86,"page.locator(""canvas"")",F8_UNDERSPECIFIED,,Yes,F8
+app.spec.js,360,"page.locator(""canvas"")",F8_UNDERSPECIFIED,,Yes,F8
+app.spec.js,403,"page.getByTestId(""export-button"")",R2_TEST_ID,,No,none
+app.spec.js,404,"page.getByTestId(""export-dialog"")",R2_TEST_ID,,No,none
+app.spec.js,410,"page.getByTestId(""export-text"")",R2_TEST_ID,,No,none
+app.spec.js,421,"page.getByTestId(""copy-to-clipboard"")",R2_TEST_ID,,No,none
+app.spec.js,408,"page.getByText(""[preview]"")",B1_TEXT,,No,B1
+app.spec.js,682,"page.getByTestId(""file-button"")",R2_TEST_ID,,No,none
+app.spec.js,683,"page.getByTestId(""export-button"")",R2_TEST_ID,,No,none
+app.spec.js,684,"page.getByTestId(""help-button"")",R2_TEST_ID,,No,none
+index.spec.js,9,page.getByTestId('basic'),R2_TEST_ID,,No,none
+index.spec.js,10,page.getByTestId('removeBtn'),R2_TEST_ID,,No,none
+index.spec.js,11,page.getByTestId('basic'),R2_TEST_ID,,No,none
+index.spec.js,12,page.getByTestId('resetBtn'),R2_TEST_ID,,No,none
+index.spec.js,13,page.getByTestId('basic'),R2_TEST_ID,,No,none
+index.spec.js,14,page.getByTestId('emptyBtn'),R2_TEST_ID,,No,none
+index.spec.js,15,page.getByTestId('basic'),R2_TEST_ID,,No,none
+index.spec.js,19,page.getByTestId('appendBtn'),R2_TEST_ID,,No,none
+index.spec.js,20,page.getByTestId('prependBtn'),R2_TEST_ID,,No,none
+index.spec.js,25,page.getByTestId('addBtn'),R2_TEST_ID,,No,none
+index.spec.js,27,page.getByTestId('moveBtn'),R2_TEST_ID,,No,none
+index.spec.js,29,page.getByTestId('moveBtn'),R2_TEST_ID,,No,none
+index.spec.js,21,page.locator('.markdown-body p'),F8_UNDERSPECIFIED,,Yes,F8
+index.spec.js,26,"page.locator('[data-testid=""insertOne""] div')",R2_TEST_ID,,No,none
+index.spec.js,28,"page.locator('[data-testid=""insert""] [data-hash]')",R2_TEST_ID,,No,none
+index.spec.js,30,"page.locator('[data-testid=""insert""] [data-hash]')",R2_TEST_ID,,No,none
+index.spec.js,38,page.getByText('hash-link'),B1_TEXT,,No,B1
+index.spec.js,42,page.getByText('cyrillic'),B1_TEXT,,No,B1
+index.spec.js,53,page.getByText('hash-link'),B1_TEXT,,No,B1
+index.spec.js,57,page.getByText('cyrillic'),B1_TEXT,,No,B1
+index.spec.js,70,page.locator('.hljs.language-js .hljs-string'),F8_UNDERSPECIFIED,,Yes,F8
+index.spec.js,74,"page.locator('[class=""hljs""] .hljs-string')",F8_UNDERSPECIFIED,,Yes,F8
+index.spec.js,80,"page.locator('p:has-text(""Inline katex:"")>span')",F2_CSS_XPATH_CHAIN,,Yes,F2;B1
+index.spec.js,84,"page.locator('p:has-text(""Block level katex:"")+span')",F3_POSITIONAL_SEL,,Yes,F3;B1
+index.spec.js,88,"page.locator('p:has-text(""Math code block:"")+pre>span')",F3_POSITIONAL_SEL,F2_CSS_XPATH_CHAIN,Yes,F3;F2;B1
+index.spec.js,94,"page.locator('p:has-text(""Mermaid flowchart:"")+* svg')",F3_POSITIONAL_SEL,F2_CSS_XPATH_CHAIN,Yes,F3;F2;B1
+index.spec.js,98,"page.locator('p:has-text(""Mermaid diagram:"")+* svg')",F3_POSITIONAL_SEL,F2_CSS_XPATH_CHAIN,Yes,F3;F2;B1
+index.spec.js,103,"page.locator('p:has-text(""This is a Github Alert."")').locator('xpath=..')",F2_CSS_XPATH_CHAIN,B1_TEXT,Yes,F2;B1
+index.spec.js,114,page.locator('zero-md'),R3_STABLE_ATTR,,No,none
+index.spec.js,118,page.locator('.markdown-body'),R3_STABLE_ATTR,,No,none
+index.spec.js,122,page.locator('.markdown-body'),R3_STABLE_ATTR,,No,none
+index.spec.js,126,page.locator('zero-md'),R3_STABLE_ATTR,,No,none
+example.spec.js,5,page.locator('body'),X_OTHER,,No,none
+example.spec.js,13,page.locator('body'),X_OTHER,,No,none
+example.spec.js,26,page.locator('body'),X_OTHER,,No,none
+example.spec.js,41,page.locator('body'),X_OTHER,,No,none
+example.spec.js,60,page.locator('body'),X_OTHER,,No,none
+example.spec.js,65,page.locator('body'),X_OTHER,,No,none
+example.spec.js,78,page.locator('body'),X_OTHER,,No,none
+example.spec.js,17,page.getByTestId('doubleItServer'),R2_TEST_ID,,No,none
+example.spec.js,32,"page.getByRole('button', { name: 'Double it - and give it to the next person' })",R1_USER_FACING,,No,none
+example.spec.js,47,"page.getByRole('button', { name: 'Double it - and give it to the next person' })",R1_USER_FACING,,No,none
+example.spec.js,68,"page.getByRole('button', { name: 'Double it - and give it to the next person' })",R1_USER_FACING,,No,none
+example.spec.js,81,"page.getByRole('button', { name: 'Double it - and give it to the next person' })",R1_USER_FACING,,No,none
+example.spec.js,59,"page.getByRole('button', { name: 'Sign in' })",R1_USER_FACING,,No,none
+example.spec.js,73,page.locator('.volatile-content'),R3_STABLE_ATTR,,No,none
+e2e.spec.js,6,"page.click(""#signin"")",R3_STABLE_ATTR,,No,none
+e2e.spec.js,11,"page.click(""#login-btn"")",R3_STABLE_ATTR,,No,none
+e2e.spec.js,19,"page.fill(""#firstNameInput"")",R3_STABLE_ATTR,,No,none
+e2e.spec.js,20,"page.fill(""#lastNameInput"")",R3_STABLE_ATTR,,No,none
+e2e.spec.js,21,"page.fill(""#addressLine1Input"")",R3_STABLE_ATTR,,No,none
+e2e.spec.js,22,"page.fill(""#provinceInput"")",R3_STABLE_ATTR,,No,none
+e2e.spec.js,23,"page.fill(""#postCodeInput"")",R3_STABLE_ATTR,,No,none
+e2e.spec.js,25,page.click('#checkout-shipping-continue'),R3_STABLE_ATTR,,No,none
+e2e.spec.js,7,"page.fill(""#react-select-2-input"")",F6_DYNAMIC_ID,,Yes,F6
+e2e.spec.js,8,"page.press(""#react-select-2-input"")",F6_DYNAMIC_ID,,Yes,F6
+e2e.spec.js,9,"page.fill(""#react-select-3-input"")",F6_DYNAMIC_ID,,Yes,F6
+e2e.spec.js,10,"page.press(""#react-select-3-input"")",F6_DYNAMIC_ID,,Yes,F6
+e2e.spec.js,14,page.click('#\\31 > .shelf-item__buy-btn'),F2_CSS_XPATH_CHAIN,,Yes,F2
+e2e.spec.js,16,page.click('#\\32 > .shelf-item__buy-btn'),F2_CSS_XPATH_CHAIN,,Yes,F2
+e2e.spec.js,15,page.click('div.float-cart__close-btn'),R3_STABLE_ATTR,,No,none
+e2e.spec.js,17,page.click('.buy-btn'),R3_STABLE_ATTR,,No,none
+e2e.spec.js,26,page.click('text=Continue'),B1_TEXT,,No,B1
+e2e.spec.js,27,page.click('text=Orders'),B1_TEXT,,No,B1
+e2e.spec.js,29,page.locator('.a-fixed-left-grid-inner'),F7_STYLE_CLASS,,Yes,F7
+network.spec.js,8,"page.waitForSelector('.agent-list', { timeout: 10000 })",R3_STABLE_ATTR,,No,none
+network.spec.js,12,page.locator('.agent-card-row'),R3_STABLE_ATTR,,No,none
+network.spec.js,13,cards.first(),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,19,page.locator('.network-header'),R3_STABLE_ATTR,,No,none
+network.spec.js,25,page.locator('.agent-card-add'),R3_STABLE_ATTR,,No,none
+network.spec.js,31,page.locator('.agent-card-row').first(),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,34,page.locator('.agent-expanded.open'),R3_STABLE_ATTR,,No,none
+network.spec.js,38,page.locator('.agent-tab'),R3_STABLE_ATTR,,No,none
+network.spec.js,40,tabs.nth(0),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,41,tabs.nth(1),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,42,tabs.nth(2),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,46,page.locator('.agent-card-row').first(),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,48,page.waitForSelector('.agent-overview-grid'),R3_STABLE_ATTR,,No,none
+network.spec.js,51,page.locator('.agent-info-label').filter({ hasText: 'Name' }).first(),F4_POSITIONAL_API,B1_TEXT,Yes,F4;B1
+network.spec.js,52,page.locator('.agent-info-label').filter({ hasText: 'Status' }).first(),F4_POSITIONAL_API,B1_TEXT,Yes,F4;B1
+network.spec.js,53,page.locator('.agent-info-label').filter({ hasText: 'Memories' }).first(),F4_POSITIONAL_API,B1_TEXT,Yes,F4;B1
+network.spec.js,54,page.locator('.agent-info-label').filter({ hasText: 'Agent ID' }).first(),F4_POSITIONAL_API,B1_TEXT,Yes,F4;B1
+network.spec.js,56,page.locator('.agent-info-label').filter({ hasText: 'Purpose' }).first(),F4_POSITIONAL_API,B1_TEXT,Yes,F4;B1
+network.spec.js,60,page.locator('.agent-card-row').first(),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,62,page.waitForSelector('.agent-action-bar'),R3_STABLE_ATTR,,No,none
+network.spec.js,65,page.locator('.agent-action-bar .btn').filter({ hasText: 'Edit' }),F7_STYLE_CLASS,B1_TEXT,Yes,F7;B1
+network.spec.js,68,page.locator('.agent-overview-grid input.wizard-input'),R3_STABLE_ATTR,,No,none
+network.spec.js,72,page.locator('.agent-overview-grid textarea.wizard-textarea'),R3_STABLE_ATTR,,No,none
+network.spec.js,76,page.locator('.agent-action-bar .btn-primary').filter({ hasText: 'Save' }),F7_STYLE_CLASS,B1_TEXT,Yes,F7;B1
+network.spec.js,77,page.locator('.agent-action-bar .btn').filter({ hasText: 'Cancel' }),F7_STYLE_CLASS,B1_TEXT,Yes,F7;B1
+network.spec.js,81,page.locator('.agent-card-row').first(),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,83,page.waitForSelector('.agent-action-bar'),R3_STABLE_ATTR,,No,none
+network.spec.js,85,page.locator('.agent-action-bar .btn').filter({ hasText: 'Edit' }),F7_STYLE_CLASS,B1_TEXT,Yes,F7;B1
+network.spec.js,86,page.locator('.agent-overview-grid input.wizard-input'),R3_STABLE_ATTR,,No,none
+network.spec.js,88,page.locator('.agent-action-bar .btn').filter({ hasText: 'Cancel' }),F7_STYLE_CLASS,B1_TEXT,Yes,F7;B1
+network.spec.js,89,page.locator('.agent-overview-grid input.wizard-input'),R3_STABLE_ATTR,,No,none
+network.spec.js,93,page.locator('.agent-card-row').first(),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,97,page.locator('.agent-tab').filter({ hasText: 'Access Control' }),B1_TEXT,,No,B1
+network.spec.js,100,page.locator('.role-card'),R3_STABLE_ATTR,,No,none
+network.spec.js,102,roleCards.nth(0),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,103,roleCards.nth(1),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,104,roleCards.nth(2),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,108,page.locator('.agent-card-row').first(),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,111,page.locator('.agent-tab').filter({ hasText: 'Access Control' }),B1_TEXT,,No,B1
+network.spec.js,115,page.locator('.domain-matrix'),R3_STABLE_ATTR,,No,none
+network.spec.js,120,page.locator('.agent-card-row').first(),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,123,page.locator('.agent-tab').filter({ hasText: 'Access Control' }),B1_TEXT,,No,B1
+network.spec.js,125,"page.locator('.clearance-row input[type=""range""]')",R3_STABLE_ATTR,,No,none
+network.spec.js,128,page.locator('.clearance-row .clearance-label'),R3_STABLE_ATTR,,No,none
+network.spec.js,133,page.locator('.agent-card-row').first(),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,136,page.locator('.agent-tab').filter({ hasText: 'Access Control' }),B1_TEXT,,No,B1
+network.spec.js,138,page.locator('.access-save-bar .btn-primary'),F7_STYLE_CLASS,,Yes,F7
+network.spec.js,144,page.locator('.agent-card-row').first(),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,147,page.locator('.agent-tab').filter({ hasText: 'Access Control' }),B1_TEXT,,No,B1
+network.spec.js,150,page.locator('.role-card').filter({ hasText: 'Observer' }),B1_TEXT,,No,B1
+network.spec.js,152,page.locator('.access-save-bar .btn-primary'),F7_STYLE_CLASS,,Yes,F7
+network.spec.js,156,page.locator('.access-dirty'),R3_STABLE_ATTR,,No,none
+network.spec.js,160,page.locator('.agent-card-row').first(),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,163,page.locator('.agent-tab').filter({ hasText: 'Activity' }),B1_TEXT,,No,B1
+network.spec.js,166,page.locator('.activity-stat-card'),R3_STABLE_ATTR,,No,none
+network.spec.js,167,statCards.first(),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,171,page.locator('.agent-card-row').first(),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,175,page.locator('.agent-action-bar'),R3_STABLE_ATTR,,No,none
+network.spec.js,178,page.locator('.agent-tab').filter({ hasText: 'Access Control' }),B1_TEXT,,No,B1
+network.spec.js,179,page.locator('.agent-action-bar'),R3_STABLE_ATTR,,No,none
+network.spec.js,182,page.locator('.agent-tab').filter({ hasText: 'Activity' }),B1_TEXT,,No,B1
+network.spec.js,183,page.locator('.agent-action-bar'),R3_STABLE_ATTR,,No,none
+network.spec.js,187,page.locator('.agent-card-row').first(),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,189,page.locator('.agent-expanded.open'),R3_STABLE_ATTR,,No,none
+network.spec.js,193,page.locator('.agent-expanded.open'),R3_STABLE_ATTR,,No,none
+network.spec.js,197,page.locator('.agent-card-row').first(),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,199,page.waitForSelector('.agent-action-bar'),R3_STABLE_ATTR,,No,none
+network.spec.js,202,page.locator('.agent-action-bar .btn').filter({ hasText: 'Edit' }),F7_STYLE_CLASS,B1_TEXT,Yes,F7;B1
+network.spec.js,203,page.locator('.agent-overview-grid input.wizard-input'),R3_STABLE_ATTR,,No,none
+network.spec.js,206,page.locator('.agent-tab').filter({ hasText: 'Access Control' }),B1_TEXT,,No,B1
+network.spec.js,209,page.locator('.agent-tab').filter({ hasText: 'Overview' }),B1_TEXT,,No,B1
+network.spec.js,210,page.locator('.agent-overview-grid input.wizard-input'),R3_STABLE_ATTR,,No,none
+network.spec.js,214,page.locator('.agent-card-row').first(),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,216,page.waitForSelector('.agent-action-bar'),R3_STABLE_ATTR,,No,none
+network.spec.js,220,page.locator('.agent-action-bar .btn').filter({ hasText: 'Download Bundle' }),F7_STYLE_CLASS,B1_TEXT,Yes,F7;B1
+network.spec.js,230,page.waitForSelector('.agent-list'),R3_STABLE_ATTR,,No,none
+network.spec.js,233,page.locator('.agent-card-row').filter({ hasText: 'ADMIN' }),B1_TEXT,,No,B1
+network.spec.js,235,adminCard.first(),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,236,page.waitForSelector('.agent-action-bar'),R3_STABLE_ATTR,,No,none
+network.spec.js,238,page.locator('.agent-action-bar .btn-danger'),F7_STYLE_CLASS,,Yes,F7
+network.spec.js,249,page.waitForSelector('.agent-card-add'),R3_STABLE_ATTR,,No,none
+network.spec.js,250,page.locator('.agent-card-add'),R3_STABLE_ATTR,,No,none
+network.spec.js,252,page.locator('.wizard-overlay'),R3_STABLE_ATTR,,No,none
+network.spec.js,259,page.waitForSelector('.agent-card-add'),R3_STABLE_ATTR,,No,none
+network.spec.js,260,page.locator('.agent-card-add'),R3_STABLE_ATTR,,No,none
+network.spec.js,262,page.locator('.wizard-overlay'),R3_STABLE_ATTR,,No,none
+network.spec.js,266,"page.locator('.wizard-close, .detail-close').first()",F4_POSITIONAL_API,,Yes,F4
+network.spec.js,272,page.waitForSelector('.agent-card-add'),R3_STABLE_ATTR,,No,none
+network.spec.js,273,page.locator('.agent-card-add'),R3_STABLE_ATTR,,No,none
+network.spec.js,275,page.locator('.wizard-select').first(),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,285,templateSelect.locator('option'),R3_STABLE_ATTR,,No,none
+network.spec.js,291,page.waitForSelector('.agent-card-add'),R3_STABLE_ATTR,,No,none
+network.spec.js,292,page.locator('.agent-card-add'),R3_STABLE_ATTR,,No,none
+network.spec.js,294,page.locator('.wizard-select').first(),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,304,page.locator('.wizard-textarea'),R3_STABLE_ATTR,,No,none
+network.spec.js,313,page.waitForSelector('.agent-card-add'),R3_STABLE_ATTR,,No,none
+network.spec.js,314,page.locator('.agent-card-add'),R3_STABLE_ATTR,,No,none
+network.spec.js,316,page.locator('.wizard-input'),R3_STABLE_ATTR,,No,none
+network.spec.js,323,page.waitForSelector('.agent-card-add'),R3_STABLE_ATTR,,No,none
+network.spec.js,324,page.locator('.agent-card-add'),R3_STABLE_ATTR,,No,none
+network.spec.js,327,page.locator('.wizard-field label').filter({ hasText: 'Purpose' }),B1_TEXT,,No,B1
+network.spec.js,331,page.locator('.wizard-field label').filter({ hasText: 'Boot Bio' }),B1_TEXT,,No,B1
+network.spec.js,335,page.locator('.wizard-textarea'),R3_STABLE_ATTR,,No,none
+network.spec.js,346,page.waitForSelector('.agent-card-add'),R3_STABLE_ATTR,,No,none
+network.spec.js,347,page.locator('.agent-card-add'),R3_STABLE_ATTR,,No,none
+network.spec.js,350,page.locator('.wizard-field label').filter({ hasText: 'Provider' }),B1_TEXT,,No,B1
+network.spec.js,354,page.locator('.wizard-select').nth(1),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,358,providerSelect.locator('option'),R3_STABLE_ATTR,,No,none
+network.spec.js,367,"page.locator('.wizard-field').filter({ hasText: 'Provider' }).locator('input[type=""text""]')",B1_TEXT,,No,B1
+network.spec.js,373,page.waitForSelector('.agent-card-add'),R3_STABLE_ATTR,,No,none
+network.spec.js,374,page.locator('.agent-card-add'),R3_STABLE_ATTR,,No,none
+network.spec.js,376,page.locator('.emoji-grid'),R3_STABLE_ATTR,,No,none
+network.spec.js,379,page.locator('.emoji-btn'),R3_STABLE_ATTR,,No,none
+network.spec.js,384,page.locator('.emoji-btn.selected'),R3_STABLE_ATTR,,No,none
+network.spec.js,390,page.waitForSelector('.agent-card-add'),R3_STABLE_ATTR,,No,none
+network.spec.js,391,page.locator('.agent-card-add'),R3_STABLE_ATTR,,No,none
+network.spec.js,394,page.locator('.role-card'),R3_STABLE_ATTR,,No,none
+network.spec.js,400,page.waitForSelector('.agent-card-add'),R3_STABLE_ATTR,,No,none
+network.spec.js,401,page.locator('.agent-card-add'),R3_STABLE_ATTR,,No,none
+network.spec.js,404,page.locator('.wizard-footer .btn').filter({ hasText: 'Next' }),F7_STYLE_CLASS,B1_TEXT,Yes,F7;B1
+network.spec.js,409,page.locator('.wizard-input').first(),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,417,page.waitForSelector('.agent-card-add'),R3_STABLE_ATTR,,No,none
+network.spec.js,418,page.locator('.agent-card-add'),R3_STABLE_ATTR,,No,none
+network.spec.js,419,page.locator('.wizard-input').first(),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,420,page.locator('.wizard-footer .btn').filter({ hasText: 'Next' }),F7_STYLE_CLASS,B1_TEXT,Yes,F7;B1
+network.spec.js,424,page.locator('.role-card'),R3_STABLE_ATTR,,No,none
+network.spec.js,426,roleCards.nth(0),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,427,roleCards.nth(1),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,428,roleCards.nth(2),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,432,page.locator('.domain-matrix'),R3_STABLE_ATTR,,No,none
+network.spec.js,436,page.locator('label').filter({ hasText: /JSON/ }),B1_TEXT,,No,B1
+network.spec.js,441,"page.locator('.clearance-row input[type=""range""]')",R3_STABLE_ATTR,,No,none
+network.spec.js,447,page.locator('.domain-matrix-add'),R3_STABLE_ATTR,,No,none
+network.spec.js,450,addRow.locator('input'),F8_UNDERSPECIFIED,,Yes,F8
+network.spec.js,454,addRow.locator('.domain-add-btn'),R3_STABLE_ATTR,,No,none
+network.spec.js,468,page.locator('.domain-matrix-row.custom').filter({ hasText: 'my-test-domain' }),B1_TEXT,,No,B1
+network.spec.js,473,"newRow.locator('input[type=""checkbox""]')",R3_STABLE_ATTR,,No,none
+network.spec.js,474,checkboxes.nth(0),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,475,checkboxes.nth(1),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,484,page.locator('.domain-matrix-add input'),F8_UNDERSPECIFIED,,Yes,F8
+network.spec.js,488,page.locator('.domain-matrix-row.custom').filter({ hasText: 'enter-test-domain' }),B1_TEXT,,No,B1
+network.spec.js,493,page.locator('.role-card').filter({ hasText: 'Admin' }),B1_TEXT,,No,B1
+network.spec.js,495,page.locator('.domain-matrix'),R3_STABLE_ATTR,,No,none
+network.spec.js,500,page.locator('.domain-matrix-row'),R3_STABLE_ATTR,,No,none
+network.spec.js,503,rows.first().locator('.domain-matrix-domain'),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,504,rows.nth(1),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,505,"hiddenRow.locator('input[type=""checkbox""]').first()",F4_POSITIONAL_API,,Yes,F4
+network.spec.js,508,page.locator('.domain-matrix-header input'),F8_UNDERSPECIFIED,,Yes,F8
+network.spec.js,509,page.locator('.domain-matrix-row:visible'),R3_STABLE_ATTR,,No,none
+network.spec.js,511,"page.getByRole('button', { name: 'Read visible' })",R1_USER_FACING,,No,none
+network.spec.js,512,"visibleRows.first().locator('input[type=""checkbox""]').first()",F4_POSITIONAL_API,,Yes,F4
+network.spec.js,515,"page.getByRole('button', { name: 'Revoke visible' })",R1_USER_FACING,,No,none
+network.spec.js,516,"visibleRows.first().locator('input[type=""checkbox""]').first()",F4_POSITIONAL_API,,Yes,F4
+network.spec.js,524,page.waitForSelector('.agent-card-add'),R3_STABLE_ATTR,,No,none
+network.spec.js,525,page.locator('.agent-card-add'),R3_STABLE_ATTR,,No,none
+network.spec.js,528,page.locator('.wizard-input').first(),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,529,page.locator('.wizard-footer .btn').filter({ hasText: 'Next' }),F7_STYLE_CLASS,B1_TEXT,Yes,F7;B1
+network.spec.js,532,page.locator('.wizard-footer .btn').filter({ hasText: 'Next' }),F7_STYLE_CLASS,B1_TEXT,Yes,F7;B1
+network.spec.js,536,page.locator('.connect-card'),R3_STABLE_ATTR,,No,none
+network.spec.js,540,connectCards.nth(0),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,543,connectCards.nth(1),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,546,connectCards.nth(2),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,547,connectCards.nth(2),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,551,page.locator('.connect-card').nth(0),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,556,page.locator('.connect-card').nth(1),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,557,page.locator('.connect-card').nth(1),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,558,page.locator('.connect-card').nth(0),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,562,page.locator('.connect-card').nth(2),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,563,page.locator('.connect-card').nth(2),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,566,page.locator('.summary-card'),R3_STABLE_ATTR,,No,none
+network.spec.js,570,page.locator('.warning-banner'),R3_STABLE_ATTR,,No,none
+network.spec.js,574,page.locator('.summary-card'),R3_STABLE_ATTR,,No,none
+network.spec.js,582,page.locator('.connect-card').nth(1),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,583,page.locator('.summary-card'),R3_STABLE_ATTR,,No,none
+network.spec.js,586,page.locator('.connect-card').nth(2),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,587,page.locator('.summary-card'),R3_STABLE_ATTR,,No,none
+network.spec.js,590,page.locator('.connect-card').nth(0),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,591,page.locator('.summary-card'),R3_STABLE_ATTR,,No,none
+network.spec.js,599,page.waitForSelector('.agent-card-add'),R3_STABLE_ATTR,,No,none
+network.spec.js,600,page.locator('.agent-card-add'),R3_STABLE_ATTR,,No,none
+network.spec.js,603,page.locator('.wizard-input').first(),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,604,page.locator('.wizard-footer .btn').filter({ hasText: 'Next' }),F7_STYLE_CLASS,B1_TEXT,Yes,F7;B1
+network.spec.js,607,page.locator('.wizard-footer .btn').filter({ hasText: 'Next' }),F7_STYLE_CLASS,B1_TEXT,Yes,F7;B1
+network.spec.js,610,page.locator('.wizard-footer .btn').filter({ hasText: 'Create Agent' }),F7_STYLE_CLASS,B1_TEXT,Yes,F7;B1
+network.spec.js,613,page.locator('.deploy-progress'),R3_STABLE_ATTR,,No,none
+network.spec.js,617,page.locator('.deploy-phase'),R3_STABLE_ATTR,,No,none
+network.spec.js,622,page.locator('.deploy-timer'),R3_STABLE_ATTR,,No,none
+network.spec.js,630,page.waitForSelector('.agent-card-add'),R3_STABLE_ATTR,,No,none
+network.spec.js,631,page.locator('.agent-card-add'),R3_STABLE_ATTR,,No,none
+network.spec.js,634,page.locator('.wizard-select').first(),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,643,templateSelect.locator('option'),R3_STABLE_ATTR,,No,none
+network.spec.js,651,page.locator('.wizard-textarea'),R3_STABLE_ATTR,,No,none
+network.spec.js,661,page.waitForSelector('.agent-list'),R3_STABLE_ATTR,,No,none
+network.spec.js,663,page.locator('.agent-card-row').first(),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,665,page.waitForSelector('.agent-action-bar'),R3_STABLE_ATTR,,No,none
+network.spec.js,667,page.locator('.agent-action-bar .btn').filter({ hasText: 'Rotate Key' }),F7_STYLE_CLASS,B1_TEXT,Yes,F7;B1
+network.spec.js,673,page.waitForSelector('.agent-list'),R3_STABLE_ATTR,,No,none
+network.spec.js,675,page.locator('.agent-card-row').first(),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,677,page.waitForSelector('.agent-action-bar'),R3_STABLE_ATTR,,No,none
+network.spec.js,679,page.locator('.agent-action-bar .btn').filter({ hasText: 'Rotate Key' }),F7_STYLE_CLASS,B1_TEXT,Yes,F7;B1
+network.spec.js,682,page.locator('.wizard-overlay'),R3_STABLE_ATTR,,No,none
+network.spec.js,691,page.waitForSelector('.agent-list'),R3_STABLE_ATTR,,No,none
+network.spec.js,693,page.locator('.agent-card-row').first(),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,695,page.waitForSelector('.agent-action-bar'),R3_STABLE_ATTR,,No,none
+network.spec.js,697,page.locator('.agent-action-bar .btn').filter({ hasText: 'Rotate Key' }),F7_STYLE_CLASS,B1_TEXT,Yes,F7;B1
+network.spec.js,698,page.locator('.wizard-overlay'),R3_STABLE_ATTR,,No,none
+network.spec.js,701,page.locator('.wizard-footer .btn').filter({ hasText: 'Cancel' }),F7_STYLE_CLASS,B1_TEXT,Yes,F7;B1
+network.spec.js,702,page.locator('.wizard-overlay'),R3_STABLE_ATTR,,No,none
+network.spec.js,707,page.waitForSelector('.agent-list'),R3_STABLE_ATTR,,No,none
+network.spec.js,709,page.locator('.agent-card-row').first(),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,711,page.waitForSelector('.agent-action-bar'),R3_STABLE_ATTR,,No,none
+network.spec.js,713,page.locator('.agent-action-bar .btn').filter({ hasText: 'Rotate Key' }),F7_STYLE_CLASS,B1_TEXT,Yes,F7;B1
+network.spec.js,715,page.locator('.wizard-overlay .warning-banner'),R3_STABLE_ATTR,,No,none
+network.spec.js,864,"page.waitForSelector('.agent-list', { timeout: 10000 })",R3_STABLE_ATTR,,No,none
+network.spec.js,867,page.locator('.agent-card-row').first(),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,869,page.waitForSelector('.agent-expanded.open'),R3_STABLE_ATTR,,No,none
+network.spec.js,870,page.locator('.agent-tab').filter({ hasText: 'Access Control' }),B1_TEXT,,No,B1
+network.spec.js,874,page.locator('.domain-matrix'),R3_STABLE_ATTR,,No,none
+network.spec.js,878,"matrix.locator('input[type=""checkbox""]').first()",F4_POSITIONAL_API,,Yes,F4
+network.spec.js,881,page.locator('.access-save-bar .btn-primary'),F7_STYLE_CLASS,,Yes,F7
+network.spec.js,886,"page.locator('.clearance-row input[type=""range""]')",R3_STABLE_ATTR,,No,none
+network.spec.js,896,page.locator('.access-save-bar .btn-primary'),F7_STYLE_CLASS,,Yes,F7
+network.spec.js,902,"page.locator('.clearance-row input[type=""range""]')",R3_STABLE_ATTR,,No,none
+network.spec.js,909,page.locator('.access-save-bar .btn-primary'),F7_STYLE_CLASS,,Yes,F7
+network.spec.js,914,page.locator('.access-saved'),R3_STABLE_ATTR,,No,none
+network.spec.js,923,"page.waitForSelector('.agent-list', { timeout: 10000 })",R3_STABLE_ATTR,,No,none
+network.spec.js,925,page.locator('.agent-card-row').first(),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,927,page.waitForSelector('.agent-action-bar'),R3_STABLE_ATTR,,No,none
+network.spec.js,930,page.locator('.agent-action-bar .btn').filter({ hasText: 'Edit' }),F7_STYLE_CLASS,B1_TEXT,Yes,F7;B1
+network.spec.js,932,page.locator('.agent-overview-grid input.wizard-input'),R3_STABLE_ATTR,,No,none
+network.spec.js,941,page.locator('.agent-action-bar .btn-primary').filter({ hasText: 'Save' }),F7_STYLE_CLASS,B1_TEXT,Yes,F7;B1
+network.spec.js,947,page.locator('.agent-action-bar .btn').filter({ hasText: 'Edit' }),F7_STYLE_CLASS,B1_TEXT,Yes,F7;B1
+network.spec.js,948,page.locator('.agent-overview-grid input.wizard-input'),R3_STABLE_ATTR,,No,none
+network.spec.js,950,page.locator('.agent-action-bar .btn-primary').filter({ hasText: 'Save' }),F7_STYLE_CLASS,B1_TEXT,Yes,F7;B1
+network.spec.js,957,"page.waitForSelector('.agent-list', { timeout: 10000 })",R3_STABLE_ATTR,,No,none
+network.spec.js,960,page.locator('.agent-role-badge'),R3_STABLE_ATTR,,No,none
+network.spec.js,965,roleBadges.first(),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,973,page.waitForSelector('.agent-card-add'),R3_STABLE_ATTR,,No,none
+network.spec.js,974,page.locator('.agent-card-add'),R3_STABLE_ATTR,,No,none
+network.spec.js,976,page.locator('.wizard-step'),R3_STABLE_ATTR,,No,none
+network.spec.js,978,steps.nth(0),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,979,steps.nth(1),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,980,steps.nth(2),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,981,steps.nth(3),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,986,page.waitForSelector('.agent-card-add'),R3_STABLE_ATTR,,No,none
+network.spec.js,987,page.locator('.agent-card-add'),R3_STABLE_ATTR,,No,none
+network.spec.js,990,page.locator('.wizard-step').nth(0),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,993,page.locator('.wizard-input').first(),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,994,page.locator('.wizard-footer .btn').filter({ hasText: 'Next' }),F7_STYLE_CLASS,B1_TEXT,Yes,F7;B1
+network.spec.js,997,page.locator('.wizard-step').nth(1),F4_POSITIONAL_API,,Yes,F4
+network.spec.js,998,page.locator('.wizard-step').nth(0),F4_POSITIONAL_API,,Yes,F4
+workflow-list.spec.js,24,"page.getByRole('heading', { name: 'Workflows' })",R1_USER_FACING,,No,none
+workflow-list.spec.js,34,"page.getByRole('button', { name: 'New Workflow' })",R1_USER_FACING,,No,none
+workflow-list.spec.js,40,"page.getByRole('button', { name: 'From Template' })",R1_USER_FACING,,No,none
+workflow-list.spec.js,43,"page.getByRole('button', { name: 'Hide Templates' })",R1_USER_FACING,,No,none
+workflow-list.spec.js,44,"page.getByRole('button', { name: 'Hide Templates' })",R1_USER_FACING,,No,none
+workflow-list.spec.js,50,"page.getByRole('button', { name: 'From JSON' })",R1_USER_FACING,,No,none
+workflow-list.spec.js,55,"page.getByRole('button', { name: 'Import' })",R1_USER_FACING,,No,none
+workflow-list.spec.js,61,"page.getByRole('button', { name: 'From JSON' })",R1_USER_FACING,,No,none
+workflow-list.spec.js,72,"page.getByRole('button', { name: 'Import' })",R1_USER_FACING,,No,none
+workflow-list.spec.js,29,page.getByText('No workflows yet'),B1_TEXT,,No,B1
+workflow-list.spec.js,51,"page.getByPlaceholder('{""id"":')",R1_USER_FACING,,No,none
+workflow-list.spec.js,54,"page.getByPlaceholder('{""id"":')",R1_USER_FACING,,No,none
+workflow-list.spec.js,71,"page.getByPlaceholder('{""id"":')",R1_USER_FACING,,No,none
+workflow-list.spec.js,56,page.locator('.text-red-400'),F7_STYLE_CLASS,,Yes,F7
+workflow-list.spec.js,88,page.getByText(uniqueName),B1_TEXT,,No,B1
+workflow-list.spec.js,102,page.getByText('e2e-delete-test'),B1_TEXT,,No,B1
+workflow-list.spec.js,107,page.getByText('e2e-delete-test'),B1_TEXT,,No,B1
+workflow-list.spec.js,106,"page.getByText('e2e-delete-test').locator('xpath=ancestor::div[contains(@class,""rounded-lg"")]').getByRole('button', { name: 'Delete' })",F7_STYLE_CLASS,,Yes,F7;B1
+playground.spec.js,8,"page.getByRole(""button"", {name: 'Search'})",R1_USER_FACING,,No,none
+playground.spec.js,15,"page.getByLabel(""E-Mail Address"", {exact: true})",R1_USER_FACING,,No,none
+playground.spec.js,16,"page.getByLabel(""Password"", {exact: true})",R1_USER_FACING,,No,none
+playground.spec.js,17,"page.getByLabel(""E-Mail Address"")",R1_USER_FACING,,No,none
+playground.spec.js,18,"page.getByLabel(""Password"")",R1_USER_FACING,,No,none
+playground.spec.js,24,"page.getByPlaceholder(""Search For Products"").first()",F4_POSITIONAL_API,,Yes,F4
+playground.spec.js,30,"page.getByText(""Upto 50% Off on Fully Automatic Top Load Washing Machine"", {exact: true})",B1_TEXT,,No,B1
+playground.spec.js,31,"page.getByText(""Top Trending Category"", {exact: true})",B1_TEXT,,No,B1
+playground.spec.js,37,page.getByAltText('iPod Touch').first(),F4_POSITIONAL_API,,Yes,F4
+playground.spec.js,44,page.getByTitle('Palm Treo Pro'),R1_USER_FACING,,No,none
+playground.spec.js,50,page.getByTestId('direction'),R2_TEST_ID,,No,none
+playground.spec.js,57,page.locator('#input-email'),R3_STABLE_ATTR,,No,none
+playground.spec.js,58,"page.locator('input[name=""password""]')",R3_STABLE_ATTR,,No,none
+playground.spec.js,59,"page.locator('input[type=""submit""]')",R3_STABLE_ATTR,,No,none
+playground.spec.js,61,page.locator('#account-login .alert.alert-danger'),F7_STYLE_CLASS,,Yes,F7
+playground.spec.js,67,"page.hover('//a[@role=""button""]//span[@class=""title""][normalize-space()=""My account""]')",B1_TEXT,,No,B1
+playground.spec.js,70,page.click('xpath=/html/body/div[1]/div[9]/div[1]/div[2]/div/div[2]/div[2]/div[10]/div/div[4]/div/div[2]/button'),F1_XPATH_ABS,F2_CSS_XPATH_CHAIN,Yes,F1;F2
+playground.spec.js,71,"page.click('//div[@id=""entry_216842""]//button[@title=""Add to Cart""][normalize-space()=""Add to Cart""]')",B1_TEXT,,No,B1
+playground.spec.js,77,"page.getByPlaceholder(""Search For Products"").first()",F4_POSITIONAL_API,,Yes,F4
+playground.spec.js,78,"page.getByPlaceholder(""Search For Products"").first()",F4_POSITIONAL_API,,Yes,F4
+playground.spec.js,79,"page.getByRole(""button"", { name: ""SEARCH"" })",R1_USER_FACING,,No,none
+playground.spec.js,80,"page.locator("".product-thumb"").nth(2)",F4_POSITIONAL_API,,Yes,F4
+playground.spec.js,81,"page.getByRole(""button"", { name: ""BUY NOW"" })",R1_USER_FACING,,No,none
+playground.spec.js,88,page.locator('div#entry_216826 UL LI'),R3_STABLE_ATTR,,No,none
+playground.spec.js,89,page.locator('div#entry_216826 UL LI'),R3_STABLE_ATTR,,No,none
+fullscreenControl.test.js,24,page.click('xpath=/html/body/mapml-viewer[1] >> css= div > div.leaflet-control-container > div.leaflet-top.leaflet-left > div.leaflet-control-fullscreen.leaflet-bar.leaflet-control > a'),F1_XPATH_ABS,F2_CSS_XPATH_CHAIN,Yes,F1;F2;F7
+fullscreenControl.test.js,32,page.click('xpath=/html/body/mapml-viewer[1] >> css= div > div.leaflet-control-container > div.leaflet-top.leaflet-left > div.leaflet-control-fullscreen.leaflet-bar.leaflet-control > a'),F1_XPATH_ABS,F2_CSS_XPATH_CHAIN,Yes,F1;F2;F7
+fullscreenControl.test.js,37,page.click('xpath=/html/body/mapml-viewer[2] >> css= div > div.leaflet-control-container > div.leaflet-top.leaflet-left > div.leaflet-control-fullscreen.leaflet-bar.leaflet-control > a'),F1_XPATH_ABS,F2_CSS_XPATH_CHAIN,Yes,F1;F2;F7
+fullscreenControl.test.js,44,page.click('xpath=/html/body/mapml-viewer[1] >> css= div > div.leaflet-control-container > div.leaflet-top.leaflet-left > div.leaflet-control-fullscreen.leaflet-bar.leaflet-control > a'),F1_XPATH_ABS,F2_CSS_XPATH_CHAIN,Yes,F1;F2;F7
+fullscreenControl.test.js,85,page.click('xpath=/html/body/map[1]/div >> css= div > div.leaflet-control-container > div.leaflet-top.leaflet-left > div.leaflet-control-fullscreen.leaflet-bar.leaflet-control > a'),F1_XPATH_ABS,F2_CSS_XPATH_CHAIN,Yes,F1;F2;F7
+fullscreenControl.test.js,93,page.click('xpath=/html/body/map[1]/div >> css= div > div.leaflet-control-container > div.leaflet-top.leaflet-left > div.leaflet-control-fullscreen.leaflet-bar.leaflet-control > a'),F1_XPATH_ABS,F2_CSS_XPATH_CHAIN,Yes,F1;F2;F7
+fullscreenControl.test.js,98,page.click('xpath=/html/body/map[2]/div >> css= div > div.leaflet-control-container > div.leaflet-top.leaflet-left > div.leaflet-control-fullscreen.leaflet-bar.leaflet-control > a'),F1_XPATH_ABS,F2_CSS_XPATH_CHAIN,Yes,F1;F2;F7
+fullscreenControl.test.js,105,page.click('xpath=/html/body/map[1]/div >> css= div > div.leaflet-control-container > div.leaflet-top.leaflet-left > div.leaflet-control-fullscreen.leaflet-bar.leaflet-control > a'),F1_XPATH_ABS,F2_CSS_XPATH_CHAIN,Yes,F1;F2;F7
+fullscreenControl.test.js,59,page.click('body > #map1'),F2_CSS_XPATH_CHAIN,,Yes,F2
+fullscreenControl.test.js,120,page.click('body > #map1'),F2_CSS_XPATH_CHAIN,,Yes,F2
+audit-dashboard.spec.js,35,"page.locator('nav a:has-text(""Enterprise"")')",B1_TEXT,,No,B1
+audit-dashboard.spec.js,49,"page.locator('nav a:has-text(""Enterprise"")')",B1_TEXT,,No,B1
+audit-dashboard.spec.js,56,"page.locator('h3:has-text(""Audit Log"")')",B1_TEXT,,No,B1
+audit-dashboard.spec.js,65,"page.locator('h3:has-text(""Audit Log"")')",B1_TEXT,,No,B1
+audit-dashboard.spec.js,69,"page.locator('h1:has-text(""Audit Log"")')",B1_TEXT,,No,B1
+audit-dashboard.spec.js,70,page.locator('text=Filters'),B1_TEXT,,No,B1
+audit-dashboard.spec.js,71,"page.locator('button:has-text(""Apply"")')",B1_TEXT,,No,B1
+audit-dashboard.spec.js,72,"page.locator('button:has-text(""Reset"")')",B1_TEXT,,No,B1
+audit-dashboard.spec.js,94,"page.locator('button:has-text(""Apply"")')",B1_TEXT,,No,B1
+audit-dashboard.spec.js,111,page.locator('text=Details JSON'),B1_TEXT,,No,B1
+audit-dashboard.spec.js,112,page.locator('text=Hash chain'),B1_TEXT,,No,B1
+audit-dashboard.spec.js,132,"page.locator('button:has-text(""Apply"")')",B1_TEXT,,No,B1
+audit-dashboard.spec.js,151,"page.locator('button:has-text(""Last 7d"")')",B1_TEXT,,No,B1
+audit-dashboard.spec.js,166,page.locator('text=/^Custom$/'),B1_TEXT,,No,B1
+audit-dashboard.spec.js,173,"page.locator('button:has-text(""All time"")')",B1_TEXT,,No,B1
+audit-dashboard.spec.js,199,page.locator('text=/^Custom$/'),B1_TEXT,,No,B1
+audit-dashboard.spec.js,59,"auditCard.locator('xpath=ancestor::*[contains(@class,""block"")][1]')",F7_STYLE_CLASS,,Yes,F7
+audit-dashboard.spec.js,60,card.locator('text=Available').first(),F4_POSITIONAL_API,B1_TEXT,Yes,F4;B1
+audit-dashboard.spec.js,76,page.locator('table').first(),F4_POSITIONAL_API,F8_UNDERSPECIFIED,Yes,F4;F8
+audit-dashboard.spec.js,81,page.locator('text=No audit entries match these filters.'),B1_TEXT,,No,B1
+audit-dashboard.spec.js,98,page.locator('text=No audit entries match these filters.'),B1_TEXT,,No,B1
+audit-dashboard.spec.js,175,page.locator('text=No audit entries match these filters.'),B1_TEXT,,No,B1
+audit-dashboard.spec.js,93,"page.locator('input[placeholder*=""2026-""]').first()",F4_POSITIONAL_API,,Yes,F4
+audit-dashboard.spec.js,105,page.locator('tbody tr').first(),F4_POSITIONAL_API,,Yes,F4
+audit-dashboard.spec.js,123,"page.locator('label:has-text(""Event type"") + select')",F3_POSITIONAL_SEL,B1_TEXT,Yes,F3;B1
+audit-dashboard.spec.js,194,"page.locator('label:has-text(""Event type"") + select')",F3_POSITIONAL_SEL,B1_TEXT,Yes,F3;B1
+audit-dashboard.spec.js,126,eventTypeSelect.locator('option'),R3_STABLE_ATTR,,No,none
+audit-dashboard.spec.js,130,eventTypeSelect.locator('option').nth(1),F4_POSITIONAL_API,,Yes,F4
+audit-dashboard.spec.js,138,page.locator('text=/Showing|No (audit )?entries/').first(),F4_POSITIONAL_API,B1_TEXT,Yes,F4;B1
+audit-dashboard.spec.js,159,"page.locator('div:has(> div:text-is(""TIME WINDOW"")), div:has(> div:has-text(""Time window""))').first()",F4_POSITIONAL_API,F8_UNDERSPECIFIED,Yes,F4;F8;F2;B1
+audit-dashboard.spec.js,182,firstRow.locator('td:nth-child(2) button').first(),F4_POSITIONAL_API,F3_POSITIONAL_SEL,Yes,F4;F3
+auth.spec.js,33,"page.getByPlaceholder(""Joséphine"")",R1_USER_FACING,,No,none
+auth.spec.js,34,"page.getByPlaceholder(""Durand"")",R1_USER_FACING,,No,none
+auth.spec.js,35,"page.getByPlaceholder(""nom@example.com"")",R1_USER_FACING,,No,none
+auth.spec.js,36,"page.getByPlaceholder(""ACME Inc."")",R1_USER_FACING,,No,none
+auth.spec.js,61,"page.getByPlaceholder(""nom@example.com"")",R1_USER_FACING,,No,none
+auth.spec.js,38,"page.getByRole(""checkbox"", { name: /^J’accepte de recevoir/ })",R1_USER_FACING,,No,none
+auth.spec.js,41,"page.getByRole(""button"", { name: /^Mettre à jour/ })",R1_USER_FACING,,No,none
+auth.spec.js,45,"page.getByRole(""button"", { name: ""Déconnexion"" })",R1_USER_FACING,,No,none
+auth.spec.js,49,"page.getByRole(""link"", { name: ""Mon compte"" })",R1_USER_FACING,,No,none
+auth.spec.js,55,"page.getByRole(""button"", { name: ""Connexion"", exact: true })",R1_USER_FACING,,No,none
+auth.spec.js,79,"page.getByRole(""heading"", { name: ""Mon compte"" })",R1_USER_FACING,,No,none
+auth.spec.js,85,"page.getByRole(""heading"", { name: ""Mon compte"" })",R1_USER_FACING,,No,none
+auth.spec.js,89,"page.getByRole(""link"", { name: ""Mon compte"" })",R1_USER_FACING,,No,none
+auth.spec.js,91,"page.getByRole(""button"", { name: ""Jetons d’API"" })",R1_USER_FACING,,No,none
+auth.spec.js,95,"page.getByRole(""button"", { name: ""Créer un jeton d’API"" })",R1_USER_FACING,,No,none
+auth.spec.js,98,"page.getByRole(""heading"", { name: ""Un nouveau jeton d’API a été créé"" })",R1_USER_FACING,,No,none
+auth.spec.js,105,"page.getByRole(""button"", { name: ""Retour à la liste des jetons"" })",R1_USER_FACING,,No,none
+auth.spec.js,127,"page.getByRole(""button"", { name: ""Jetons d’API"" })",R1_USER_FACING,,No,none
+auth.spec.js,133,"page.getByRole(""button"", { name: ""Supprimer ce jeton"" })",R1_USER_FACING,,No,none
+auth.spec.js,136,"page.getByRole(""heading"", { name: ""Supprimer et invalider ce jeton d’API"" })",R1_USER_FACING,,No,none
+auth.spec.js,141,"page.getByRole(""button"", { name: ""Supprimer et invalider"" })",R1_USER_FACING,,No,none
+auth.spec.js,169,"page.getByRole(""button"", { name: ""Déconnexion"" })",R1_USER_FACING,,No,none
+auth.spec.js,182,"page.getByRole(""heading"", { name: /Admin.*Composants/ })",R1_USER_FACING,,No,none
+auth.spec.js,187,"page.getByRole(""button"", { name: ""Déconnexion"" })",R1_USER_FACING,,No,none
+auth.spec.js,53,"page.getByTestId(""auth-link"")",R2_TEST_ID,,No,none
+auth.spec.js,57,"page.getByTestId(""auth-magic-link-form"")",R2_TEST_ID,,No,none
+auth.spec.js,58,"page.getByTestId(""auth-signup-form"")",R2_TEST_ID,,No,none
+auth.spec.js,60,"page.getByTestId(""auth-magic-link-submit"")",R2_TEST_ID,,No,none
+auth.spec.js,62,"page.getByTestId(""auth-magic-link-submit"")",R2_TEST_ID,,No,none
+auth.spec.js,65,"page.getByTestId(""auth-magic-link-submit"")",R2_TEST_ID,,No,none
+auth.spec.js,77,"page.getByTestId(""auth-login-confirm"")",R2_TEST_ID,,No,none
+auth.spec.js,101,"page.getByTestId(""auth-api-token"")",R2_TEST_ID,,No,none
+auth.spec.js,107,"page.getByTestId(""auth-api-tokens-table"")",R2_TEST_ID,,No,none
+auth.spec.js,191,"page.getByTestId(""food-callout-button"")",R2_TEST_ID,,No,none
+auth.spec.js,194,"page.getByTestId(""impact-selector"")",R2_TEST_ID,,No,none
+auth.spec.js,200,"page.getByTestId(""food-callout-button"")",R2_TEST_ID,,No,none
+auth.spec.js,202,"page.getByTestId(""impact-selector"")",R2_TEST_ID,,No,none
+auth.spec.js,68,"page.getByText(""Email de connexion envoyé"")",B1_TEXT,,No,B1
+auth.spec.js,93,"page.getByText(""Aucun jeton d’API actif"")",B1_TEXT,,No,B1
+auth.spec.js,139,"page.getByText(""Dernière utilisation"")",B1_TEXT,,No,B1
+auth.spec.js,145,"page.getByText(""Aucun jeton d’API actif"")",B1_TEXT,,No,B1
+auth.spec.js,109,"apiTokensTable.locator(""tbody tr"")",R2_TEST_ID,,No,none
+auth.spec.js,111,"apiTokensTable.locator(""tbody tr td:nth-child(2)"")",F3_POSITIONAL_SEL,,Yes,F3
+auth.spec.js,129,"apiTokensTable.locator(""tbody tr td:nth-child(2)"")",F3_POSITIONAL_SEL,,Yes,F3
+auth.spec.js,164,"page.getByLabel(""Menu principal"").getByRole(""link"", { name: ""Admin"" })",R1_USER_FACING,,No,none
+auth.spec.js,177,"page.getByLabel(""Menu principal"").getByRole(""link"", { name: ""Admin"" })",R1_USER_FACING,,No,none
+auth.spec.js,180,"page.getByLabel(""Menu principal"").getByRole(""link"", { name: ""Admin"" })",R1_USER_FACING,,No,none
+auth.spec.js,205,"page.getByTestId(""impact-selector"").locator(""option"")",R2_TEST_ID,,No,none
+network.spec.js,280,document.querySelector('.wizard-select'),F8_UNDERSPECIFIED,,Yes,F8
+network.spec.js,296,document.querySelector('.wizard-select'),F8_UNDERSPECIFIED,,Yes,F8
+network.spec.js,639,document.querySelector('.wizard-select'),F8_UNDERSPECIFIED,,Yes,F8

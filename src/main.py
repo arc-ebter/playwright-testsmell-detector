@@ -7,6 +7,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from scanner import TestSmellScanner
 from reporter import format_console, format_csv
 from detectors.sleepy_test import SleepyTestDetector
+from detectors.fragile_locator import FragileLocatorDetector
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description="Detect test smells in Playwright JavaScript test files.")
@@ -20,7 +21,7 @@ def build_parser() -> argparse.ArgumentParser:
     return parser
 
 def run_scan(args: argparse.Namespace) -> None:
-    detectors = [SleepyTestDetector()]
+    detectors = [SleepyTestDetector(), FragileLocatorDetector()]
     scanner = TestSmellScanner(detectors)
     report = scanner.scan_path(args.path)
 
@@ -34,6 +35,14 @@ def run_scan(args: argparse.Namespace) -> None:
         print(f"Report written to {args.output}")
     else:
         print(output_text)
+        
+        # Decision 7: files a detector could not read are reported, never hidden.
+    for detector in detectors:
+        skipped = getattr(detector, "skipped_files", [])
+        if skipped:
+            print(f"{detector.get_smell_type()}: {len(skipped)} file(s) skipped (see warnings above)",
+                  file=sys.stderr)
+
 
 def main() -> None:
     parser = build_parser()

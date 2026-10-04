@@ -8,8 +8,8 @@ from models import DetectionResult
 
 SLEEPY_PATTERNS = {
     "waitForTimeout": r"page\.waitForTimeout\(",
-    "pause": r"page\.pause\(\)",
-    "sleep": r"\bsleep\(\s*\d+\s*\)",
+    "pause": r"page\.pause\(",
+    "sleep": r"\bsleep\(\s*\d[\d_]*\s*\)",   # \d[\d_]* also accepts numeric separators: sleep(1_000)
 }
 
 def strip_comments(code: str) -> str:

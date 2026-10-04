@@ -1,38 +1,32 @@
 """Validate detector output against a ground truth CSV.
 
 Computes Precision, Recall and F1 by comparing detections against
-manually labelled ground truth, matching on the composite key
-(normalized_path, line, smell_type).
+manually labelled ground truth.
+
+  python validate.py <corpus> <csv>                           Sleepy Test (default)
+  python validate.py <corpus> <csv> --smell fragile_locator   Fragile Locator, stage (b)
+  python validate.py <corpus> <csv> --extraction              Fragile Locator, stage (a)
+
+Detections are matched on the composite key (normalized_path, line, smell_type).
+Stage (a) checks that every locator is found, so it matches on (normalized_path, line).
 """
 
 import sys
 import csv
 import argparse
 from pathlib import Path
-from typing import Set, Tuple
+from typing import Dict, Tuple
 
 sys.path.insert(0, str(Path(__file__).resolve().parent / "src"))
 
 from scanner import TestSmellScanner
 from detectors.sleepy_test import SleepyTestDetector
 
-# A finding is identified by (path, line, smell_type).
-Key = Tuple[str, int, str]
+SMELLS = ["sleepy_test", "fragile_locator"]
 
+# A finding is identified by (path, line, smell_type); in stage (a) by (path, line).
+Key = Tuple
 
-def normalize_path(file_path: str, root: Path) -> str:
-    """Reduce a path to a posix-style path relative to the scan root.
-
-    Both the tool's output and the ground truth CSV pass through this,
-    so Windows backslashes and absolute prefixes cannot cause spurious
-    mismatches.
-    """
-    resolved = Path(file_path).resolve()
-    try:
-        relative = resolved.relative_to(root.resolve())
-    except ValueError:
-        relative = resolved
-    return relative.as_posix().lower()
 
 def normalize_key_path(file_path: str) -> str:
     """Reduce any path to its bare filename, lowercased.
@@ -44,14 +38,14 @@ def normalize_key_path(file_path: str) -> str:
     return Path(file_path).name.lower()
 
 
-def load_ground_truth(csv_path: Path, root: Path) -> Set[Key]:
-    """Read the labelled ground truth into a set of composite keys."""
-    expected: Set[Key] = set()
+def load_ground_truth(csv_path: Path, extraction: bool) -> Dict[Key, dict]:
+    """Read the labelled ground truth into {composite key: row}."""
+    expected: Dict[Key, dict] = {}
 
     with csv_path.open(encoding="utf-8-sig", newline="") as handle:
         reader = csv.DictReader(handle)
 
-        required = {"file", "line", "smell_type"}
+        required = {"file", "line"} if extraction else {"file", "line", "smell_type"}
         missing = required - set(reader.fieldnames or [])
         if missing:
             sys.exit(f"Ground truth is missing column(s): {', '.join(sorted(missing))}")
@@ -65,28 +59,52 @@ def load_ground_truth(csv_path: Path, root: Path) -> Set[Key]:
             except (TypeError, ValueError):
                 sys.exit(f"Row {row_number}: line '{row.get('line')}' is not an integer.")
 
-            key = (
-                normalize_key_path(row["file"].strip()),
-                line,
-                row["smell_type"].strip(),
-            )
+            key = (normalize_key_path(row["file"].strip()), line)
+            if not extraction:
+                key += (row["smell_type"].strip(),)
             if key in expected:
                 print(f"Warning: duplicate ground truth row {row_number}: {key}")
-            expected.add(key)
+            expected[key] = row
 
     return expected
 
 
+def make_detector(smell: str):
+    """Create the detector to validate.
 
-def collect_detections(root: Path) -> Set[Key]:
-    """Run the detectors over the corpus and return their findings as keys."""
-    scanner = TestSmellScanner([SleepyTestDetector()])
-    report = scanner.scan_path(str(root))
+    Fragile Locator is imported only when asked for, so validating Sleepy Test
+    still works on a machine without esprima installed.
+    """
+    if smell == "fragile_locator":
+        from detectors.fragile_locator import FragileLocatorDetector
+        return FragileLocatorDetector()
+    return SleepyTestDetector()
+
+
+def collect_detections(root: Path, smell: str) -> Dict[Key, str]:
+    """Run one detector over the corpus: {key: pattern_type}."""
+    detector = make_detector(smell)
+    report = TestSmellScanner([detector]).scan_path(str(root))
+
+    skipped = getattr(detector, "skipped_files", [])
+    if skipped:
+        print(f"Warning: {len(skipped)} file(s) could not be read and were skipped.")
 
     return {
-        (normalize_key_path(result.file), result.line, result.smell_type)
+        (normalize_key_path(result.file), result.line, result.smell_type): result.pattern_type
         for result in report.results
     }
+
+
+def collect_locators(root: Path) -> Dict[Key, str]:
+    """Stage (a): every locator the extractor finds, robust ones included."""
+    from locator_extractor import extract_path
+    occurrences, _ = extract_path(str(root))
+    return {
+        (normalize_key_path(o.file), o.line): " ".join(o.expression.split())
+        for o in occurrences
+    }
+
 
 def compute_metrics(tp: int, fp: int, fn: int) -> dict:
     """Precision, recall and F1, defined as 0.0 where the denominator is 0."""
@@ -99,12 +117,25 @@ def compute_metrics(tp: int, fp: int, fn: int) -> dict:
     )
     return {"precision": precision, "recall": recall, "f1": f1}
 
+
 def print_keys(title: str, keys: set) -> None:
     if not keys:
         return
     print(f"\n{title} ({len(keys)}):")
-    for path, line, smell_type in sorted(keys):
-        print(f"  {path}:{line}  [{smell_type}]")
+    for key in sorted(keys):
+        smell = f"  [{key[2]}]" if len(key) > 2 else ""
+        print(f"  {key[0]}:{key[1]}{smell}")
+
+
+def print_category_accuracy(matched: set, expected: Dict[Key, dict], detected: Dict[Key, str]) -> None:
+    """For matched findings, does the detector name the same category as the ground truth?"""
+    if not matched or "category" not in next(iter(expected.values())):
+        return
+    wrong = sorted(k for k in matched if expected[k]["category"].strip() != detected[k])
+    correct = len(matched) - len(wrong)
+    print(f"\n  Category correct: {correct} of {len(matched)} ({correct / len(matched):.3f})")
+    for key in wrong:
+        print(f"    {key[0]}:{key[1]}  detected {detected[key]}, ground truth {expected[key]['category'].strip()}")
 
 
 def main() -> None:
@@ -113,6 +144,10 @@ def main() -> None:
     )
     parser.add_argument("root", help="Directory of labelled test files to scan.")
     parser.add_argument("ground_truth", help="Path to the ground truth CSV.")
+    parser.add_argument("--smell", choices=SMELLS, default="sleepy_test",
+                        help="Detector to validate (default: sleepy_test).")
+    parser.add_argument("--extraction", action="store_true",
+                        help="Stage (a): check that every catalogued locator is found.")
     args = parser.parse_args()
 
     root = Path(args.root)
@@ -123,18 +158,23 @@ def main() -> None:
     if not csv_path.is_file():
         sys.exit(f"Ground truth file not found: {csv_path}")
 
-    expected = load_ground_truth(csv_path, root)
-    detected = collect_detections(root)
+    expected = load_ground_truth(csv_path, args.extraction)
+    detected = collect_locators(root) if args.extraction else collect_detections(root, args.smell)
 
-    true_positives = detected & expected
-    false_positives = detected - expected
-    false_negatives = expected - detected
+    true_positives = set(detected) & set(expected)
+    false_positives = set(detected) - set(expected)
+    false_negatives = set(expected) - set(detected)
 
     metrics = compute_metrics(
         len(true_positives), len(false_positives), len(false_negatives)
     )
 
-    print("Validation Report")
+    if args.extraction:
+        print("Validation Report: locator extraction, stage (a)")
+    elif args.smell == "fragile_locator":
+        print("Validation Report: fragile_locator, stage (b)")
+    else:
+        print("Validation Report")
     print(f"  Ground truth entries: {len(expected)}")
     print(f"  Detections:           {len(detected)}")
     print(f"  True positives  (TP): {len(true_positives)}")
@@ -144,6 +184,9 @@ def main() -> None:
     print(f"  Precision: {metrics['precision']:.3f}")
     print(f"  Recall:    {metrics['recall']:.3f}")
     print(f"  F1:        {metrics['f1']:.3f}")
+
+    if not args.extraction:
+        print_category_accuracy(true_positives, expected, detected)
 
     print_keys("False positives (detected, not in ground truth)", false_positives)
     print_keys("False negatives (in ground truth, not detected)", false_negatives)

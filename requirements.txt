@@ -5,3 +5,4 @@
 # colorama: makes terminal output colored (e.g. red [HIGH] markers) and
 # ensures the colors work correctly on Windows PowerShell.
 colorama==0.4.6
+esprima==4.0.1
