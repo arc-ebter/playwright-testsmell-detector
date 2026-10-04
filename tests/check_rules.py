@@ -103,6 +103,70 @@ await panel.first().click();
     # 2, 12: descendant search from a named anchor (decision 12); 3, 11: structure fixed by HTML
     # (decision 10); 6: ancestor search (decision 17); 9: a sibling step is F3, not F2;
     # 14: judged by panel's selector
+
+    "F6": ("""\
+await page.locator('#ember102').click();
+await page.fill('#react-select-3-input', 'x');
+await page.locator('#react-select-4-option-0').click();
+await page.locator('#keypad-41').click();
+await page.locator('#entry_216826').fill('x');
+await page.locator('[id^="react-select-"]').click();
+await page.locator('//input[@id="ember55"]').fill('x');
+await page.locator('#store-18').click();
+await page.locator('id=ember7').click();
+await page.locator('#loginBtn').click();
+await page.locator('#mui-123').fill('x');
+await page.locator('#headlessui-menu-button-3').click();
+await page.locator('[id=":r1:"]').click();
+await page.locator('#ui-id-5').click();
+await page.locator('#ext-gen123').click();
+await page.locator('#ui-panel').click();
+""", {1, 2, 3, 7, 9, 11, 12, 13, 14, 15}),
+    # 4, 5, 8: numbers in hand-written or data IDs; 6: a prefix test leaves the number out; 10: plain ID;
+    # 11-15: MUI, Headless UI, React useId, jQuery UI, Ext JS (from documentation); 16: plain ID
+
+    "F7": ("""\
+await page.locator('.btn-primary').click();
+await page.locator('.agent-action-bar .btn').filter({ hasText: 'Edit' }).click();
+await page.click('button[class="btn btn-lg text-white mt-5"]');
+await page.locator('[data-icon="search"][style="color: rgb(54, 54, 54);"]').click();
+await page.getByRole('link', { name: '.settings_svg__a{fill:none;stroke:currentColor}' }).click();
+await page.locator('.warning-banner').click();
+await page.locator('.buy-btn').click();
+await page.locator('.sc-block-modal').click();
+await page.locator('.page-flex-wrap').click();
+await page.locator("//div[contains(@class,'rounded-lg')]").click();
+await page.locator('.text-red-400').click();
+await page.locator('.cart-item').click();
+const lines = page.locator('p.opacity-60');
+await lines.first().click();
+""", {1, 2, 3, 4, 5, 10, 11, 13, 14}),
+    # 6, 7, 8: a style-ish word inside a semantic name; 9: layout structure belongs to F2;
+    # 12: semantic class; 14: judged by lines' selector
+
+    "F8": ("""\
+await page.getByRole('combobox').selectOption('a');
+await page.getByRole('button', { name: 'Save' }).click();
+await page.locator('select').selectOption('x');
+await page.locator('#keypad-41 > ul > button > span').click();
+await page.locator('p[dir="rtl"]').first().textContent();
+const items = page.locator('button');
+const n = await items.count();
+await page.locator('div').filter({ hasText: /^Log Out$/ }).click();
+await page.locator('.MuiButtonBase-root').first().click();
+await page.waitForSelector('input, button');
+await page.evaluate(() => document.querySelector('.wizard-select'));
+await page.locator('main').click();
+await page.locator('#stats tbody tr').first().click();
+const options = page.getByRole('option');
+await options.last().click();
+await page.locator('div:has(> div:text-is("TIME"))').first().click();
+await page.locator('button:has-text("Save")').click();
+await page.locator('zero-md').click();
+""", {1, 3, 5, 9, 10, 11, 14, 15, 16}),
+    # 2: named role; 4: pinned by structure (6a); 6: used as a collection (decision 11);
+    # 8, 17: narrowed by text (decision 16); 12: unique element; 13: rows are a collection;
+    # 18: custom element (6b')
 }
 
 
@@ -127,9 +191,9 @@ await page.getByRole('option').first().click();
 CLASSIFY_EXPECTED = {
     1: ("F3_POSITIONAL_SEL", "high", ["F3", "F2", "F5"]),   # position beats hierarchy and presentation
     2: ("F2_CSS_XPATH_CHAIN", "medium", ["F2", "F5"]),      # hierarchy beats presentation
-    3: None,                                                 # F6 (dynamic ID) is not implemented
+    3: ("F6_DYNAMIC_ID", "medium", ["F6"]),
     4: None,                                                 # robust (R1)
-    5: ("F4_POSITIONAL_API", "high", ["F4"]),                # F8 is not implemented
+    5: ("F4_POSITIONAL_API", "high", ["F4", "F8"]),          # decision 2: F4 with F8
 }
 
 

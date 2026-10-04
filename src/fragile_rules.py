@@ -1,9 +1,7 @@
-"""Rules that detect the mechanisms of a Fragile Locator.
+"""Rules that detect the mechanisms of a Fragile Locator (F1 - F8).
 
-Implemented scope: F1, F2, F3, F4, F5. The definition describes eight
-mechanisms (F1 - F8); F6 (dynamic ID), F7 (presentational class) and
-F8 (under-specified locator) are described in the thesis but not implemented.
-The full eight-rule version is kept under the git tag fragile-locator-f1-f8.
+REFERENCE VERSION with all eight rules. The implemented scope of the thesis
+is F1-F5 (git tag fragile-locator-f1-f5); this version is kept for future work.
 
 Every rule is a plain function  detect_fN(row) -> Optional[str]:
 it returns a short description of the evidence when the mechanism is
@@ -235,10 +233,11 @@ def is_positioned(step: Step) -> bool:
     return bool(step.indexes) or any(pseudo.name in POSITIONAL_PSEUDOS for pseudo in step.pseudos)
 
 
-def structural_step(steps: List[Step], nested: bool = False) -> Optional[str]:
+def structural_step(steps: List[Step], nested: bool = False, include_nested: bool = True) -> Optional[str]:
     """Find one structural step (decision 19: one is enough).
 
     nested=True is for the argument of :has(...), where a leading '>' is written structure.
+    include_nested=False looks only at the main path (used by F8).
     """
     for i, step in enumerate(steps):
         name = element_name(step)
@@ -261,7 +260,7 @@ def structural_step(steps: List[Step], nested: bool = False) -> Optional[str]:
             return f"step through an unnamed {name}"
 
         # The same inside :has(...), :is(...), :not(...)
-        for pseudo in step.pseudos:
+        for pseudo in (step.pseudos if include_nested else []):
             if pseudo.name in NESTED_SELECTOR_PSEUDOS and pseudo.argument:
                 inner = parse_css(pseudo.argument)
                 found = structural_step(inner, nested=True) if inner else None
@@ -326,6 +325,261 @@ def detect_f5(row: LocatorOccurrence) -> Optional[str]:
 
 
 # ---------------------------------------------------------------------------
+# F6: dynamic ID
+# ---------------------------------------------------------------------------
+
+# IDs that a framework numbers in render order: adding a component earlier
+# on the page shifts the number. Data IDs (#store-18, #entry_216826) are not here.
+# Ember and react-select occur in the development corpus; the others come from
+# the frameworks' documentation and were added before the evaluation set was collected.
+DYNAMIC_ID_PATTERNS = {
+    "Ember": re.compile(r"^ember\d+$"),                                   # ember102
+    "react-select": re.compile(r"^react-select-\d+(?:-.*)?$"),             # react-select-3-input
+    "MUI": re.compile(r"^mui-\d+$"),                                       # mui-123
+    "Headless UI": re.compile(r"^headlessui-[\w-]+-(?:\d+|:[rR]\w*:)$"),  # headlessui-menu-button-3
+    "React useId": re.compile(r"^[:\u00ab][rR][0-9a-zA-Z]*[:\u00bb]$"),   # :r1:  (React 19: «r1»)
+    "jQuery UI": re.compile(r"^ui-id-\d+$"),                               # ui-id-5
+    "Ext JS": re.compile(r"^ext-(?:gen|comp|element)-?\d+$"),              # ext-gen123
+}
+
+
+def dynamic_id(value: str) -> Optional[str]:
+    """Name of the framework whose generated-ID pattern this value matches, or None."""
+    for framework, pattern in DYNAMIC_ID_PATTERNS.items():
+        if pattern.match(value):
+            return framework
+    return None
+
+
+def detect_f6(row: LocatorOccurrence) -> Optional[str]:
+    """An exact ID that a framework generates in render order.
+
+    Only exact tests count (#x, [id="x"], @id='x', id=x): a partial test such as
+    [id^="react-select-"] deliberately leaves the number out.
+    """
+    for part in selector_parts(row):
+        for step in part.steps:
+            for condition in step.conditions:
+                if condition.name == "id" and condition.op == "=":
+                    framework = dynamic_id(condition.value)
+                    if framework:
+                        return f"dynamic ID #{condition.value} ({framework})"
+    return None
+
+
+# ---------------------------------------------------------------------------
+# F7: presentational class or style
+# ---------------------------------------------------------------------------
+
+# Words that describe how an element looks. A class name containing one of them
+# couples the test to styling (decision 13 extends this to accessible names).
+# Layout-structure words (flex, row, grid, wrap) and state words (open, selected)
+# are deliberately absent: structure belongs to F2, state is not appearance.
+STYLE_WORDS = {
+    # colour
+    "white", "black", "red", "blue", "green", "gray", "grey", "yellow", "orange",
+    "purple", "pink", "color", "colour", "accent", "dark", "light",
+    # visual variant
+    "primary", "secondary", "danger", "muted", "outline", "outlined",
+    # size
+    "lg", "sm", "xs", "xl",
+    # shape, spacing and typography
+    "rounded", "border", "margin", "padding", "space", "spacing", "shadow", "opacity",
+    "height", "width", "font", "bold", "italic", "underline", "uppercase",
+    # alignment and position
+    "align", "center", "left", "right", "top", "bottom", "justify", "fixed", "sticky",
+    # visibility and screen size
+    "hide", "hidden", "desktop", "mobile", "tablet", "fluid",
+}
+# Presentational only as a whole class: "block" in sc-block-modal means blocking a user.
+STYLE_CLASSES = {
+    "block",
+    "form-group",     # Bootstrap: only adds a bottom margin
+}
+STYLE_CLASS_PATTERNS = {
+    "Bootstrap button": re.compile(r"^btn(-.+)?$"),                 # btn, btn-primary, btn-lg
+    "spacing utility": re.compile(r"(^|-)[mp][trblxy]?-\d+$"),     # mt-5, ml-3
+    "style switch": re.compile(r"^no-"),                            # no-border, no-dropdown-arrow
+    "MUI styling hook": re.compile(r"^Mui[A-Z][A-Za-z]*-[a-z]+$"),  # MuiButtonBase-root
+}
+# CSS declarations inside an accessible name: '.a{fill:none;stroke:...}' (decision 13)
+CSS_DECLARATION = re.compile(r"\{\s*[\w-]+\s*:[^}]*\}")
+
+
+def class_words(token: str) -> List[str]:
+    """Split a class name into lower-case words: 'accent-color-two' -> accent, color, two."""
+    spaced = re.sub(r"([a-z0-9])([A-Z])", r"\1 \2", token)       # scrollElement -> scroll Element
+    return [word.lower() for word in re.split(r"[-_\s]+", spaced) if word]
+
+
+def presentational_class(token: str) -> Optional[str]:
+    """Why a class name is presentational, or None."""
+    if token in STYLE_CLASSES:
+        return "style class"
+    for name, pattern in STYLE_CLASS_PATTERNS.items():
+        if pattern.search(token):
+            return name
+    for word in class_words(token):
+        if word in STYLE_WORDS:
+            return f"style word '{word}'"
+    return None
+
+
+def detect_f7(row: LocatorOccurrence) -> Optional[str]:
+    """The locator depends on how the element looks.
+
+    A presentational class (.btn-primary, .text-red-400, .mt-5), an inline style
+    attribute ([style="color: ..."]), or CSS text used as an accessible name.
+    Generated classes are left to F5.
+    """
+    for part in selector_parts(row):
+        for step in part.steps:
+            for condition in step.conditions:
+                if condition.name == "style":
+                    return f"style attribute [style{condition.op}\"{condition.value}\"]"
+            for token in step.class_tokens():
+                if generated_class(token):
+                    continue
+                reason = presentational_class(token)
+                if reason:
+                    return f"presentational class .{token} ({reason})"
+    for step in row.steps:
+        if step.method.startswith("getBy"):
+            for text in (step.selector or "", step.options.get("name", "")):
+                if CSS_DECLARATION.search(text):
+                    return "CSS text used as an accessible name (decision 13)"
+    return None
+
+
+# ---------------------------------------------------------------------------
+# F8: under-specified locator
+# ---------------------------------------------------------------------------
+
+# Calls that want every match: such a locator is a collection, not ambiguous (decision 11).
+COLLECTION_CALLS = {"count", "all", "allTextContents", "allInnerTexts", "evaluateAll"}
+# Elements that exist once on a page, so a bare tag is enough.
+UNIQUE_TAGS = {"html", "head", "body", "title", "main"}
+# Attributes that say nothing about which element is meant.
+WEAK_ATTRIBUTES = {"dir", "lang"}
+# Library classes put on every instance of a component.
+BROAD_CLASS_PATTERNS = {
+    "MUI root class": re.compile(r"^Mui[A-Z][A-Za-z]*-root$"),        # MuiButtonBase-root
+    "highlight.js token": re.compile(r"^hljs(?:-[a-z-]+)?$"),          # hljs-string
+}
+# Text tests that narrow a locator to one element (decision 16).
+TEXT_PSEUDOS = {"has-text", "text", "text-is", "text-matches"}
+
+
+def pins_target(parts: List[SelectorPart]) -> bool:
+    """Does the main path pin the target by structure or position (6a)?
+
+    Such selectors are judged by F1-F3; they do not match too much, their path breaks.
+    Structure inside :has(...) describes content, not the path, so it is not counted.
+    """
+    for part in parts:
+        if part.engine == "nth" or part.absolute or part.result_index:
+            return True
+        for step in part.steps:
+            if step.relation in SIBLING_RELATIONS:
+                return True
+            if any(pseudo.name in POSITIONAL_PSEUDOS for pseudo in step.pseudos):
+                return True
+            if step.indexes and step.relation not in REVERSE_RELATIONS:
+                return True
+        if structural_step(part.steps, include_nested=False):
+            return True
+    return False
+
+
+def weak_target(step: Step) -> Optional[str]:
+    """Why the element a selector ends on does not identify one element (6b), or None."""
+    name = element_name(step)
+    if step.text_tests or any(pseudo.name in TEXT_PSEUDOS for pseudo in step.pseudos):
+        return None                                               # narrowed by text (decision 16)
+    conditions = [c for c in step.conditions if c.name != "name()"]
+
+    if not conditions:
+        if step.pseudos and all(p.name == "has" for p in step.pseudos) and name in GENERIC_TAGS:
+            return f"{name}:has(...) also matches every wrapper above it"
+        if step.pseudos:
+            return None
+        if (name and name not in UNIQUE_TAGS and name not in INTRINSIC_TAGS
+                and "-" not in name and name not in ("*", "..", ".")):
+            return f"bare tag <{name}>"                           # 6b': not html, main, zero-md, tr, ...
+        return None
+    if step.pseudos:
+        return None
+    if all(c.name in WEAK_ATTRIBUTES for c in conditions):
+        return "only a non-identifying attribute ([" + conditions[0].name + "])"
+    classes = [c.value for c in conditions if c.name == "class"]
+    if classes and len(classes) == len(conditions):
+        for label, pattern in BROAD_CLASS_PATTERNS.items():
+            if all(pattern.match(token) for token in classes):
+                return f"broad library class .{classes[0]} ({label})"
+    return None
+
+
+def ambiguous(steps: List[LocatorStep]) -> Optional[str]:
+    """Is the locator built by these steps under-specified? Judged at its last selector."""
+    for i in range(len(steps) - 1, -1, -1):
+        step = steps[i]
+        if any(later.method == "filter" and later.options for later in steps[i + 1:]):
+            return None                                           # .filter({ hasText }) (decision 16)
+        if step.method == "getByRole":
+            return None if "name" in step.options else f"getByRole('{step.selector}') without a name"
+        if step.method.startswith("getBy"):
+            return None
+        if step.method not in SELECTOR_ARGUMENT_METHODS:
+            continue                                              # first(), last(), nth(), and(), or()
+        if "hasText" in step.options or "has" in step.options:
+            return None                                           # locator(sel, { hasText }) (decision 16)
+        selector = parse_step(step)
+        if selector is None:
+            return None
+        if step.method == "querySelector":
+            has_id = any(c.name == "id" for part in selector.parts for s in part.steps for c in s.conditions)
+            if not has_id:
+                return "document.querySelector silently takes the first match (decision 18)"
+        if pins_target(selector.parts):
+            return None
+        for part in selector.parts:
+            if part.engine not in ("css", "xpath"):
+                continue
+            for j, target in enumerate(part.steps):
+                is_last = j + 1 == len(part.steps) or part.steps[j + 1].first_in_chain
+                reason = weak_target(target) if is_last else None
+                if reason:
+                    return reason                                 # any weak alternative is enough
+        return None
+    return None
+
+
+def used_as_collection(row: LocatorOccurrence) -> bool:
+    """rows.count(), options.allInnerTexts(): the test wants every match (decision 11)."""
+    return any(call in COLLECTION_CALLS for call in [row.terminal_call, *row.var_usages] if call)
+
+
+def detect_f8(row: LocatorOccurrence) -> Optional[str]:
+    """The locator does not identify one element; it works only while one match exists.
+
+    Checked in this order:
+      1. a literal position on an ambiguous base is F8 (decision 2, 6c);
+      2. a collection is not F8 (decision 11);
+      3. otherwise the row's selector (or its variable's, carry-over) is judged.
+    """
+    chain = row.inherited_steps + row.steps
+    offset = len(row.inherited_steps)
+    for position, step in enumerate(row.steps, start=offset):
+        if is_literal_position(step):
+            reason = ambiguous(chain[:position])
+            if reason:
+                return f"{reason}, narrowed only by position"
+    if used_as_collection(row):
+        return None
+    return ambiguous(row.steps if writes_selector(row) else row.inherited_steps)
+
+
+# ---------------------------------------------------------------------------
 # Running the rules
 # ---------------------------------------------------------------------------
 
@@ -334,7 +588,10 @@ RULES: Dict[str, Callable[[LocatorOccurrence], Optional[str]]] = {
     "F3": detect_f3,
     "F1": detect_f1,
     "F5": detect_f5,
+    "F6": detect_f6,
+    "F7": detect_f7,
     "F2": detect_f2,
+    "F8": detect_f8,
 }
 
 
@@ -352,19 +609,19 @@ def find_mechanisms(row: LocatorOccurrence) -> Dict[str, str]:
 # Classification: dominant category and severity
 # ---------------------------------------------------------------------------
 
-# Frozen precedence (decision 3), restricted to the implemented rules:
-# position (F1, F3, F4), then hierarchy (F2), then presentation (F5).
-PRECEDENCE = ["F1", "F3", "F4", "F2", "F5"]
+# Frozen precedence (decision 3): position, ambiguity, hierarchy, presentation, identity.
+PRECEDENCE = ["F1", "F3", "F4", "F8", "F2", "F7", "F5", "F6"]
 
 # The catalogue's own category names, written into DetectionResult.pattern_type (decision 10).
 CATEGORY_NAMES = {
     "F1": "F1_XPATH_ABS", "F2": "F2_CSS_XPATH_CHAIN", "F3": "F3_POSITIONAL_SEL",
-    "F4": "F4_POSITIONAL_API", "F5": "F5_GENERATED_CLASS",
+    "F4": "F4_POSITIONAL_API", "F5": "F5_GENERATED_CLASS", "F6": "F6_DYNAMIC_ID",
+    "F7": "F7_STYLE_CLASS", "F8": "F8_UNDERSPECIFIED",
 }
 
 # Silent failures (the test may act on the wrong element and still pass) are high;
 # loud failures (element not found) are medium (decision 4).
-SILENT_FAILURES = {"F1", "F3", "F4"}
+SILENT_FAILURES = {"F1", "F3", "F4", "F8"}
 
 
 @dataclass
@@ -382,15 +639,12 @@ class Classification:
 
 
 def dominant_mechanism(codes) -> Optional[str]:
-    """The first of these mechanism codes in precedence order; None if none is in scope.
-
-    Also used to derive the in-scope ground truth from the catalogue's mechanisms.
-    """
+    """The first of these mechanism codes in precedence order; None if none is in scope."""
     return next((code for code in PRECEDENCE if code in codes), None)
 
 
 def classify(row: LocatorOccurrence) -> Optional[Classification]:
-    """Run all rules on a row. None if the locator is not fragile (no mechanism in scope)."""
+    """Run all rules on a row. None if the locator is not fragile (no F mechanism)."""
     found = find_mechanisms(row)
     dominant = dominant_mechanism(found)
     if dominant is None:
