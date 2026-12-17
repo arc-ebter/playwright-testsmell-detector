@@ -26,3 +26,7 @@ note/
 report.txt
 report.csv
 __pycache__/
+
+# Ad-hoc scan reports
+report_*.csv
+ma_all_corpora.csv

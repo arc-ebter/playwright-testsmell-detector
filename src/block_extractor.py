@@ -6,11 +6,16 @@ judge whether a test is smelly; Missing Assertion, Long Test and Redundant
 Print use the body ranges it returns.
 
 What counts as a test declaration (labelling rules, definition v1.2):
-  * test(title, fn) and test.only/skip/fixme/fail/slow(title, fn),
+  * test(title, fn) and test.only/skip/fixme/fail(title, fn), test.fail.only(title, fn),
     also inside loops; an options object may sit before or after fn
   * NOT: test.describe(...), test.describe.skip(...), test.step(...),
-    test.use(...), hooks, and conditional skips such as
-    test.skip(true, 'reason') or test.skip(({ browserName }) => ..., 'reason')
+    test.use(...), test.slow(...) (it has no (title, fn) form), hooks, and
+    conditional skips such as test.skip(true, 'reason') or
+    test.skip(({ browserName }) => ..., 'reason')
+
+Detectors read a body only through body_range() / body_tokens(), never by
+slicing body_start/body_end by hand: a block body { ... } and an expression
+body (x => expr) store their ranges differently.
 """
 
 import sys
@@ -27,7 +32,7 @@ from locator_extractor import find_closing, split_arguments, unquote
 # ---------------------------------------------------------------------------
 
 TEST_NAME = "test"     # also when imported from a custom fixtures file
-TEST_MODIFIERS = {"only", "skip", "fixme", "fail", "slow"}
+TEST_CHAINS = {"", "only", "skip", "fixme", "fail", "fail.only"}   # what may follow 'test.'
 SKIP_MODIFIERS = {"skip", "fixme"}
 HOOK_NAMES = {"beforeEach", "afterEach", "beforeAll", "afterAll"}
 
@@ -45,8 +50,8 @@ class TestBlock:
     title: str           # string value, or the source text (template, variable)
     kind: str            # 'test', 'test.only', 'test.skip', 'test.fixme', ...
     skipped: bool        # True only for its own test.skip / test.fixme
-    body_start: int      # token index of the body's '{'
-    body_end: int        # token index of the matching '}'
+    body_start: int      # token index of the body's '{', or of an expression body's first token
+    body_end: int        # token index of the matching '}', or of an expression body's last token
     end_line: int        # line of the body's last token
 
 
@@ -131,6 +136,23 @@ def read_title(tokens: List[Token], code: str, first: int, last: int) -> str:
 # Public functions
 # ---------------------------------------------------------------------------
 
+def body_range(tokens: List[Token], block) -> Tuple[int, int]:
+    """Half-open token range (start, end) of the code inside a test or hook body.
+
+    Block body  async () => { a; b }   -> the tokens between '{' and '}'
+    Expression  async () => foo(x)     -> every token of foo(x)
+    """
+    if tokens[block.body_start].value == "{":
+        return block.body_start + 1, block.body_end
+    return block.body_start, block.body_end + 1
+
+
+def body_tokens(tokens: List[Token], block) -> List[Token]:
+    """The tokens inside a test or hook body (empty list for an empty block)."""
+    start, end = body_range(tokens, block)
+    return tokens[start:end]
+
+
 def extract_code(code: str, file_path: str = "<memory>") -> Tuple[List[Token], List[TestBlock], List[HookBlock]]:
     """Return the tokens, test blocks and hook blocks of JavaScript source text."""
     tokens = tokenize(code)
@@ -145,7 +167,7 @@ def extract_code(code: str, file_path: str = "<memory>") -> Tuple[List[Token], L
         close_index = find_closing(tokens, open_index)
         args = split_arguments(tokens, open_index + 1, close_index)
 
-        is_test = names == [] or (len(names) == 1 and names[0] in TEST_MODIFIERS)
+        is_test = ".".join(names) in TEST_CHAINS
         is_hook = len(names) == 1 and names[0] in HOOK_NAMES
 
         if is_test and len(args) >= 2:

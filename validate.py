@@ -5,50 +5,68 @@ manually labelled ground truth.
 
   python validate.py <corpus> <csv>                           Sleepy Test (default)
   python validate.py <corpus> <csv> --smell fragile_locator   Fragile Locator, stage (b)
+  python validate.py <corpus> <csv> --smell missing_assertion Missing Assertion, stage (b)
   python validate.py <corpus> <csv> --extraction              Fragile Locator, stage (a)
   python validate.py <corpus> <csv> --blocks                  Test blocks, stage (a)
 
 Detections are matched on the composite key (normalized_path, line, smell_type).
 Stage (a) checks that every locator or test is found, so it matches on
 (normalized_path, line); --blocks also compares title, kind and skipped.
+
+Known limitation: two detections on the same line (e.g. two test declarations
+or two locators written on one line) share one key, so only one of them is
+compared. The script warns when this happens; adding the column to the key
+is the planned fix.
 """
 
 import sys
 import csv
 import argparse
 from pathlib import Path
-from typing import Dict, Tuple
+from typing import Dict, Iterable, Tuple
 
 sys.path.insert(0, str(Path(__file__).resolve().parent / "src"))
 
 from scanner import TestSmellScanner
 from detectors.sleepy_test import SleepyTestDetector
 
-SMELLS = ["sleepy_test", "fragile_locator"]
+SMELLS = ["sleepy_test", "fragile_locator", "missing_assertion"]
 
 # A finding is identified by (path, line, smell_type); in stage (a) by (path, line).
 Key = Tuple
+
+# Columns the ground truth CSV must have in each mode.
+REQUIRED_COLUMNS = {
+    "smell": {"file", "line", "smell_type"},
+    "extraction": {"file", "line"},
+    "blocks": {"file", "line", "title", "kind", "skipped"},
+}
 
 
 def normalize_key_path(file_path: str) -> str:
     """Reduce any path to its bare filename, lowercased.
 
     Corpus files are flat, so the filename alone identifies the file,
-    independent of absolute vs. relative form, slash direction, or the
-    working directory. This avoids filesystem resolution entirely.
+    independent of absolute vs. relative form or the working directory.
+    This avoids filesystem resolution entirely. Path.name splits on the
+    separators of the running system: '/' everywhere, '\\' only on Windows.
+    Paths in the CSVs and the scanner's own paths therefore match on each
+    system, but a Windows path read on Linux would not be split.
     """
     return Path(file_path).name.lower()
 
 
-def load_ground_truth(csv_path: Path, extraction: bool) -> Dict[Key, dict]:
-    """Read the labelled ground truth into {composite key: row}."""
+def load_ground_truth(csv_path: Path, mode: str) -> Dict[Key, dict]:
+    """Read the labelled ground truth into {composite key: row}.
+
+    mode is 'smell' (stage b), 'extraction' or 'blocks' (stage a).
+    """
     expected: Dict[Key, dict] = {}
 
     with csv_path.open(encoding="utf-8-sig", newline="") as handle:
         reader = csv.DictReader(handle)
 
-        required = {"file", "line"} if extraction else {"file", "line", "smell_type"}
-        missing = required - set(reader.fieldnames or [])
+        missing = REQUIRED_COLUMNS[mode] - set(reader.fieldnames or [])
         if missing:
             sys.exit(f"Ground truth is missing column(s): {', '.join(sorted(missing))}")
 
@@ -62,7 +80,7 @@ def load_ground_truth(csv_path: Path, extraction: bool) -> Dict[Key, dict]:
                 sys.exit(f"Row {row_number}: line '{row.get('line')}' is not an integer.")
 
             key = (normalize_key_path(row["file"].strip()), line)
-            if not extraction:
+            if mode == "smell":
                 key += (row["smell_type"].strip(),)
             if key in expected:
                 print(f"Warning: duplicate ground truth row {row_number}: {key}")
@@ -71,15 +89,38 @@ def load_ground_truth(csv_path: Path, extraction: bool) -> Dict[Key, dict]:
     return expected
 
 
+def keyed(pairs: Iterable[Tuple[Key, object]]) -> Dict[Key, object]:
+    """Build {key: value} from detections, warning when two share a key.
+
+    A shared key means two detections on the same line; only the last one
+    is kept, so the other is not compared (see the module docstring).
+    """
+    result: Dict[Key, object] = {}
+    shared = set()
+    for key, value in pairs:
+        if key in result:
+            shared.add(key)
+        result[key] = value
+    if shared:
+        print(f"Warning: {len(shared)} key(s) hold more than one detection on the same line; "
+              "only one per key is compared:")
+        for key in sorted(shared):
+            print(f"  {key[0]}:{key[1]}")
+    return result
+
+
 def make_detector(smell: str):
     """Create the detector to validate.
 
-    Fragile Locator is imported only when asked for, so validating Sleepy Test
+    Fragile Locator and Missing Assertion are imported only when asked for, so validating Sleepy Test
     still works on a machine without esprima installed.
     """
     if smell == "fragile_locator":
         from detectors.fragile_locator import FragileLocatorDetector
         return FragileLocatorDetector()
+    if smell == "missing_assertion":
+        from detectors.missing_assertion import MissingAssertionDetector
+        return MissingAssertionDetector()
     return SleepyTestDetector()
 
 
@@ -92,30 +133,30 @@ def collect_detections(root: Path, smell: str) -> Dict[Key, str]:
     if skipped:
         print(f"Warning: {len(skipped)} file(s) could not be read and were skipped.")
 
-    return {
-        (normalize_key_path(result.file), result.line, result.smell_type): result.pattern_type
+    return keyed(
+        ((normalize_key_path(result.file), result.line, result.smell_type), result.pattern_type)
         for result in report.results
-    }
+    )
 
 
 def collect_locators(root: Path) -> Dict[Key, str]:
     """Stage (a): every locator the extractor finds, robust ones included."""
     from locator_extractor import extract_path
     occurrences, _ = extract_path(str(root))
-    return {
-        (normalize_key_path(o.file), o.line): " ".join(o.expression.split())
+    return keyed(
+        ((normalize_key_path(o.file), o.line), " ".join(o.expression.split()))
         for o in occurrences
-    }
+    )
 
 
 def collect_test_blocks(root: Path) -> Dict[Key, Tuple[str, str, str]]:
     """Stage (a) for test blocks: {key: (title, kind, skipped)}, skipped as Yes/No."""
     from block_extractor import extract_path
     tests, _ = extract_path(str(root))
-    return {
-        (normalize_key_path(t.file), t.line): (t.title, t.kind, "Yes" if t.skipped else "No")
+    return keyed(
+        ((normalize_key_path(t.file), t.line), (t.title, t.kind, "Yes" if t.skipped else "No"))
         for t in tests
-    }
+    )
 
 
 def print_field_mismatches(matched: set, expected: Dict[Key, dict], detected: Dict[Key, tuple]) -> None:
@@ -181,7 +222,7 @@ def main() -> None:
     stage_a.add_argument("--blocks", action="store_true",
                          help="Stage (a): check that every catalogued test is found.")
     args = parser.parse_args()
-    stage_a_mode = args.extraction or args.blocks
+    mode = "blocks" if args.blocks else "extraction" if args.extraction else "smell"
 
     root = Path(args.root)
     csv_path = Path(args.ground_truth)
@@ -191,7 +232,7 @@ def main() -> None:
     if not csv_path.is_file():
         sys.exit(f"Ground truth file not found: {csv_path}")
 
-    expected = load_ground_truth(csv_path, stage_a_mode)
+    expected = load_ground_truth(csv_path, mode)
     if args.blocks:
         detected = collect_test_blocks(root)
     elif args.extraction:
@@ -211,8 +252,8 @@ def main() -> None:
         print("Validation Report: test block extraction, stage (a)")
     elif args.extraction:
         print("Validation Report: locator extraction, stage (a)")
-    elif args.smell == "fragile_locator":
-        print("Validation Report: fragile_locator, stage (b)")
+    elif args.smell in ("fragile_locator", "missing_assertion"):
+        print(f"Validation Report: {args.smell}, stage (b)")
     else:
         print("Validation Report")
     print(f"  Ground truth entries: {len(expected)}")

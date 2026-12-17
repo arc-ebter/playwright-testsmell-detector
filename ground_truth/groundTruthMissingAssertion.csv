@@ -1,0 +1,15 @@
+file,line,smell_type,category
+06-visual-layout.spec.js,81,missing_assertion,MA2_WEAK_CHECK
+06-visual-layout.spec.js,98,missing_assertion,MA2_WEAK_CHECK
+features.spec.js,59,missing_assertion,MA1_NO_CHECK
+features.spec.js,75,missing_assertion,MA1_NO_CHECK
+features.spec.js,196,missing_assertion,MA1_NO_CHECK
+home.spec.js,4,missing_assertion,MA3_HIDDEN_CHECK
+kanban-livesync.spec.js,55,missing_assertion,MA1_NO_CHECK
+notes-collections.spec.js,172,missing_assertion,MA3_HIDDEN_CHECK
+queue.spec.js,218,missing_assertion,MA2_WEAK_CHECK
+screenshots.spec.js,93,missing_assertion,MA2_WEAK_CHECK
+screenshots.spec.js,112,missing_assertion,MA2_WEAK_CHECK
+u-compare.spec.js,134,missing_assertion,MA2_WEAK_CHECK
+u-compare.spec.js,153,missing_assertion,MA1_NO_CHECK
+wpt-browser.spec.js,79,missing_assertion,MA1_NO_CHECK
