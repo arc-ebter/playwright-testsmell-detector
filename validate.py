@@ -6,9 +6,11 @@ manually labelled ground truth.
   python validate.py <corpus> <csv>                           Sleepy Test (default)
   python validate.py <corpus> <csv> --smell fragile_locator   Fragile Locator, stage (b)
   python validate.py <corpus> <csv> --extraction              Fragile Locator, stage (a)
+  python validate.py <corpus> <csv> --blocks                  Test blocks, stage (a)
 
 Detections are matched on the composite key (normalized_path, line, smell_type).
-Stage (a) checks that every locator is found, so it matches on (normalized_path, line).
+Stage (a) checks that every locator or test is found, so it matches on
+(normalized_path, line); --blocks also compares title, kind and skipped.
 """
 
 import sys
@@ -106,6 +108,33 @@ def collect_locators(root: Path) -> Dict[Key, str]:
     }
 
 
+def collect_test_blocks(root: Path) -> Dict[Key, Tuple[str, str, str]]:
+    """Stage (a) for test blocks: {key: (title, kind, skipped)}, skipped as Yes/No."""
+    from block_extractor import extract_path
+    tests, _ = extract_path(str(root))
+    return {
+        (normalize_key_path(t.file), t.line): (t.title, t.kind, "Yes" if t.skipped else "No")
+        for t in tests
+    }
+
+
+def print_field_mismatches(matched: set, expected: Dict[Key, dict], detected: Dict[Key, tuple]) -> None:
+    """For matched tests, do title, kind and skipped agree with the ground truth?"""
+    if not matched:
+        return
+    wrong = []
+    for key in sorted(matched):
+        row = expected[key]
+        truth = (row["title"].strip(), row["kind"].strip(), row["skipped"].strip())
+        found = tuple(value.strip() for value in detected[key])
+        if truth != found:
+            wrong.append((key, truth, found))
+    correct = len(matched) - len(wrong)
+    print(f"\n  Fields correct (title, kind, skipped): {correct} of {len(matched)}")
+    for key, truth, found in wrong:
+        print(f"    {key[0]}:{key[1]}  detected {found}, ground truth {truth}")
+
+
 def compute_metrics(tp: int, fp: int, fn: int) -> dict:
     """Precision, recall and F1, defined as 0.0 where the denominator is 0."""
     precision = tp / (tp + fp) if (tp + fp) else 0.0
@@ -146,9 +175,13 @@ def main() -> None:
     parser.add_argument("ground_truth", help="Path to the ground truth CSV.")
     parser.add_argument("--smell", choices=SMELLS, default="sleepy_test",
                         help="Detector to validate (default: sleepy_test).")
-    parser.add_argument("--extraction", action="store_true",
-                        help="Stage (a): check that every catalogued locator is found.")
+    stage_a = parser.add_mutually_exclusive_group()
+    stage_a.add_argument("--extraction", action="store_true",
+                         help="Stage (a): check that every catalogued locator is found.")
+    stage_a.add_argument("--blocks", action="store_true",
+                         help="Stage (a): check that every catalogued test is found.")
     args = parser.parse_args()
+    stage_a_mode = args.extraction or args.blocks
 
     root = Path(args.root)
     csv_path = Path(args.ground_truth)
@@ -158,8 +191,13 @@ def main() -> None:
     if not csv_path.is_file():
         sys.exit(f"Ground truth file not found: {csv_path}")
 
-    expected = load_ground_truth(csv_path, args.extraction)
-    detected = collect_locators(root) if args.extraction else collect_detections(root, args.smell)
+    expected = load_ground_truth(csv_path, stage_a_mode)
+    if args.blocks:
+        detected = collect_test_blocks(root)
+    elif args.extraction:
+        detected = collect_locators(root)
+    else:
+        detected = collect_detections(root, args.smell)
 
     true_positives = set(detected) & set(expected)
     false_positives = set(detected) - set(expected)
@@ -169,7 +207,9 @@ def main() -> None:
         len(true_positives), len(false_positives), len(false_negatives)
     )
 
-    if args.extraction:
+    if args.blocks:
+        print("Validation Report: test block extraction, stage (a)")
+    elif args.extraction:
         print("Validation Report: locator extraction, stage (a)")
     elif args.smell == "fragile_locator":
         print("Validation Report: fragile_locator, stage (b)")
@@ -185,7 +225,9 @@ def main() -> None:
     print(f"  Recall:    {metrics['recall']:.3f}")
     print(f"  F1:        {metrics['f1']:.3f}")
 
-    if not args.extraction:
+    if args.blocks:
+        print_field_mismatches(true_positives, expected, detected)
+    elif not args.extraction:
         print_category_accuracy(true_positives, expected, detected)
 
     print_keys("False positives (detected, not in ground truth)", false_positives)
