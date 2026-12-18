@@ -4,9 +4,9 @@ file,line,smell_type,category
 features.spec.js,59,missing_assertion,MA1_NO_CHECK
 features.spec.js,75,missing_assertion,MA1_NO_CHECK
 features.spec.js,196,missing_assertion,MA1_NO_CHECK
-home.spec.js,4,missing_assertion,MA3_HIDDEN_CHECK
+home.spec.js,4,missing_assertion,MA2_WEAK_CHECK
 kanban-livesync.spec.js,55,missing_assertion,MA1_NO_CHECK
-notes-collections.spec.js,172,missing_assertion,MA3_HIDDEN_CHECK
+notes-collections.spec.js,172,missing_assertion,MA1_NO_CHECK
 queue.spec.js,218,missing_assertion,MA2_WEAK_CHECK
 screenshots.spec.js,93,missing_assertion,MA2_WEAK_CHECK
 screenshots.spec.js,112,missing_assertion,MA2_WEAK_CHECK

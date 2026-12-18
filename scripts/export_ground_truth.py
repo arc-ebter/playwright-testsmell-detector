@@ -12,7 +12,7 @@ validate.py reads, and can be regenerated at any time (decision 10).
     contains an implemented mechanism; its category is the first of them in
     precedence order. This is derived, never relabelled.
 
-  --smell missing_assertion, catalogue v3 (sheet 'tests'):
+  --smell missing_assertion, catalogue v4 (sheet 'tests'):
     groundTruthTestBlocks.csv         every test declaration (stage a). Shared by all
                                       smells that label tests: rows of the files in this
                                       catalogue are replaced, rows of other files are kept.
@@ -47,13 +47,12 @@ from openpyxl import load_workbook
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
 
-# Allowed values in the Missing Assertion catalogue (definition v1.3).
+# Allowed values in the Missing Assertion catalogue (definition v2).
 TEST_KINDS = {"test", "test.only", "test.skip", "test.fixme", "test.fail", "test.fail.only"}
 YES_NO = {"Yes", "No"}
 MA_PATTERNS = {
     "MA1_NO_CHECK": {"actions_only", "empty_body"},
     "MA2_WEAK_CHECK": {"wait", "screenshot", "expect_no_matcher"},
-    "MA3_HIDDEN_CHECK": {"external_call"},
 }
 EVIDENCE_CODES = {"E1_EXPECT", "E2_SAME_FILE_HELPER", "E3_NAMED_HELPER", "E4_OTHER_ASSERTION"}
 TEST_BLOCK_COLUMNS = ["file", "line", "title", "kind", "skipped", "end_line"]

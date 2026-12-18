@@ -9,22 +9,20 @@ from typing import List, Tuple
 
 import esprima
 
-from assertion_rules import classify_test, read_file_facts
+from assertion_rules import CATEGORY, classify_test
 from block_extractor import extract_file
 from detectors.base import BaseDetector
 from models import DetectionResult
 
 
-# Severity follows certainty: MA1 is certain, MA3 may have its assertion in another file.
-SEVERITY = {"MA1_NO_CHECK": "high", "MA2_WEAK_CHECK": "medium", "MA3_HIDDEN_CHECK": "low"}
+SEVERITY = {"MA1_NO_CHECK": "high", "MA2_WEAK_CHECK": "medium"}
 
+# An assertion may exist in another file, so the report says "visible in this file".
 MESSAGES = {
-    "actions_only": "no assertion; only actions",
-    "empty_body": "no assertion; the test body is empty",
-    "wait": "no assertion; only a wait ({detail}) could fail the test",
-    "screenshot": "no assertion; a screenshot is saved but never compared",
-    "expect_no_matcher": "expect(...) has no matcher",
-    "external_call": "no assertion in this file; {detail}() is defined in another file and may assert",
+    "actions_only": "only actions",
+    "empty_body": "the test body is empty",
+    "wait": "only a wait, which does not state the expected result",
+    "screenshot": "a screenshot is saved but never compared",
 }
 
 
@@ -47,22 +45,21 @@ class MissingAssertionDetector(BaseDetector):
             print(f"Warning: missing_assertion skipped {file_path}: {reason}", file=sys.stderr)
             return []
 
-        facts = read_file_facts(tokens)                  # once per file
         results: List[DetectionResult] = []
         for test in tests:
-            verdict = classify_test(tokens, test, facts)
-            if verdict.evidence:
+            pattern = classify_test(tokens, test)
+            if pattern is None:
                 continue                                 # the test has an assertion
-            message = MESSAGES[verdict.pattern].format(detail=verdict.detail)
+            category = CATEGORY[pattern]
             results.append(
                 DetectionResult(
                     file=file_path,
                     line=test.line,
                     smell_type=self.get_smell_type(),
-                    severity=SEVERITY[verdict.category],
-                    message=f"{verdict.category} ({verdict.pattern}): {message}",
+                    severity=SEVERITY[category],
+                    message=f"{category} ({pattern}): no assertion visible in this file; {MESSAGES[pattern]}",
                     code_snippet=f"{test.kind}('{test.title}')",
-                    pattern_type=verdict.category,
+                    pattern_type=category,
                 )
             )
         return results
