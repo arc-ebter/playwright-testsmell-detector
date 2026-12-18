@@ -25,6 +25,11 @@ validate.py reads, and can be regenerated at any time (decision 10).
                                       (stage b). Counts are empty for short tests, which
                                       were not counted by hand (raw length < 15).
 
+  --smell redundant_print, catalogue v1 (sheet 'prints'):
+    groundTruthRedundantPrint.csv     the console calls with an RP label (stage b). Calls with
+                                      an N label are not written: reporting one of them
+                                      shows up as a false positive.
+
 Before writing anything the catalogue is checked. Every problem is listed and
 the export stops; values are never corrected silently.
 
@@ -57,6 +62,11 @@ TEST_BLOCK_COLUMNS = ["file", "line", "title", "kind", "skipped", "end_line"]
 HOOK_NAMES = {"beforeEach", "afterEach", "beforeAll", "afterAll"}
 COUNT_COLUMNS = ["code_lines", "browser_lines", "steps"]
 MIN_COUNTED_LENGTH = 15      # tests with a smaller raw length were not counted by hand
+
+# Redundant Print catalogue (definition v1, section 3).
+PRINT_METHODS = {"log", "info", "debug", "warn", "error", "table", "dir", "trace"}
+PRINT_LABELS = {"RP1_TEST_PRINT", "RP2_HOOK_PRINT", "RP3_CATCH_PRINT",
+                "N1_LISTENER", "N2_BROWSER", "N3_CI_COMMAND", "N4_OUTSIDE"}
 
 
 # ---------------------------------------------------------------------------
@@ -348,11 +358,54 @@ def export_long_test(workbook, out: Path, catalogue: str) -> None:
 
 
 # ---------------------------------------------------------------------------
+# Redundant Print (catalogue v1)
+# ---------------------------------------------------------------------------
+
+def read_print_rows(rows: List[dict], problems: List[str]) -> List[list]:
+    """Check the 'prints' sheet; return [file, line, label] of every console call."""
+    print_rows = []
+    for r in rows:
+        name, method, label = text(r["file"]), text(r["method"]), text(r["label"])
+        where = f"{name}:{r['line']}"
+        line = whole_line(r["line"], where, problems)
+        if method not in PRINT_METHODS:
+            problems.append(f"{where}: method {method!r} not in {sorted(PRINT_METHODS)}")
+        if label not in PRINT_LABELS:
+            problems.append(f"{where}: label {label!r} not in {sorted(PRINT_LABELS)}")
+        elif label == "N4_OUTSIDE":
+            if text(r["block_line"]):
+                problems.append(f"{where}: N4_OUTSIDE must not have a block_line")
+        else:
+            block_line = whole_number(r["block_line"], f"{where}: block_line", 1, problems)
+            if line and block_line > line:
+                problems.append(f"{where}: block_line {block_line} is after line {line}")
+        check_not_unsure(r, where, problems)
+        print_rows.append([name, line, label])
+    check_unique([(row[0], row[1]) for row in print_rows], problems)
+    return print_rows
+
+
+def export_redundant_print(workbook, out: Path, catalogue: str) -> None:
+    rows = [r for r in read_sheet(workbook, "prints") if text(r.get("file"))]
+
+    problems: List[str] = []
+    print_rows = read_print_rows(rows, problems)
+    stop_if_problems(problems, catalogue)
+
+    smells = sorted([name, line, "redundant_print", label]
+                    for name, line, label in print_rows if label.startswith("RP"))
+    path = out / "groundTruthRedundantPrint.csv"
+    write_csv(path, ["file", "line", "smell_type", "category"], smells)
+    print(f"{path}: {len(smells)} redundant prints, {len(print_rows) - len(smells)} other console calls left out")
+
+
+# ---------------------------------------------------------------------------
 
 EXPORTERS = {
     "fragile_locator": export_fragile_locator,
     "missing_assertion": export_missing_assertion,
     "long_test": export_long_test,
+    "redundant_print": export_redundant_print,
 }
 
 

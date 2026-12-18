@@ -7,6 +7,7 @@ manually labelled ground truth.
   python validate.py <corpus> <csv> --smell fragile_locator   Fragile Locator, stage (b)
   python validate.py <corpus> <csv> --smell missing_assertion Missing Assertion, stage (b)
   python validate.py <corpus> <csv> --smell long_test         Long Test, stage (b), see below
+  python validate.py <corpus> <csv> --smell redundant_print   Redundant Print, stage (b)
   python validate.py <corpus> <csv> --extraction              Fragile Locator, stage (a)
   python validate.py <corpus> <csv> --blocks                  Test blocks, stage (a)
   python validate.py <corpus> <csv> --hooks                   Hooks, stage (a)
@@ -43,7 +44,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent / "src"))
 from scanner import TestSmellScanner
 from detectors.sleepy_test import SleepyTestDetector
 
-SMELLS = ["sleepy_test", "fragile_locator", "missing_assertion", "long_test"]
+SMELLS = ["sleepy_test", "fragile_locator", "missing_assertion", "long_test", "redundant_print"]
 
 # A finding is identified by (path, line, smell_type); in stage (a) by (path, line).
 Key = Tuple
@@ -168,6 +169,9 @@ def make_detector(smell: str):
     if smell == "long_test":
         from detectors.long_test import LongTestDetector
         return LongTestDetector()
+    if smell == "redundant_print":
+        from detectors.redundant_print import RedundantPrintDetector
+        return RedundantPrintDetector()
     return SleepyTestDetector()
 
 
@@ -422,7 +426,7 @@ def main() -> None:
 
     if mode in REPORT_TITLES:
         print(REPORT_TITLES[mode])
-    elif args.smell in ("fragile_locator", "missing_assertion"):
+    elif args.smell in ("fragile_locator", "missing_assertion", "redundant_print"):
         print(f"Validation Report: {args.smell}, stage (b)")
     else:
         print("Validation Report")
