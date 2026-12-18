@@ -15,6 +15,7 @@ from reporter import format_console, format_csv
 from detectors.sleepy_test import SleepyTestDetector
 from detectors.fragile_locator import FragileLocatorDetector
 from detectors.missing_assertion import MissingAssertionDetector
+from detectors.long_test import LongTestDetector
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description="Detect test smells in Playwright JavaScript test files.")
@@ -28,7 +29,7 @@ def build_parser() -> argparse.ArgumentParser:
     return parser
 
 def run_scan(args: argparse.Namespace) -> None:
-    detectors = [SleepyTestDetector(), FragileLocatorDetector(), MissingAssertionDetector()]
+    detectors = [SleepyTestDetector(), FragileLocatorDetector(), MissingAssertionDetector(), LongTestDetector()]
     scanner = TestSmellScanner(detectors)
     report = scanner.scan_path(args.path)
 

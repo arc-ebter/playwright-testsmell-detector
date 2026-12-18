@@ -23,7 +23,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import List, Optional, Tuple
 
-from tokenizer import Token, tokenize
+from tokenizer import Token, last_line, tokenize
 from locator_extractor import find_closing, split_arguments, unquote
 
 
@@ -52,7 +52,7 @@ class TestBlock:
     skipped: bool        # True only for its own test.skip / test.fixme
     body_start: int      # token index of the body's '{', or of an expression body's first token
     body_end: int        # token index of the matching '}', or of an expression body's last token
-    end_line: int        # line of the body's last token
+    end_line: int        # line the body's last token ends on
 
 
 @dataclass
@@ -180,7 +180,7 @@ def extract_code(code: str, file_path: str = "<memory>") -> Tuple[List[Token], L
                 kind=".".join([TEST_NAME] + names),
                 skipped=bool(names) and names[0] in SKIP_MODIFIERS,
                 body_start=body[0], body_end=body[1],
-                end_line=tokens[body[1]].line,
+                end_line=last_line(tokens[body[1]]),
             ))
         elif is_hook:
             body = first_function(tokens, args)        # an optional title may come first
@@ -189,7 +189,7 @@ def extract_code(code: str, file_path: str = "<memory>") -> Tuple[List[Token], L
             hooks.append(HookBlock(
                 file=file_path, line=token.line, column=token.column,
                 name=names[0], body_start=body[0], body_end=body[1],
-                end_line=tokens[body[1]].line,
+                end_line=last_line(tokens[body[1]]),
             ))
 
     return tokens, tests, hooks

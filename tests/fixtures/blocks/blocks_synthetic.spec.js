@@ -49,3 +49,8 @@ test.afterEach(async () => {
   console.log('after');
 });
 test.afterAll('named hook', async () => { console.log('end'); });
+
+test('ends in a template', () => `one
+two`);
+test.afterAll(() => `one
+two`);

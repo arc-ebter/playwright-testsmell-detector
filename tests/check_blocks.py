@@ -28,6 +28,7 @@ EXPECTED_TESTS = [
     (43, 43, "test.only",      "only",                   False, "await",  ";"),
     (44, 44, "test.fail",      "fail",                   False, "expect", ";"),
     (45, 45, "test.fail.only", "fail only",              False, "expect", ";"),
+    (53, 54, "test",           "ends in a template",     False, "`one\ntwo`", "`one\ntwo`"),
 ]
 # Not rows: describe.skip (6), conditional skips (25, 33, 34), test.step (37), test.slow (46).
 
@@ -37,6 +38,7 @@ EXPECTED_HOOKS = [
     (7,  9,  "beforeEach", "await",   ";"),
     (48, 50, "afterEach",  "console", ";"),
     (51, 51, "afterAll",   "console", ";"),
+    (55, 56, "afterAll",   "`one\ntwo`", "`one\ntwo`"),
 ]
 
 

@@ -23,6 +23,12 @@ class Token:
     end: int     # character offset just after the last character
 
 
+def last_line(token: Token) -> int:
+    """The line a token ends on. Differs from token.line only for a multi-line
+    template string (or a string continued with a backslash)."""
+    return token.line + token.value.count("\n")
+
+
 # A number written with separators, e.g. 90_000 or 1_000_000.
 # The lookbehind stops matches inside names such as row_1_2.
 NUMERIC_SEPARATOR = re.compile(r"(?<![\w$.])\d+(?:_\d+)+")

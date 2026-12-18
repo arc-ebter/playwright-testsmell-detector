@@ -1,154 +1,208 @@
-file,line,title,kind,skipped
-notes-collections.spec.js,46,add note to collection then remove,test,No
-notes-collections.spec.js,68,rapid double-click on Add fires only one request (double-submit guard),test,No
-notes-collections.spec.js,114,rapid double-click on a collection × fires only one request (double-submit guard),test,No
-notes-collections.spec.js,150,system Notes collection badge has no remove control,test,No
-notes-collections.spec.js,172,"Index for Search modal opens, picks collection, accepts request",test,No
-notes-collections.spec.js,192,removing one of two collections keeps the other,test,No
-notes-collections.spec.js,236,filter narrows the grid to notes in that collection,test,No
-notes-collections.spec.js,261,filtering to a collection with no notes shows the collection-specific empty state + Clear filter,test,No
-notes-collections.spec.js,291,semantic search forwards the active collection filter,test,No
-scenario-switching.spec.js,72,clicking a template immediately shows it as active,test,No
-scenario-switching.spec.js,95,switching template updates sidebar icon,test,No
-scenario-switching.spec.js,114,switching template calls the correct API endpoint,test,No
-scenario-switching.spec.js,133,rapid switching settles on last clicked template,test,No
-scenario-switching.spec.js,159,clicking a custom scenario shows it as active,test,No
-scenario-switching.spec.js,189,custom scenario icon appears in sidebar after selection,test,No
-scenario-switching.spec.js,214,switching from custom back to builtin template works,test,No
-scenario-switching.spec.js,250,builtin template switch rolls back on API failure,test.fixme,Yes
-scenario-switching.spec.js,272,custom scenario switch rolls back on API failure,test.fixme,Yes
-scenario-switching.spec.js,307,only one scenario shows active checkmark at a time,test,No
-scenario-switching.spec.js,325,checkmark moves when switching scenarios,test,No
-scenario-switching.spec.js,362,active scenario persists after menu close and reopen,test,No
-scenario-switching.spec.js,391,stale refetch after builtin switch does NOT revert active scenario,test,No
-scenario-switching.spec.js,420,stale refetch after custom scenario switch does NOT revert,test,No
-scenario-switching.spec.js,451,rapid switch: second switch sticks even when first refetch is slow,test,No
-scenario-switching.spec.js,477,switch settles correctly: sidebar icon matches after stale refetch,test,No
-screenshots.spec.js,10,captures the pages and actions used in the README,test,No
-screenshots.spec.js,93,captures the research workspace,test,No
-screenshots.spec.js,112,captures the banking panel and the transfer dialog,test,No
-queue.spec.js,25,home page lists the nearby queue,test,No
-queue.spec.js,37,user can join and leave a queue,test,No
-queue.spec.js,62,admin sees and serves the queue live,test,No
-queue.spec.js,90,positions update for everyone when someone leaves,test,No
-queue.spec.js,105,admin page rejects a wrong password,test,No
-queue.spec.js,115,user-controlled text is not rendered as HTML,test,No
-queue.spec.js,124,malformed input is rejected without hurting the server,test,No
-queue.spec.js,147,"`location opens the maps app on ${phone}, rounded to ~11m`",test,No
-queue.spec.js,166,admin picks when the queue closes,test,No
-queue.spec.js,183,display mode shows the line without the admin password,test,No
-queue.spec.js,206,the estimated wait is shown in the line and to each user,test,No
-queue.spec.js,218,invalid queue links go back to the home page,test,No
-features.spec.js,23,統計ページが正しく表示される,test,No
-features.spec.js,31,読書進捗バーが表示される,test,No
-features.spec.js,41,円グラフが表示される,test,No
-features.spec.js,50,月別読書グラフが表示される,test,No
-features.spec.js,59,目標設定機能が動作する,test,No
-features.spec.js,75,年度変更で統計が更新される,test,No
-features.spec.js,90,エクスポート機能が動作する,test,No
-features.spec.js,123,ウィッシュリストページが正しく表示される,test,No
-features.spec.js,131,本検索機能が動作する,test,No
-features.spec.js,159,ウィッシュリストに本を追加できる,test,No
-features.spec.js,180,ウィッシュリストタブで追加した本が表示される,test,No
-features.spec.js,196,ウィッシュリストから本を削除できる,test,No
-features.spec.js,218,読書記録に移動機能が動作する,test,No
-features.spec.js,255,推薦パネルが表示される,test,No
-features.spec.js,264,推薦機能が動作する,test,No
-06-visual-layout.spec.js,21,should have consistent visual styling across all modes,test,No
-06-visual-layout.spec.js,55,should maintain proper spacing and alignment,test,No
-06-visual-layout.spec.js,81,should have proper button hover states,test,No
-06-visual-layout.spec.js,98,should show proper focus indicators,test,No
-06-visual-layout.spec.js,118,should validate schedule container positioning,test,No
-06-visual-layout.spec.js,148,should maintain consistent vertical alignment,test,No
-06-visual-layout.spec.js,174,should render icons and emojis correctly,test,No
-06-visual-layout.spec.js,204,should have proper color scheme and contrast,test,No
-06-visual-layout.spec.js,241,should handle text overflow gracefully,test,No
-archive-errors.spec.js,49,`${name} shows why the archive failed and reloads the inbox`,test,No
-archive-errors.spec.js,62,an archive that cannot reach the server says so,test,No
-archive-errors.spec.js,71,a failed undo shows why and reloads the inbox,test,No
-billingNotice.spec.js,33,"shows once to a signed-in account with billing on, and stays gone after Dismiss, also after a reload",test,No
-billingNotice.spec.js,48,"shows to every kind of plan, not only a free one",test,No
-billingNotice.spec.js,54,"is not shown when the server has billing off, so it never announces a plan that is not there",test,No
-billingNotice.spec.js,60,is not shown to someone who is not signed in,test,No
-billingNotice.spec.js,66,"with storage that refuses the write it still hides on Dismiss for the visit, and comes back on the next",test,No
-billingNotice.spec.js,76,"inside the Android app Settings draws no Billing section, so no prices, Subscribe buttons or notice",test,No
-billingNotice.spec.js,85,"has no accessibility violations, with the notice showing",test,No
-caret.spec.js,12,typing mid-line inserts at the caret instead of the end,test,No
-caret.spec.js,26,value-only update preserves the caret in a real browser,test,No
-caret.spec.js,41,value-only update preserves an active selection,test,No
-caret.spec.js,55,update with an explicit selection applies that selection,test,No
-git.spec.js,29,git filter bar is hidden when no git repo,test,No
-git.spec.js,34,no Diff button when no git repo,test,No
-git.spec.js,40,no git dots on file entries,test,No
-git.spec.js,56,git filter bar visible when there are changes,test,No
-git.spec.js,63,git dot appears on modified file,test,No
-git.spec.js,74,git dot appears on directory containing changed files,test,No
-git.spec.js,81,filter toggle shows only changed files,test,No
-git.spec.js,97,filter toggle deactivates on second click,test,No
-git.spec.js,109,git dot appears to the left of the file icon,test,No
-git.spec.js,128,Diff button appears when git is available and file is open,test,No
-git.spec.js,135,diff view shows added lines for modified file,test,No
-git.spec.js,152,diff view shows removed lines for modified file,test,No
-git.spec.js,166,"diff view shows ""no changes"" when content matches HEAD",test,No
-git.spec.js,179,diff view shows untracked file as fully added,test,No
-git.spec.js,195,diff view shows hunk header,test,No
-git.spec.js,213,changed file opens in diff mode when filter is active,test,No
-git.spec.js,226,deleted lines have no syntax highlighting,test,No
-git.spec.js,240,added lines have syntax highlighting for JS files,test,No
-git.spec.js,253,context lines show only new line number,test,No
-git.spec.js,277,search returns only changed files when filter is active,test,No
-home.spec.js,4,home card row leads to project pages and cards,test,No
-home.spec.js,26,home card row scrolls sideways with its previous and next buttons,test,No
-home.spec.js,64,photos load when scrolled into view,test,No
-homepage.spec.js,9,should load successfully,test,No
-homepage.spec.js,17,should display header,test,No
-homepage.spec.js,25,should navigate to commodities page,test,No
-homepage.spec.js,34,should have no automatic accessibility violations,test,No
-kanban-livesync.spec.js,55,A adds a column + card → B sees them; B adds a card with no conflict-reload,test,No
-pv.spec.js,9,should load the preview form,test,No
-pv.spec.js,14,should show theme controls,test,No
-pv.spec.js,23,should toggle dark theme,test,No
-pv.spec.js,35,should toggle light theme,test,No
-pv.spec.js,50,should persist theme preference,test,No
-pv.spec.js,63,should have correct URL examples,test,No
-pv.spec.js,73,should show error display when present,test,No
-pv.spec.js,82,should accept URL input,test,No
-pv.spec.js,91,should have back button hidden on form,test,No
-pv.spec.js,101,should handle GUID-only URLs,test,No
-pv.spec.js,122,should handle full gist.github.com URLs,test,No
-sandbox-fixes.spec.js,18,"a heart shape spawns without an ""Error spawning object""",test,No
-sandbox-fixes.spec.js,32,every shape in the data set can be spawned,test,No
-sandbox-fixes.spec.js,50,three spaced taps spawn three objects and never throw,test,No
-sandbox-fixes.spec.js,72,taps at the screen edges keep the object inside the canvas,test,No
-sandbox-fixes.spec.js,85,a 4-digit number spawned at the bottom stays inside the canvas,test,No
-sandbox-fixes.spec.js,103,shrinking the viewport pulls every object inside the new bounds,test,No
-sandbox-fixes.spec.js,123,"L, 5 and Space each spawn an object; Q spawns at the left of the upper half",test,No
-sandbox-fixes.spec.js,152,a click plus a drag emits no console.log output from the game,test,No
-segmented.spec.js,77,the group and every option keep their accessible names,test,No
-segmented.spec.js,87,arrow keys move the selection natively and skip the disabled option,test,No
-segmented.spec.js,104,the checked value submits with the form,test,No
-segmented.spec.js,114,a disabled option cannot be selected by pointer,test,No
-segmented.spec.js,121,"segments are joined, meet the 44px floor, and keep the radios rendered",test,No
-segmented.spec.js,145,segments run from the inline start in RTL,test,No
-segmented.spec.js,156,the selection is not conveyed by colour alone,test,No
-segmented.spec.js,170,a disabled option takes the disabled state once,test,No
-segmented.spec.js,195,keyboard focus outlines the whole segment,test,No
-segmented.spec.js,203,focus and selection stay visible without author colours,test,No
-segmented.spec.js,221,axe finds no violations in the segmented group,test,No
-segmented.spec.js,235,the classless build has no opt-in,test,No
-stl.spec.js,104,STL export is unaffected by NoData regions,test,No
-stl.spec.js,132,STL export writes nothing when an axis has no octants,test,No
-stl.spec.js,179,exporting STL keeps the page alive and says what it is doing,test,No
-theme.spec.js,79,`defaults to dark with a ${colorScheme} system preference`,test,No
-theme.spec.js,91,`restores saved ${theme} before the application bundle runs`,test,No
-theme.spec.js,99,`keeps ${theme} surfaces readable and responsive`,test,No
-theme.spec.js,122,remembers keyboard-selected themes across dialog navigation and reloads,test,No
-theme.spec.js,157,uses dark mode for an invalid saved preference,test,No
-theme.spec.js,163,still toggles when browser storage is unavailable and reports the persistence failure,test,No
-u-compare.spec.js,79,U01 — Selecting two chats and clicking Compare opens the compare view,test,No
-u-compare.spec.js,93,U02 — Both chat titles are displayed in the compare view header,test,No
-u-compare.spec.js,115,U03 — Both chats' content is rendered in the compare columns,test,No
-u-compare.spec.js,134,U04 — Compare columns are independently scrollable,test,No
-u-compare.spec.js,153,U05 — Compare view can be closed or exited,test,No
-wpt-browser.spec.js,79,skipped,test,No
-wpt-browser.spec.js,84,scriptName,test,No
+file,line,title,kind,skipped,end_line
+06-visual-layout.spec.js,21,should have consistent visual styling across all modes,test,No,53
+06-visual-layout.spec.js,55,should maintain proper spacing and alignment,test,No,79
+06-visual-layout.spec.js,81,should have proper button hover states,test,No,96
+06-visual-layout.spec.js,98,should show proper focus indicators,test,No,116
+06-visual-layout.spec.js,118,should validate schedule container positioning,test,No,146
+06-visual-layout.spec.js,148,should maintain consistent vertical alignment,test,No,172
+06-visual-layout.spec.js,174,should render icons and emojis correctly,test,No,202
+06-visual-layout.spec.js,204,should have proper color scheme and contrast,test,No,239
+06-visual-layout.spec.js,241,should handle text overflow gracefully,test,No,263
+184-gallery-zoom.spec.js,104,slow thumbnail batches survive the end of the transition and changes of selection,test,No,144
+184-gallery-zoom.spec.js,146,"clear, select all and return keep every ID without reading the entire library again",test,No,171
+184-gallery-zoom.spec.js,173,narrow windows expose the fit button only while the slider is hidden,test,No,191
+184-gallery-zoom.spec.js,193,individual cards move from different origins and respect reduced motion,test,No,214
+184-gallery-zoom.spec.js,216,pinching across the card boundary keeps the same selection and scroll container,test,No,234
+184-gallery-zoom.spec.js,236,"tiny cells select without zooming, double-click opens the ordinary editable lightbox",test,No,269
+184-gallery-zoom.spec.js,271,a second Home and Enter reveal the selected photo after scrolling away,test,No,284
+184-gallery-zoom.spec.js,286,"stars, flags and the ordinary inspector keep the same canvas and cached pixels",test,No,301
+184-gallery-zoom.spec.js,303,"range and toggle, contextual actions, and switching layouts share the selected group",test,No,328
+184-gallery-zoom.spec.js,330,off-page photos remain editable and exportable after a zoom,test,No,349
+184-gallery-zoom.spec.js,351,scrolling between months covers both edges of the gallery,test,No,359
+184-gallery-zoom.spec.js,361,overlapping scroll windows do not read the same pending cards twice,test,No,390
+184-gallery-zoom.spec.js,392,a refresh after zoom keeps a visible card's face badge in place,test,No,407
+184-gallery-zoom.spec.js,409,a tag-only search finds the exact photos tagged at small scale,test,No,432
+184-gallery-zoom.spec.js,434,overlapping edits refresh both offscreen ratings without reading the whole index,test,No,463
+184-gallery-zoom.spec.js,465,left labels follow the existing sort and the gallery's search,test,No,483
+archive-errors.spec.js,49,`${name} shows why the archive failed and reloads the inbox`,test,No,59
+archive-errors.spec.js,62,an archive that cannot reach the server says so,test,No,69
+archive-errors.spec.js,71,a failed undo shows why and reloads the inbox,test,No,88
+billingNotice.spec.js,33,"shows once to a signed-in account with billing on, and stays gone after Dismiss, also after a reload",test,No,46
+billingNotice.spec.js,48,"shows to every kind of plan, not only a free one",test,No,52
+billingNotice.spec.js,54,"is not shown when the server has billing off, so it never announces a plan that is not there",test,No,58
+billingNotice.spec.js,60,is not shown to someone who is not signed in,test,No,64
+billingNotice.spec.js,66,"with storage that refuses the write it still hides on Dismiss for the visit, and comes back on the next",test,No,74
+billingNotice.spec.js,76,"inside the Android app Settings draws no Billing section, so no prices, Subscribe buttons or notice",test,No,83
+billingNotice.spec.js,85,"has no accessibility violations, with the notice showing",test,No,92
+bvi.spec.js,41,создаёт доступную панель с крупными кнопками для касания,test,No,57
+bvi.spec.js,59,применяет каждую цветовую схему и не прячет нативные элементы форм,test,No,81
+bvi.spec.js,83,оставляет читаемыми все элементы форм демо-страницы в каждой цветовой схеме,test,No,130
+bvi.spec.js,132,переключает режимы изображений и показывает подписи вместо скрытых картинок,test,No,146
+bvi.spec.js,148,включает и выключает встроенные элементы из настроек,test,No,161
+bvi.spec.js,163,"панель повторяет цветовую схему сайта и остаётся контрастной: текст, рамки, иконки, зазоры",test,No,236
+bvi.spec.js,238,закреплённая панель не перекрывает цель перехода по якорю,test,No,259
+bvi.spec.js,261,"меняет интервалы и шрифт, а сброс возвращает значения по умолчанию",test,No,276
+bvi.spec.js,278,увеличивает и уменьшает размер шрифта и отмечает активную кнопку,test,No,288
+bvi.spec.js,290,"удерживает фокус в окне настроек, закрывает по Escape и возвращает фокус на кнопку открытия",test,No,306
+bvi.spec.js,308,"поддерживает навигацию стрелками, скрытие и показ панели",test,No,323
+bvi.spec.js,325,destroy() удаляет разметку панели и состояние страницы,test,No,333
+bvi.spec.js,335,закрывает окно настроек кнопкой «Закрыть» в подвале,test,No,344
+bvi.spec.js,346,"скругляет все .bvi-link одинаково: в панели, в тексте страницы и у кнопки «Показать панель»",test,No,367
+bvi.spec.js,369,показывает интерфейс на каждом поддерживаемом языке и отклоняет неизвестный,test,No,402
+bvi.spec.js,404,"подбирает голос синтезатора: точный регион важнее порядка, затем тот же язык, иначе выбор за браузером",test,No,433
+bvi.spec.js,435,учитывает опцию copyright,test,No,439
+bvi.spec.js,441,не создаёт горизонтальной прокрутки на поддерживаемых ширинах экрана,test,No,448
+bvi.spec.js,450,"панель помещается на любом экране и на любом языке: кнопки не меньше 44px, одна строка от порога desktop",test,No,508
+bvi.spec.js,510,прячет группы за кнопкой «Меню» ниже брейкпоинта desktop,test,No,535
+caret.spec.js,12,typing mid-line inserts at the caret instead of the end,test,No,24
+caret.spec.js,26,value-only update preserves the caret in a real browser,test,No,39
+caret.spec.js,41,value-only update preserves an active selection,test,No,53
+caret.spec.js,55,update with an explicit selection applies that selection,test,No,71
+ecobalyse-auth.spec.js,23,alice registers and signs in,test,No,191
+electron.spec.js,73,"writes pdf, png, svg and a Board 18 box from the options panel",test,No,149
+electron.spec.js,151,shows the folder after an export when the setting is on,test,No,193
+electron.spec.js,195,opens the export menu from another page,test,No,214
+electron.spec.js,216,saves a copy of a bundled game where the save dialog says,test,No,253
+electron.spec.js,255,"keeps the custom images of a copy, adds to and exports them from its folder",test,No,370
+electron.spec.js,372,runs the keyboard shortcuts from the menu,test,No,405
+electron.spec.js,407,"saves the game from the File menu and from the key, once each",test,No,468
+electron.spec.js,470,opens the JSON editor with the j key,test,No,480
+electron.spec.js,482,quits in the middle of an export without leaving windows behind,test,No,519
+features.spec.js,23,統計ページが正しく表示される,test,No,29
+features.spec.js,31,読書進捗バーが表示される,test,No,39
+features.spec.js,41,円グラフが表示される,test,No,48
+features.spec.js,50,月別読書グラフが表示される,test,No,57
+features.spec.js,59,目標設定機能が動作する,test,No,73
+features.spec.js,75,年度変更で統計が更新される,test,No,88
+features.spec.js,90,エクスポート機能が動作する,test,No,100
+features.spec.js,123,ウィッシュリストページが正しく表示される,test,No,129
+features.spec.js,131,本検索機能が動作する,test,No,157
+features.spec.js,159,ウィッシュリストに本を追加できる,test,No,178
+features.spec.js,180,ウィッシュリストタブで追加した本が表示される,test,No,194
+features.spec.js,196,ウィッシュリストから本を削除できる,test,No,216
+features.spec.js,218,読書記録に移動機能が動作する,test,No,232
+features.spec.js,255,推薦パネルが表示される,test,No,262
+features.spec.js,264,推薦機能が動作する,test,No,279
+git.spec.js,29,git filter bar is hidden when no git repo,test,No,32
+git.spec.js,34,no Diff button when no git repo,test,No,38
+git.spec.js,40,no git dots on file entries,test,No,44
+git.spec.js,56,git filter bar visible when there are changes,test,No,61
+git.spec.js,63,git dot appears on modified file,test,No,72
+git.spec.js,74,git dot appears on directory containing changed files,test,No,79
+git.spec.js,81,filter toggle shows only changed files,test,No,95
+git.spec.js,97,filter toggle deactivates on second click,test,No,107
+git.spec.js,109,git dot appears to the left of the file icon,test,No,116
+git.spec.js,128,Diff button appears when git is available and file is open,test,No,133
+git.spec.js,135,diff view shows added lines for modified file,test,No,150
+git.spec.js,152,diff view shows removed lines for modified file,test,No,164
+git.spec.js,166,"diff view shows ""no changes"" when content matches HEAD",test,No,177
+git.spec.js,179,diff view shows untracked file as fully added,test,No,193
+git.spec.js,195,diff view shows hunk header,test,No,211
+git.spec.js,213,changed file opens in diff mode when filter is active,test,No,224
+git.spec.js,226,deleted lines have no syntax highlighting,test,No,238
+git.spec.js,240,added lines have syntax highlighting for JS files,test,No,251
+git.spec.js,253,context lines show only new line number,test,No,265
+git.spec.js,277,search returns only changed files when filter is active,test,No,288
+home.spec.js,4,home card row leads to project pages and cards,test,No,24
+home.spec.js,26,home card row scrolls sideways with its previous and next buttons,test,No,62
+home.spec.js,64,photos load when scrolled into view,test,No,85
+homepage.spec.js,9,should load successfully,test,No,15
+homepage.spec.js,17,should display header,test,No,23
+homepage.spec.js,25,should navigate to commodities page,test,No,30
+homepage.spec.js,34,should have no automatic accessibility violations,test,No,43
+kanban-livesync.spec.js,55,A adds a column + card → B sees them; B adds a card with no conflict-reload,test,No,57
+notes-collections.spec.js,46,add note to collection then remove,test,No,66
+notes-collections.spec.js,68,rapid double-click on Add fires only one request (double-submit guard),test,No,112
+notes-collections.spec.js,114,rapid double-click on a collection × fires only one request (double-submit guard),test,No,148
+notes-collections.spec.js,150,system Notes collection badge has no remove control,test,No,170
+notes-collections.spec.js,172,"Index for Search modal opens, picks collection, accepts request",test,No,190
+notes-collections.spec.js,192,removing one of two collections keeps the other,test,No,232
+notes-collections.spec.js,236,filter narrows the grid to notes in that collection,test,No,259
+notes-collections.spec.js,261,filtering to a collection with no notes shows the collection-specific empty state + Clear filter,test,No,289
+notes-collections.spec.js,291,semantic search forwards the active collection filter,test,No,318
+pv.spec.js,9,should load the preview form,test,No,12
+pv.spec.js,14,should show theme controls,test,No,21
+pv.spec.js,23,should toggle dark theme,test,No,33
+pv.spec.js,35,should toggle light theme,test,No,48
+pv.spec.js,50,should persist theme preference,test,No,61
+pv.spec.js,63,should have correct URL examples,test,No,71
+pv.spec.js,73,should show error display when present,test,No,80
+pv.spec.js,82,should accept URL input,test,No,89
+pv.spec.js,91,should have back button hidden on form,test,No,94
+pv.spec.js,101,should handle GUID-only URLs,test,No,120
+pv.spec.js,122,should handle full gist.github.com URLs,test,No,136
+queue.spec.js,25,home page lists the nearby queue,test,No,35
+queue.spec.js,37,user can join and leave a queue,test,No,60
+queue.spec.js,62,admin sees and serves the queue live,test,No,88
+queue.spec.js,90,positions update for everyone when someone leaves,test,No,103
+queue.spec.js,105,admin page rejects a wrong password,test,No,113
+queue.spec.js,115,user-controlled text is not rendered as HTML,test,No,122
+queue.spec.js,124,malformed input is rejected without hurting the server,test,No,129
+queue.spec.js,147,"`location opens the maps app on ${phone}, rounded to ~11m`",test,No,163
+queue.spec.js,166,admin picks when the queue closes,test,No,181
+queue.spec.js,183,display mode shows the line without the admin password,test,No,204
+queue.spec.js,206,the estimated wait is shown in the line and to each user,test,No,216
+queue.spec.js,218,invalid queue links go back to the home page,test,No,221
+sandbox-fixes.spec.js,18,"a heart shape spawns without an ""Error spawning object""",test,No,30
+sandbox-fixes.spec.js,32,every shape in the data set can be spawned,test,No,47
+sandbox-fixes.spec.js,50,three spaced taps spawn three objects and never throw,test,No,69
+sandbox-fixes.spec.js,72,taps at the screen edges keep the object inside the canvas,test,No,83
+sandbox-fixes.spec.js,85,a 4-digit number spawned at the bottom stays inside the canvas,test,No,101
+sandbox-fixes.spec.js,103,shrinking the viewport pulls every object inside the new bounds,test,No,121
+sandbox-fixes.spec.js,123,"L, 5 and Space each spawn an object; Q spawns at the left of the upper half",test,No,150
+sandbox-fixes.spec.js,152,a click plus a drag emits no console.log output from the game,test,No,164
+scenario-switching.spec.js,72,clicking a template immediately shows it as active,test,No,93
+scenario-switching.spec.js,95,switching template updates sidebar icon,test,No,112
+scenario-switching.spec.js,114,switching template calls the correct API endpoint,test,No,131
+scenario-switching.spec.js,133,rapid switching settles on last clicked template,test,No,151
+scenario-switching.spec.js,159,clicking a custom scenario shows it as active,test,No,187
+scenario-switching.spec.js,189,custom scenario icon appears in sidebar after selection,test,No,212
+scenario-switching.spec.js,214,switching from custom back to builtin template works,test,No,238
+scenario-switching.spec.js,250,builtin template switch rolls back on API failure,test.fixme,Yes,269
+scenario-switching.spec.js,272,custom scenario switch rolls back on API failure,test.fixme,Yes,299
+scenario-switching.spec.js,307,only one scenario shows active checkmark at a time,test,No,323
+scenario-switching.spec.js,325,checkmark moves when switching scenarios,test,No,354
+scenario-switching.spec.js,362,active scenario persists after menu close and reopen,test,No,383
+scenario-switching.spec.js,391,stale refetch after builtin switch does NOT revert active scenario,test,No,418
+scenario-switching.spec.js,420,stale refetch after custom scenario switch does NOT revert,test,No,449
+scenario-switching.spec.js,451,rapid switch: second switch sticks even when first refetch is slow,test,No,475
+scenario-switching.spec.js,477,switch settles correctly: sidebar icon matches after stale refetch,test,No,500
+screenshots.spec.js,10,captures the pages and actions used in the README,test,No,91
+screenshots.spec.js,93,captures the research workspace,test,No,110
+screenshots.spec.js,112,captures the banking panel and the transfer dialog,test,No,138
+segmented.spec.js,77,the group and every option keep their accessible names,test,No,85
+segmented.spec.js,87,arrow keys move the selection natively and skip the disabled option,test,No,102
+segmented.spec.js,104,the checked value submits with the form,test,No,112
+segmented.spec.js,114,a disabled option cannot be selected by pointer,test,No,119
+segmented.spec.js,121,"segments are joined, meet the 44px floor, and keep the radios rendered",test,No,143
+segmented.spec.js,145,segments run from the inline start in RTL,test,No,154
+segmented.spec.js,156,the selection is not conveyed by colour alone,test,No,165
+segmented.spec.js,170,a disabled option takes the disabled state once,test,No,179
+segmented.spec.js,195,keyboard focus outlines the whole segment,test,No,198
+segmented.spec.js,203,focus and selection stay visible without author colours,test,No,218
+segmented.spec.js,221,axe finds no violations in the segmented group,test,No,233
+segmented.spec.js,235,the classless build has no opt-in,test,No,242
+stl.spec.js,104,STL export is unaffected by NoData regions,test,No,130
+stl.spec.js,132,STL export writes nothing when an axis has no octants,test,No,165
+stl.spec.js,179,exporting STL keeps the page alive and says what it is doing,test,No,221
+theme.spec.js,79,`defaults to dark with a ${colorScheme} system preference`,test,No,87
+theme.spec.js,91,`restores saved ${theme} before the application bundle runs`,test,No,97
+theme.spec.js,99,`keeps ${theme} surfaces readable and responsive`,test,No,119
+theme.spec.js,122,remembers keyboard-selected themes across dialog navigation and reloads,test,No,155
+theme.spec.js,157,uses dark mode for an invalid saved preference,test,No,161
+theme.spec.js,163,still toggles when browser storage is unavailable and reports the persistence failure,test,No,180
+u-compare.spec.js,79,U01 — Selecting two chats and clicking Compare opens the compare view,test,No,87
+u-compare.spec.js,93,U02 — Both chat titles are displayed in the compare view header,test,No,109
+u-compare.spec.js,115,U03 — Both chats' content is rendered in the compare columns,test,No,128
+u-compare.spec.js,134,U04 — Compare columns are independently scrollable,test,No,147
+u-compare.spec.js,153,U05 — Compare view can be closed or exited,test,No,169
+workbench.spec.js,50,"TXT creation, rename, clearing, undo, download and reload work in Chromium",test,No,73
+workbench.spec.js,75,a failed background poll retains the editor and a failed save retains its draft,test,No,101
+workbench.spec.js,103,shared edits arrive through real SSE across conversations without replacing a draft,test,No,169
+workbench.spec.js,171,the application entry remains reachable in a narrow window,test,No,179
+workbench.spec.js,181,"document menus, naming dialogs and tabs keep keyboard focus usable",test,No,240
+workbench.spec.js,242,shell dialogs dismiss with Escape and restore focus,test,No,322
+workbench.spec.js,324,"conversation and file share a resizable workspace without losing input, selection or drafts",test,No,407
+workbench.spec.js,409,switching conversations while a bound app is open keeps the new selection and both drafts,test,No,477
+wpt-browser.spec.js,79,skipped,test,No,79
+wpt-browser.spec.js,84,scriptName,test,No,144

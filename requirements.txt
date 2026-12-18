@@ -6,3 +6,4 @@
 # ensures the colors work correctly on Windows PowerShell.
 colorama==0.4.6
 esprima==4.0.1
+openpyxl==3.1.5
